@@ -1,0 +1,47 @@
+{
+  "release": "0.4.0",
+  "goalStatus": "active",
+  "testedAt": "2026-11-07",
+  "environment": "Windows / isolated Chrome and localhost. Phone sizes are viewport simulations, not physical devices.",
+  "automated": {
+    "tests": 22,
+    "passed": 22,
+    "checks": [
+      "JavaScript syntax",
+      "local references",
+      "source/generated-content equality",
+      "5 MiB conservative scene budget",
+      "dry-run and invalid import leave approved source unchanged",
+      "content export/import and twelve-work round trip",
+      "legacy localhost link migration",
+      "unknown case fields rejected rather than silently removed"
+    ]
+  },
+  "browserVerified": [
+    "Independent case cover and both plan/sketch SVGs decode successfully",
+    "Work sections, image descriptions and ordering survive browser save/export",
+    "Case image without description blocks saving",
+    "Removing reordered work retains original case",
+    "Future-version and oversized imports do not replace working content",
+    "Brand edit updates default browser title; three-dimensional draft uses selected brand",
+    "Main public view ignores local content drafts unless explicitly requested",
+    "Draft case preview uses local saved content",
+    "390x844, 320x568, 844x390 case and editor: no horizontal overflow",
+    "Fresh browser contexts: zero page errors",
+    "Unbound client starter runs independently with placeholder brand and example.com canonical metadata",
+    "JavaScript disabled: independent case contains all six sections and is reachable from the reading gallery"
+  ],
+  "clientStarter": {
+    "testsPassed": 22,
+    "originalSiteIdentityIncluded": false,
+    "independentBrowserPreview": "passed",
+    "archive": "outputs/client-starter-0.4.0-final.zip"
+  },
+  "remaining": [
+    "Expanded game chapters and progress structure",
+    "Full visual and motion review",
+    "Physical devices, cross-browser, screen-reader and sustained-performance testing",
+    "Character-reference commercial rights confirmation",
+    "Controlled historical-version rollback exercise"
+  ]
+}

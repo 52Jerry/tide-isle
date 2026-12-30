@@ -1,0 +1,178 @@
+{
+  "release": "0.28.0",
+  "date": "2026-11-08",
+  "scope": "Bounded automatic-lite render resolution with response checks. Manual quality, scene assets/geometry, saved-state format and loading deadlines retained. Overall commercial goal remains active.",
+  "checks": {
+    "automatedTests": {
+      "passed": 176,
+      "failed": 0,
+      "added": 9,
+      "log": "outputs/unit-0.28.0.log"
+    },
+    "build": {
+      "generatedArtifacts": 20
+    },
+    "delivery": {
+      "staticFiles": 129,
+      "conservativeSceneMiB": 4.46,
+      "budgetMiB": 5
+    },
+    "sceneDeadlinesMs": {
+      "asset": 7000,
+      "entry": 12000,
+      "scene": 20000
+    },
+    "assetPackSha256": "19c14b672e7b697c096144aec2bcaff4ba70ada2dc3689bf180f49c7111b91f4",
+    "assetPackUnchanged": true,
+    "qaHooksShipped": false
+  },
+  "implementation": {
+    "source": [
+      "dist/resolution-budget.mjs",
+      "dist/scene-quality.js"
+    ],
+    "automaticOnly": true,
+    "enabledIn": "automatic lite mode",
+    "scaleFloor": 0.8,
+    "shortSidePixelsFloor": 320,
+    "originalSmallerSizesPreserved": true,
+    "targetFps": {
+      "desktop": 45,
+      "coarseOrNarrow": 30
+    },
+    "window": {
+      "graceSeconds": 0.5,
+      "minimumSeconds": 2,
+      "minimumFrames": 30,
+      "maxIntervalContribution": 0.1,
+      "pressureFraction": 0.15
+    },
+    "response": "Keep trial if mean or P95 improves >5%, or missed-budget fraction improves >5 percentage points. Otherwise restore prior trial scale and block repeated shrink until reconfiguration/resize.",
+    "limits": "Observation heuristic; workload/driver changes can affect window comparison. Not a CPU/GPU cause detector, not a universal FPS guarantee.",
+    "manualChoices": "Existing standard/lite pixel-ratio caps stay fixed. Manual quality/reconfigure resets scale to1.",
+    "diagnostics": "quality.resolution has bounded history and actual viewport.pixelRatio; raw long-frame counters remain."
+  },
+  "performance": {
+    "desktopBaseline": "outputs/route-native-baseline-0.28.0.json",
+    "desktopAdaptive": "outputs/route-native-adaptive-0.28.0.json",
+    "desktop": {
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "baselineSeconds": 180.095,
+      "baselineFrames": 8331,
+      "adaptiveSeconds": 180.078,
+      "adaptiveFrames": 10181,
+      "goalsReachedEach": 14,
+      "baselineP95Ms": [
+        28,
+        27.9,
+        27.9,
+        27.8,
+        27.9,
+        27.9
+      ],
+      "adaptiveP95Ms": [
+        27.9,
+        21,
+        21,
+        21,
+        21,
+        27.7
+      ],
+      "adaptiveFinalScale": 0.8,
+      "baselineLong50PerBlock": [
+        4,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "adaptiveLong50PerBlock": [
+        7,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "full45FpsAcceptance": false
+    },
+    "touch": "outputs/route-native-touch-0.28.0.json",
+    "touchScope": {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "deviceScaleFactor": 3,
+      "driver": "CDP native touch direction buttons",
+      "seconds": 95.508,
+      "goalsReached": 7,
+      "p95Ms": [
+        14.1,
+        14,
+        14,
+        13.9
+      ],
+      "finalScale": 1,
+      "physicalPhone": false
+    },
+    "scope": "Separate sequential real-input routes. No other own timing probes/builds/tests overlapped their sampling. Same browser process with fresh contexts; changing viewpoints/workload/OS scheduling limit causal comparisons. GPU profiling identified ANGLE Intel UHD in separate contexts, not measured for every route context. Resolution change is an explicit clarity/performance tradeoff, not equal-quality free speedup."
+  },
+  "functionalVerification": {
+    "files": [
+      "outputs/resolution-policy-chromium-0.28.0.json",
+      "outputs/resolution-policy-firefox-0.28.0.json",
+      "outputs/resolution-policy-webkit-0.28.0.json"
+    ],
+    "intervals": "Externally injected constant80/40/35/30ms intervals verify decisions and actual renderer effects; these are not FPS results.",
+    "scope": [
+      "Menu pause preserves trial; nonresponse restores1 and stops shrinking.",
+      "Real fractional PNG1152x720 at0.9.",
+      "Chrome DPR2 manual standard1.5/manual lite1; other engines DPR1.",
+      "390 viewport reaches320x692;320 viewport keeps scale1 and30FPS target.",
+      "Real WebGL context loss; old geometries/textures0; retry assets23/23 and fresh scale1/history."
+    ],
+    "screenshots": [
+      "output/playwright/route-28-native-adaptive.png",
+      "output/playwright/route-28-native-touch.png"
+    ]
+  },
+  "rejectedExperiments": [
+    "outputs/water-order-experiment-0.28.0.json",
+    "outputs/backdrop-order-experiment-0.28.0.json",
+    "outputs/sky-order-abba-rejected-0.28.0.json",
+    "outputs/route-sky-order-rejected-0.28.0.json",
+    "outputs/gpu-pixel-boundary-0.28.0.json"
+  ],
+  "rollback": {
+    "savedVersion": {
+      "id": "appgprj_6aec4339cda88191909d701e46aa8039~appgver_0f0ae95f62a88191b46782a62cdfa7a0",
+      "project_id": "appgprj_6aec4339cda88191909d701e46aa8039",
+      "version_number": 51,
+      "source": {
+        "commit_sha": "af8a401568bd6964474d831ac373c2fa6b47bb21"
+      },
+      "archive_storage": {
+        "archive_format": "tar",
+        "sediment_file_id": "file_000000006b0881f4a4685691aac86d37",
+        "content_hash": "sha256:08cb0e65d0944d2d2721867267262cea29d37a1bd671fa5e9815f3c8ca8fd8b1",
+        "size_bytes": 4935680,
+        "file_count": 129
+      },
+      "deployment_id": "appgdep_6aef9016181c8191b811bb7e30f6bc0b"
+    },
+    "sameVisitorDatabaseAsRollback": true,
+    "productionRollbackExecutedThisTurn": false,
+    "older026RequiresExplicitFileHandoff": true
+  },
+  "remaining": [
+    "Full continuous desktop45FPS not proved: initial and last route segments remain over budget and initial adjustment adds long frames.",
+    "Real target phones/tablets/Safari and real assistive technology; touch/DPR/viewport simulations are not devices.",
+    "Long-duration/thermal/storage-pressure acceptance and prior unexplained WebKit0.21 fault-profile timeout.",
+    "Full art, motion, terrain, theme/game/text-size states.",
+    "Real client content and commercial rights for the character reference."
+  ]
+}

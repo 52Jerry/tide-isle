@@ -1,0 +1,61 @@
+/* Keep supporting text readable rather than using miniature decorative type. */
+dialog .eyebrow{font-size:0.8125rem;line-height:1.7;letter-spacing:0;font-weight:500;color:#375c7b;margin-bottom:12px}
+dialog h2{font-size:1.75rem;line-height:1.5;margin-bottom:18px}
+dialog .place-lead{font-size:1rem;line-height:1.9;color:#376d9c}
+dialog .body-copy{font-size:0.9375rem;line-height:1.95;color:#425f76}
+dialog .tile-kicker{font-size:0.8125rem;line-height:1.7;letter-spacing:0;color:#4f6c83}
+dialog .garden-note{padding:19px 0}
+dialog .garden-note h3,dialog .work-tile h3{font-size:1.125rem;line-height:1.65;margin:8px 0}
+dialog .garden-note p,dialog .work-tile p{font-size:0.9375rem;line-height:1.9;color:#425f76}
+dialog .dialog-bottom{gap:16px;align-items:center}
+dialog .dialog-bottom>span{font-size:0.8125rem;line-height:1.6;color:#4f6c83}
+dialog .text-button{font-size:0.875rem;line-height:1.7;min-height:36px;color:#225d9a}
+dialog .help-note{font-size:0.875rem;line-height:1.9;color:#4a687f}
+dialog .help-list p{font-size:0.875rem;line-height:1.8;color:#425f76}
+dialog .help-list p>span{font-size:0.8125rem;color:#305e8a}
+dialog label{font-size:0.875rem;color:#345775}
+dialog input,dialog textarea{font-size:0.9375rem;line-height:1.8}
+dialog .blue-button{font-size:0.875rem;min-height:42px}
+dialog .mini-tags span,dialog .profile-trigger{font-size:0.8125rem;line-height:1.7;color:#345f84}
+.brand small{font-size:0.625rem;color:#426d91;letter-spacing:.8px}
+.intro .eyebrow{font-size:0.6875rem;color:#426889;letter-spacing:.5px}
+.intro-description{font-size:0.8125rem;line-height:1.95;color:#456d8d}
+.intro-signature{font-size:0.75rem}
+.intro-signature small{font-size:0.6875rem;color:#4c7290;letter-spacing:0}
+nav button{font-size:0.8125rem}
+nav button span{font-family:var(--sans);font-size:0.6875rem;color:#4d7698}
+.world-label{font-size:0.75rem;gap:8px;min-height:36px}
+.label-number{font-family:var(--sans);font-size:0.625rem;color:#365f89}
+.discovery{font-size:0.75rem}
+.discovery small{font-size:0.6875rem;letter-spacing:0;color:#496d8a}
+.keyboard-hint{font-size:0.75rem;color:#466e90}
+.keyboard-hint small{font-size:0.6875rem;color:#4f7491}
+.reset-button{font-size:0.75rem}
+.coordinates{font-size:0.625rem;color:#476f91;letter-spacing:.4px}
+.footer-note{font-size:0.625rem;letter-spacing:0;color:#4d7491}
+.nearby{font-size:0.8125rem}
+.nearby-action{font-size:0.75rem;color:#365f8a}
+.toast{font-size:0.875rem}
+@media(max-width:700px){
+  dialog{padding:30px 24px 24px}
+  dialog h2{font-size:1.5625rem}
+  dialog .eyebrow,dialog .tile-kicker,dialog .dialog-bottom>span{font-size:0.8125rem}
+  dialog .place-lead{font-size:1rem}
+  dialog .garden-note p,dialog .work-tile p,dialog .body-copy{font-size:0.9375rem}
+  dialog .garden-note h3,dialog .work-tile h3{font-size:1.125rem}
+  dialog .help-list p{gap:12px}
+  dialog .help-list p>span{width:112px}
+  .brand small{font-size:0.625rem;letter-spacing:.5px}
+  .topbar nav button{font-size:0.75rem;padding:8px 10px;gap:6px}
+  .topbar nav button span{font-size:0.625rem}
+  .intro .eyebrow{font-size:0.6875rem;letter-spacing:0}
+  .intro-description{font-size:0.75rem;line-height:1.9}
+  .world-label{font-size:0.6875rem;padding:6px 8px;gap:6px;min-height:34px}
+  .label-number{font-size:0.625rem}
+  .discovery{font-size:0.625rem;padding:11px 12px}
+  .discovery small{font-size:0.625rem}
+  .reset-button{font-size:0.75rem}
+  .coordinates{font-size:0.5625rem}
+  .footer-note{font-size:0.625rem}
+  .nearby{font-size:0.75rem}
+}

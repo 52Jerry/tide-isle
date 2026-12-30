@@ -1,0 +1,133 @@
+{
+  "release": "0.19.0",
+  "goalStatus": "active",
+  "testedAt": "2026-11-07",
+  "automated": {
+    "tests": 122,
+    "passed": 122,
+    "added": 10,
+    "buildArtifacts": 20,
+    "staticFiles": 120,
+    "sceneMiB": 4.4,
+    "sceneBudgetMiB": 5,
+    "classicEntryBytes": 6273
+  },
+  "implementation": {
+    "earlyRequest": "Main island before controller import;studio only model URL or model activation. Download overlaps controller/module code. One take() claim transfers ownership and clears entry promise reference.",
+    "preflight": "prepare() completes transfer/header validation before WebGL construction. No logical completion count during preflight;failed pack remains one failed request for all23logicaltasks,withproceduralfallback.",
+    "cancellation": "Entry failure/pagehide clears unclaimed request;scene signal owns claimed request. New attempt creates new preload. Cancelling transfer cannot create graphics or revive a previous scene.",
+    "deadlines": "Unchanged7s from network start,12sentry,20sscene. Handover does not reset network deadline or retry silently.",
+    "diagnostics": "Seven stages module/transfer/context/assets/building/shaders/first-frame;page-relative transfer telemetry without URLs. Sparse progress snapshots now advance the current stalled stage until next event;completed durations remain frozen."
+  },
+  "controlledOverlap": {
+    "engine": "Chromium156.0.8078.80",
+    "method": "Same final0.19world/controllers;serial variant uses0.18bootstrap withcachekeysupdated. Inject1000ms world module latency and1500ms pack latency;order parallel/serial/parallel/serial.",
+    "parallel": {
+      "sceneMs": [
+        2452,
+        2427
+      ],
+      "transferMs": [
+        438,
+        418
+      ]
+    },
+    "serial": {
+      "sceneMs": [
+        3583,
+        3585
+      ],
+      "transferMs": [
+        1537,
+        1544
+      ]
+    },
+    "requestsPerScene": 1,
+    "logicalAssetsComplete": 23,
+    "logicalAssetsFailed": 0,
+    "evidence": "Task outputs/overlap-chromium-0.19.0.json",
+    "limits": "Specified network timing comparison,not a universal speedup or reliable cold-driver benchmark."
+  },
+  "browserRecovery": {
+    "engines": [
+      "Chromium156.0.8078.80",
+      "Firefox158.0",
+      "WebKit27.2"
+    ],
+    "passed": true,
+    "coverage": [
+      "Lazy-module failure/retry",
+      "Actual WebGL contextloss/retry",
+      "Controller-entry abort/full-refresh",
+      "2Dplan skips renderer andpack",
+      "Four studio rebuilds withone successfulrenderer module import",
+      "16 model fits perengine:work/lighthouse x4views x1280x800/320x568"
+    ],
+    "intentionalAborts": "Firefox/WebKit each recordonepackcancellation ininjectedmodulefailure;normalreadyreportshave23complete0failed. Chrome first packet may finishbeforeinjectedfailure.",
+    "evidence": [
+      "Task outputs/recovery-chromium-0.19.0.json",
+      "Task outputs/recovery-firefox-0.19.0.json",
+      "Task outputs/recovery-webkit-0.19.0.json"
+    ]
+  },
+  "preloadCancellation": {
+    "engines": [
+      "Chromium",
+      "WebKit"
+    ],
+    "passed": true,
+    "coverage": "Holdactualnetworkresponse;controllerentryfailsoruserleavesmodelduringtransfer. 0graphicscontexts,claimnull,late response ignored. Explicit modelretry givesnewrequest,total2packs,oneactualGLcontext,one rendererimport,23complete0failed.",
+    "evidence": [
+      "Task outputs/preload-cancel-chromium-0.19.0.json",
+      "Task outputs/preload-cancel-webkit-0.19.0.json"
+    ]
+  },
+  "faults": {
+    "engine": "WebKit27.2",
+    "passed": true,
+    "missing": "503 yields23logicalfailures,proceduralfallbackready,onepackrequest.",
+    "corrupt": "One member CRC corruption givesonefailure,other22valid.",
+    "decodeAbort": "Two native bitmap promises held past20sscene deadline;oldGLlost,canvas hidden,reading link available,bothlatebitmapsclosed,noextraoldcontext. Explicitretry23complete0failed.",
+    "evidence": "Task outputs/faults-webkit-0.19.0.json"
+  },
+  "deadlines": {
+    "network": "Actual7s test withworldmoduleheld9.5s;finalnetworkfailedat7001ms,beforeclaim,0graphicscontexts. Stalledmoduletime7046ms advances despite no progress events. On modulearrival no implicitrefetch,23fallbackfailures. Newscene retryfetchesonceandcompletesall23;Task outputs/preload-deadline-0.19.0.json.",
+    "entry": "Actual12s delayedcontroller test:entrydeadline12006ms,latecontrollerignored;Task outputs/entry-deadline-0.19.0.json."
+  },
+  "appearance": {
+    "packBytes": 1329397,
+    "packEqualTo018": true,
+    "sha256": "19c14b672e7b697c096144aec2bcaff4ba70ada2dc3689bf180f49c7111b91f4",
+    "pixelProof": "All4 RGBA buffers equal0.17 captures:work/lighthouse xstandard/lite,1280x800;0.17 previouslyequal0.16.",
+    "changed": "No character,geometry,image,HDR,material,light,per-frame orsave-format changes.",
+    "evidence": [
+      "Task outputs/pack-byte-comparison-0.19.0.json",
+      "Task outputs/asset-pixels-0.19.0.json"
+    ]
+  },
+  "resourceCycles": {
+    "engine": "Chromium",
+    "cycles": 12,
+    "packRequests": 13,
+    "successfulWorldImports": 1,
+    "oldGeometries": 0,
+    "backingStorageBytesEveryCycle": 17302443,
+    "heapTailBytes": [
+      16266788,
+      16240196,
+      16259956,
+      16326636
+    ],
+    "uncaughtErrors": [],
+    "evidence": "Task outputs/churn-12-0.19.0.json",
+    "limits": "ForcedGCfinitecycletrend,not actualVRAMorall-dayleakguarantee."
+  },
+  "remaining": [
+    "Stable45desktop/30mobileFPS;firstroutelongframes.",
+    "Real target phones/Safari,fullycoldstartup anddriver/systemload variation.",
+    "Longduration memory/heat andfullaccessibility/gameinteractionreview.",
+    "Final art/motion/content andcharacterreferencecommercialrights.",
+    "Clientownedcontentandhostingbindingforcustomeruse."
+  ],
+  "publication": "Exactsource/archive/savedversion/terminaldeploymentandpublicchecksrecordedoutsidegitinTask outputs/release-0.19.0.json afterpublication."
+}

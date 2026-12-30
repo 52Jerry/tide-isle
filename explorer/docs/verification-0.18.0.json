@@ -1,0 +1,98 @@
+{
+  "release": "0.18.0",
+  "goalStatus": "active",
+  "testedAt": "2026-11-07",
+  "automated": {
+    "tests": 112,
+    "passed": 112,
+    "added": 4,
+    "buildArtifacts": 19,
+    "staticFiles": 119,
+    "sceneMiB": 4.39,
+    "sceneBudgetMiB": 5
+  },
+  "changes": {
+    "reports": "Classic entry can export reports even if the controller module fails; normal diagnostics include the same startup snapshot.",
+    "stages": [
+      "module",
+      "context",
+      "assets",
+      "building",
+      "shaders",
+      "first-frame"
+    ],
+    "history": "Four attempts, last failure retained after successful retry, detached primitive snapshots; no rendering resources, user content, storage, query strings or stacks.",
+    "timing": "Navigation values are page-relative; stages are attempt-relative performance.now timings rounded to ms, not GPU timings. assets includes material/environment preparation.",
+    "deadlines": "12s entry, 7s asset request and 20s scene unchanged. Additional checks after context construction/building and before first frame reject expired work.",
+    "layout": "Recovery panel scrolls within viewport; recovery buttons minimum44px; report buttons hidden until classic handlers are bound.",
+    "appearance": "No change to character, geometry, materials, images, lighting or per-frame simulation."
+  },
+  "browser": {
+    "chromium": {
+      "engine": "156.0.8078.80",
+      "reportCases": 5,
+      "passed": true,
+      "evidence": "Task outputs/diagnostics-chromium-0.18.0.json"
+    },
+    "firefox": {
+      "engine": "158.0",
+      "reportCases": 5,
+      "passed": true,
+      "evidence": "Task outputs/diagnostics-firefox-0.18.0.json"
+    },
+    "webkit": {
+      "engine": "27.2",
+      "fullFlowPassed": false,
+      "observedFailures": [
+        "Initial full flow: scene-studio retry reached unavailable instead of ready; readiness wait expired, no page errors.",
+        "Isolated full flow: scene-island retry reached unavailable instead of ready; readiness wait expired, no page errors."
+      ],
+      "positiveEvidence": [
+        "Initial main retry: 23 complete, 0 failed, all6stages,18673ms.",
+        "Independent native studio: 23complete0failed,5512ms;context23ms,assets802ms,building325ms,shaders1063ms,firstframe3222ms.",
+        "Targeted native deadline suite passed; after aborting hung decoders, explicit retry finished3032ms with23complete0failed."
+      ],
+      "limits": "Warm driver/cache and host load vary. Separate successes do not replace the two failed full flows or prove reliable cold startup.",
+      "evidence": [
+        "Task outputs/diagnostics-webkit-initial-0.18.0.json",
+        "Task outputs/diagnostics-webkit-isolated-0.18.0.json",
+        "Task outputs/studio-webkit-native-0.18.0.json",
+        "Task outputs/deadlines-webkit-0.18.0.json"
+      ]
+    }
+  },
+  "faults": {
+    "chromium": {
+      "entryTimeout": "12s deadline, report downloadable, late controller ignored.",
+      "decodeTimeout": "20007ms, assets stage; old GL lost, two late bitmaps closed, explicit retry complete.",
+      "blockedContext": "20622ms after injected20.5s synchronous native boundary, context stage; old GL lost and0asset pack requests. Timer was not extended."
+    },
+    "webkit": {
+      "entryTimeout": "12s deadline, report downloadable, late module ignored.",
+      "decodeTimeout": "20011ms,assets stage; old GL lost,two late bitmaps closed,explicit retrycomplete."
+    },
+    "evidence": [
+      "Task outputs/deadlines-chromium-0.18.0.json",
+      "Task outputs/deadlines-webkit-0.18.0.json"
+    ]
+  },
+  "layout": {
+    "engine": "Chromium",
+    "viewports": [
+      "320x568",
+      "240x400"
+    ],
+    "cases": 4,
+    "enlarged": "CSS28px body/control text,46px heading; scoped test, not native text scaling.",
+    "result": "All4actions reachable by focus scrolling within viewport, minimum44px;noJS main/studio report controls hidden.",
+    "evidence": "Task outputs/recovery-layout-0.18.0.json"
+  },
+  "remaining": [
+    "Cold startup and intermittent WebKit20s timeouts.",
+    "Stable45desktop/30mobile FPS and first-route long frames.",
+    "Real target phone/Safari, screen reader and full game/interface coverage.",
+    "Final art/motion/content quality and character reference commercial rights.",
+    "Client-owned content and hosting binding for customer use."
+  ],
+  "publication": "Exact source, archive, saved version and terminal deployment evidence recorded outside the source in task outputs/release-0.18.0.json after publication."
+}

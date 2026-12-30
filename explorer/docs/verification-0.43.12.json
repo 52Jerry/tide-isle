@@ -1,0 +1,25 @@
+{
+  "release": "0.43.12",
+  "baseline": "0.43.11 / 6dd441d26c2de37d42ea7f5b1d4f1c316dcccc6f",
+  "scope": "Native modal-close event must not cancel fresh scene keyboard input. Includes prior camera-framing fix.",
+  "changes": [
+    "Remove redundant asynchronous close-event input clearing",
+    "Retain synchronous onOpen input reset, focus-loss/window-blur resets, pause checks and keyup release"
+  ],
+  "verification": {
+    "unitTestsPassed": 279,
+    "officialBuild": "passed",
+    "syntaxLinksBudget": "passed; 155 files; 4.61 MiB / 5 MiB",
+    "baselineEventRepro": "Task outputs/modal-input-baseline-0.43.11.json: keydown precedes close, distance zero",
+    "candidateEventRepro": "Task outputs/modal-input-candidate-0.43.12-local.json: same event order, fresh forward input retained",
+    "normalKeyboardSlope": "Task outputs/input4312-{grass-slope,slope-motion}-local.json: all four approach and seven motion checks pass, including the previously timed-out first-person phase",
+    "cameraFraming": "Previous fix and regression retained; see verification-0.43.11.json"
+  },
+  "releaseEvidence": "Task outputs/release-0.43.12.json",
+  "limits": [
+    "The deterministic event-order probe uses synthetic DOM key events against the real input handler; actual keyboard routes are checked separately.",
+    "Finite desktop paths and views are not full artistic, all-input or all-device acceptance.",
+    "New pet/account integration remains deferred; full active goal remains incomplete."
+  ],
+  "overallGoalComplete": false
+}

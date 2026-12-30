@@ -1,0 +1,28 @@
+{
+  "release": "0.43.8",
+  "baseline": "0.43.7 / 20ee45fefa5c33db8a995f47fb3010fdfb5d6ea6",
+  "scope": "Original-island planting clearance and actual terrain anchoring",
+  "changes": [
+    "Share spatial indices between terrain-height and circular footprint checks, so petals/leaves clear actual road, connection and rest-platform triangles",
+    "Relocate invalid wildflowers, groundcover, trees and shrubs to nearby soil; reserve valid original tree sites first and keep interaction locations reachable",
+    "Queue tree placement until architecture, furniture, fountain and pond obstacles exist; use the same placed coordinates for visible trunks and collision obstacles",
+    "Anchor flower stems and grass blades to the rendered terrain, preserving connected flower parts and existing cold-colour materials",
+    "Leave authored planter and climbing plants in their intended containers"
+  ],
+  "verification": {
+    "unitTestsPassed": 278,
+    "officialBuild": "passed",
+    "syntaxLinksAndBudget": "passed; 155 static files, 4.61 MiB / 5 MiB",
+    "localBrowser": "Task outputs/plants438-{integration,walk,seat}-local.json: 12 integration, four main-road walking and seven coast sit/rise checks passed",
+    "objectiveRoutes": "Eight star locations, six architectural entries and the coast approach retain routes from the original spawn",
+    "fullSceneViews": "Task output/playwright/plants438-{before,after}-overview.png",
+    "newTestsPassed": 4,
+    "independentCoverage": "Closest points on actual paved triangles; full flower-head vertex clearance; tree/shrub cohort, island objectives and routes; visible-terrain ray checks for grass and stems",
+    "baselineProbe": "Task outputs/plants-baseline0438.json: 17/84 flowers, 274/689 groundcover roots and 13/58 tree/shrub roots overlap low hardscape",
+    "candidateProbe": "Task outputs/plants-candidate0438.json: zero root overlaps; 84 flowers, 681 groundcover plants and all 58 tree/shrub groups retained",
+    "webglComparison": "Task outputs/plants-browser0438.json: six checks passed; fixed coast crop, screenshot output/playwright/plants-comparison0438.png"
+  },
+  "releaseEvidence": "Task outputs/release-0.43.8.json",
+  "limits": "Finite geometry, objective routes and desktop views are not all-path, full artistic, physical-phone, performance or accessibility acceptance. Pet/account integration remains deferred.",
+  "overallGoalComplete": false
+}

@@ -1,0 +1,26 @@
+{
+  "release": "0.43.5",
+  "baseline": "0.43.4 / 4746bc392e14c46d3234fdce4e855eb67e1d5405",
+  "scope": "Original-island meadow colour and terrain-attached root/foundation ambient contact",
+  "changes": [
+    "Bake neutral contact colours into existing terrain vertices using tree transforms and architecture foundation dimensions",
+    "Preserve terrain position/normal/UV/index buffers and all walking surfaces",
+    "Use cooler meadow albedo, low-frequency world modulation and matching grass-blade colour",
+    "Remove one contact decal mesh and texture; no new runtime dependencies"
+  ],
+  "verification": {
+    "unitTestsPassed": 267,
+    "officialBuild": "passed",
+    "syntaxLinksAndBudget": "passed; 151 static files, 4.59 MiB / 5 MiB",
+    "localIntegration": "Task outputs/scene435-integration-local.json: 12 checks passed",
+    "localActualWalk": "Task outputs/scene435-walk-local.json: four checks passed",
+    "newTests": 2,
+    "regression": "Actual terrain buffers and distant colour preservation; transformed foundation edges; seeded leaves and quality switching",
+    "comparison": "Task outputs/ground-browser0435.json: two actual island tree positions; old decals had 14 buried and 52 floating samples among 162; candidate has no detached contact layer",
+    "diagnosticRender": "8 to 7 draw calls, 12 to 11 textures in fixed comparison crop, six checks passed; not an FPS benchmark",
+    "fullSceneViews": "Task output/playwright/scene435-{baseline,candidate}-overview-{standard,lite}.png"
+  },
+  "releaseEvidence": "Task outputs/release-0.43.5.json",
+  "limits": "Finite desktop and geometry checks do not prove full visual approval, all terrain poses, target-device performance or accessibility acceptance. Pet integration and account publication remain deferred.",
+  "overallGoalComplete": false
+}

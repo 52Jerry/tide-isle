@@ -1,0 +1,252 @@
+{
+  "release": "0.30.0",
+  "date": "2026-11-08",
+  "scope": "Remove redundant backdrop blur on three opaque island controls and reduce narrow-header gap from 8px to 6px. World rendering, art, simulation and automatic quality policy retained. Overall commercial acceptance remains partial.",
+  "previousGoalTurn": "progress: 0.29 published as saved version 54 with native deployment and public startup evidence.",
+  "checks": {
+    "automatedTests": {
+      "passed": 176,
+      "failed": 0,
+      "log": "outputs/unit-0.30.0.log"
+    },
+    "buildArtifacts": 20,
+    "staticFiles": 129,
+    "conservativeSceneMiB": 4.46,
+    "sceneBudgetMiB": 5,
+    "assetPackSha256": "19c14b672e7b697c096144aec2bcaff4ba70ada2dc3689bf180f49c7111b91f4",
+    "deadlinesMs": {
+      "asset": 7000,
+      "entry": 12000,
+      "scene": 20000
+    },
+    "qaHooksShipped": false,
+    "semanticComparison": {
+      "javascriptFilesCompared": 43,
+      "differencesBeyondAssetVersionAndRelease": []
+    }
+  },
+  "routes": {
+    "baseline": {
+      "seconds": 180.106,
+      "reached": [
+        "grove",
+        "about",
+        "observatory",
+        "work",
+        "lighthouse",
+        "garden",
+        "coast-approach",
+        "grove",
+        "about",
+        "observatory",
+        "work",
+        "lighthouse",
+        "garden",
+        "coast-approach"
+      ],
+      "frames": 12439,
+      "segmentP95Ms": [
+        27.7,
+        20.9,
+        20.9,
+        20.9,
+        20.9,
+        20.9
+      ],
+      "segmentScale": [
+        1,
+        0.9,
+        0.9,
+        0.9,
+        0.9,
+        0.9
+      ],
+      "long50ms": 10,
+      "long100ms": 0,
+      "maximumMs": 76.3,
+      "shaderLinksAfterReady": 0,
+      "programQueriesAfterReady": 0,
+      "evidence": "outputs/route-native-baseline-0.30.0.json"
+    },
+    "candidate": {
+      "seconds": 180.105,
+      "reached": [
+        "grove",
+        "about",
+        "observatory",
+        "work",
+        "lighthouse",
+        "garden",
+        "coast-approach",
+        "grove",
+        "about",
+        "observatory",
+        "work",
+        "lighthouse",
+        "garden",
+        "coast-approach"
+      ],
+      "frames": 12081,
+      "segmentP95Ms": [
+        20.9,
+        20.9,
+        20.9,
+        27.7,
+        20.8,
+        20.9
+      ],
+      "segmentScale": [
+        1,
+        1,
+        1,
+        0.9,
+        0.9,
+        0.9
+      ],
+      "long50ms": 5,
+      "long100ms": 0,
+      "maximumMs": 83.2,
+      "shaderLinksAfterReady": 0,
+      "programQueriesAfterReady": 0,
+      "evidence": "outputs/route-native-candidate-0.30.0.json"
+    },
+    "scope": "Sequential native keyboard routes in Windows Chromium 156/Intel UHD. 1280x800, seven goals twice, automatic quality. No other task benchmarks, builds or tests ran concurrently. Baseline adopted 0.9 within 30-60s, candidate within 90-120s; rendering exposure differs. One run each, scheduling and path-turn differences remain. No causal speedup or sustained-FPS guarantee."
+  },
+  "controlledFilters": {
+    "evidence": "outputs/filters-abba-0.30.0.json",
+    "manualQuality": "lite at ratio 1",
+    "sequence": [
+      "original",
+      "no redundant blur",
+      "no redundant blur",
+      "original"
+    ],
+    "sampleSeconds": 5,
+    "scope": "Two fixed views. Small sample, not a full-route or physical-device proof."
+  },
+  "rejectedWaterPrototype": {
+    "adopted": false,
+    "evidence": [
+      "outputs/gpu-ablation-0.30.0.json",
+      "outputs/water-pixels-chromium-prototype-0.30.0.json",
+      "outputs/water-abba-rejected-0.30.0.json"
+    ],
+    "reason": "No repeatable GPU benefit; source left unchanged. Prototype lived only outside the checkout."
+  },
+  "pixelComparison": [
+    {
+      "engine": "chromium",
+      "viewport": [
+        1280,
+        800
+      ],
+      "changedPixels": 4090,
+      "maximumChannelDelta": 84,
+      "pixelsOutsideUiAnd24pxShadowMargin": 717494,
+      "changedPixelsOutsideUi": 0,
+      "maximumChannelDeltaOutsideUi": 0,
+      "differenceBounds": [
+        47,
+        38,
+        1066,
+        768
+      ],
+      "scope": "Frozen world frame; UI layer anti-aliasing can change when backdrop compositing is removed. Unoccluded world comparison excludes all visible UI rectangles and a 24px shadow margin."
+    },
+    {
+      "engine": "firefox",
+      "viewport": [
+        1280,
+        800
+      ],
+      "changedPixels": 796,
+      "maximumChannelDelta": 1,
+      "pixelsOutsideUiAnd24pxShadowMargin": 716578,
+      "changedPixelsOutsideUi": 0,
+      "maximumChannelDeltaOutsideUi": 0,
+      "differenceBounds": [
+        56,
+        694,
+        328,
+        697
+      ],
+      "scope": "Frozen world frame; UI layer anti-aliasing can change when backdrop compositing is removed. Unoccluded world comparison excludes all visible UI rectangles and a 24px shadow margin."
+    },
+    {
+      "engine": "webkit",
+      "viewport": [
+        1280,
+        800
+      ],
+      "changedPixels": 1874,
+      "maximumChannelDelta": 2,
+      "pixelsOutsideUiAnd24pxShadowMargin": 716108,
+      "changedPixelsOutsideUi": 0,
+      "maximumChannelDeltaOutsideUi": 0,
+      "differenceBounds": [
+        52,
+        70,
+        1063,
+        701
+      ],
+      "scope": "Frozen world frame; UI layer anti-aliasing can change when backdrop compositing is removed. Unoccluded world comparison excludes all visible UI rectangles and a 24px shadow margin."
+    }
+  ],
+  "layout": [
+    {
+      "configuration": "chromium",
+      "states": 12,
+      "nativeFocusAndHitSamples": 135,
+      "rootFont": [
+        "16px"
+      ],
+      "overflow": 0,
+      "regionOverlaps": 0,
+      "errors": [],
+      "evidence": "outputs/layout-chromium-0.30.0.json"
+    },
+    {
+      "configuration": "firefox",
+      "states": 12,
+      "nativeFocusAndHitSamples": 135,
+      "rootFont": [
+        "16px"
+      ],
+      "overflow": 0,
+      "regionOverlaps": 0,
+      "errors": [],
+      "evidence": "outputs/layout-firefox-0.30.0.json"
+    },
+    {
+      "configuration": "webkit",
+      "states": 12,
+      "nativeFocusAndHitSamples": 135,
+      "rootFont": [
+        "16px"
+      ],
+      "overflow": 0,
+      "regionOverlaps": 0,
+      "errors": [],
+      "evidence": "outputs/layout-webkit-0.30.0.json"
+    },
+    {
+      "configuration": "firefox-font32",
+      "states": 12,
+      "nativeFocusAndHitSamples": 132,
+      "rootFont": [
+        "32px"
+      ],
+      "overflow": 0,
+      "regionOverlaps": 0,
+      "errors": [],
+      "evidence": "outputs/layout-firefox-font32-0.30.0.json"
+    }
+  ],
+  "limits": [
+    "Still no full-route stable 45FPS proof: candidate 90-120s P95 27.7ms; baseline first segment 27.7ms. Longest frame increased from 76.3ms to 83.2ms despite fewer >50ms frames.",
+    "Windows browser engines and emulated viewports are not physical phones or Safari.",
+    "32px Firefox native font preference is not browser text-only zoom or a full accessibility certification.",
+    "0.29 foreground/background colors and contrast styling retained; this round does not repeat the complete 0.29 contrast matrix. UI antialiasing differs when compositing layers are removed.",
+    "Real customer content, reference-character rights, complete art/motion review, target devices, assistive technology and long-run thermal/GPU acceptance remain pending."
+  ]
+}

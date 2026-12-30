@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "url": "./assets/materials/grass-diff.webp",
+      "offset": 0,
+      "length": 91054,
+      "mime": "image/webp",
+      "crc32": "0cc5a9ad",
+      "sha256": "1c4ef9fd2551e6642744e77aa882f0dd0f8b7963f07590ad1a6080aa6f41253c"
+    },
+    {
+      "url": "./assets/materials/grass-nor_gl.webp",
+      "offset": 91054,
+      "length": 138142,
+      "mime": "image/webp",
+      "crc32": "51989ed0",
+      "sha256": "2931f42315bf5ed1db4debf5a2f36f810cc69569e7ce4bec0c04f2de3cbaba6f"
+    },
+    {
+      "url": "./assets/materials/grass-rough.webp",
+      "offset": 229196,
+      "length": 7856,
+      "mime": "image/webp",
+      "crc32": "6d4b938f",
+      "sha256": "431dc615f13c0156c93992b58a8e34d7f5785bfe9d9a8c14428711f94736af7b"
+    },
+    {
+      "url": "./assets/materials/paving-diff.webp",
+      "offset": 237052,
+      "length": 40068,
+      "mime": "image/webp",
+      "crc32": "6704dfd5",
+      "sha256": "105066ae29b5c9dedea96cf0e1dfe61c356c50b74eeeb7b0376dc4c401b9e6f6"
+    },
+    {
+      "url": "./assets/materials/paving-nor_gl.webp",
+      "offset": 277120,
+      "length": 46582,
+      "mime": "image/webp",
+      "crc32": "eff8a171",
+      "sha256": "9804d8e395603bfe80422c43695952b37c52c13bcc547cfd68b21d48e0e39fc8"
+    },
+    {
+      "url": "./assets/materials/paving-rough.webp",
+      "offset": 323702,
+      "length": 43540,
+      "mime": "image/webp",
+      "crc32": "1a63a423",
+      "sha256": "26ffb6bde7d0bedf579e78fb60a97de6693824978db8e06c626d4b4fa6c35838"
+    },
+    {
+      "url": "./assets/materials/wood-diff.webp",
+      "offset": 367242,
+      "length": 18618,
+      "mime": "image/webp",
+      "crc32": "91680831",
+      "sha256": "14532dc1b3c73796d6e8d3f03dfd9cb774da6bd246543a9ca4858e61c676f160"
+    },
+    {
+      "url": "./assets/materials/wood-nor_gl.webp",
+      "offset": 385860,
+      "length": 20110,
+      "mime": "image/webp",
+      "crc32": "9fec1467",
+      "sha256": "b18d7a2747da9fd06697cdedcf66dc9dc47b01437f631720c1a5c9aa1705bbb3"
+    },
+    {
+      "url": "./assets/materials/wood-rough.webp",
+      "offset": 405970,
+      "length": 3480,
+      "mime": "image/webp",
+      "crc32": "e35bea3b",
+      "sha256": "3671a0e79ce5de3580ff7584218b84259a78c53975c8a11255a404413d1a40e5"
+    },
+    {
+      "url": "./assets/materials/bark-diff.webp",
+      "offset": 409450,
+      "length": 84510,
+      "mime": "image/webp",
+      "crc32": "32e15f79",
+      "sha256": "99a68ccb5d5f4073caa79d07bdb1dff9d27091602126b75a24e4fbd324b08949"
+    },
+    {
+      "url": "./assets/materials/bark-nor_gl.webp",
+      "offset": 493960,
+      "length": 120032,
+      "mime": "image/webp",
+      "crc32": "f28c5669",
+      "sha256": "a0acd8d2688336d4a45ad4b980fc2d99ac4cf7aad824a67e0ae8d51c6e834fb2"
+    },
+    {
+      "url": "./assets/materials/bark-rough.webp",
+      "offset": 613992,
+      "length": 34742,
+      "mime": "image/webp",
+      "crc32": "4cae35dd",
+      "sha256": "cee77c5ae822f91cf38f4078a6b6736c87416945bd51ba360343c0403487d1e1"
+    },
+    {
+      "url": "./assets/materials/stone-diff.webp",
+      "offset": 648734,
+      "length": 53424,
+      "mime": "image/webp",
+      "crc32": "03aae527",
+      "sha256": "6c6c5c22044592e5d2fc188e1c3bc5a03449e90e43d6c942a06f7ae020dd8c8c"
+    },
+    {
+      "url": "./assets/materials/stone-nor_gl.webp",
+      "offset": 702158,
+      "length": 104956,
+      "mime": "image/webp",
+      "crc32": "359f28cc",
+      "sha256": "afc4d140aea70eed3b392e99eaeca5758e8017aa2ce4bb3d40d086b416f8f387"
+    },
+    {
+      "url": "./assets/materials/stone-rough.webp",
+      "offset": 807114,
+      "length": 34064,
+      "mime": "image/webp",
+      "crc32": "27f845be",
+      "sha256": "a64153cc4ac7dc0fdc22c32f8eae188222b9081525f4bd9b1593d2eac666103f"
+    },
+    {
+      "url": "./assets/materials/plaster-diff.webp",
+      "offset": 841178,
+      "length": 14808,
+      "mime": "image/webp",
+      "crc32": "d29575a6",
+      "sha256": "797d9f69a7479516f8cbb6c973d1b1495dc1a8c9428a863cfe2100a2181db111"
+    },
+    {
+      "url": "./assets/materials/plaster-nor_gl.webp",
+      "offset": 855986,
+      "length": 34342,
+      "mime": "image/webp",
+      "crc32": "15a4edcd",
+      "sha256": "dcda1a9a272d40e1379c170a9d94e9f761627a1d627169d1128ffed838c7b079"
+    },
+    {
+      "url": "./assets/materials/plaster-rough.webp",
+      "offset": 890328,
+      "length": 1134,
+      "mime": "image/webp",
+      "crc32": "37659265",
+      "sha256": "895cc4c58c4eb6ca63f75fae185d532d0ac09951c3bcc170899632eff2b1132a"
+    },
+    {
+      "url": "./assets/materials/sand-diff.webp",
+      "offset": 891462,
+      "length": 65292,
+      "mime": "image/webp",
+      "crc32": "d95fcffd",
+      "sha256": "087dcc16e3faff1c1c8649017f4af6570552255fe4c0f1e8cb6de563defb428a"
+    },
+    {
+      "url": "./assets/materials/sand-nor_gl.webp",
+      "offset": 956754,
+      "length": 103412,
+      "mime": "image/webp",
+      "crc32": "4bf0c10a",
+      "sha256": "083779cacb321928c003428783233c05ae9e5bca946e5e5fe6c25b02d553f040"
+    },
+    {
+      "url": "./assets/materials/sand-rough.webp",
+      "offset": 1060166,
+      "length": 1812,
+      "mime": "image/webp",
+      "crc32": "213722d8",
+      "sha256": "1601e3c22a1b73a0a18b0a4dcab89a98436c5741d66b8c3d877e12974b855330"
+    },
+    {
+      "url": "./assets/daylight/outdoor.hdr",
+      "offset": 1061978,
+      "length": 98686,
+      "mime": "application/octet-stream",
+      "crc32": "9da16cc0",
+      "sha256": "bd483abadfbbd6a3307acffb587d24201548db98d5c0c9ecb11b2c462655a2c9"
+    },
+    {
+      "url": "./assets/daylight/sky.webp",
+      "offset": 1160664,
+      "length": 131788,
+      "mime": "image/webp",
+      "crc32": "5eb02cd0",
+      "sha256": "eeb696c079c7a92d57316ae01504c180f78fa0d16e549fe34be3b47e8e2245e7"
+    }
+  ]
+}

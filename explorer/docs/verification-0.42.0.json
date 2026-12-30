@@ -1,0 +1,249 @@
+{
+  "release": "0.42.0",
+  "date": "2026-11-09",
+  "overallCommercialAcceptance": "partial",
+  "scope": "Instance the six rigid sphere components within each original hand and share hand geometry only within one character; preserve shape, material, rig, animation, picking and total triangles.",
+  "baselineCommit": "bd838a45bbbd497b7c20c156adb2c5ed59f67c64",
+  "rollbackSavedVersion": "appgprj_6aec4339cda88191909d701e46aa8039~appgver_be2ddcf212948191841b3c85635d14db",
+  "checks": {
+    "build": {
+      "exit": 0,
+      "summary": "Content validated; 20 generated artifacts written.\n"
+    },
+    "unit": {
+      "exit": 0,
+      "summary": "ons survive unrelated updates and are retried before export\n  ---\n  duration_ms: 1.7285\n  type: 'test'\n  ...\n# Subtest: restore discards unsaved old actions in the optimistic view instead of resurrecting them\nok 239 - restore discards unsaved old actions in the optimistic view instead of resurrecting them\n  ---\n  duration_ms: 0.5918\n  type: 'test'\n  ...\n# Subtest: chapter selection, stop, and replay actions preserve per-page intent order\nok 240 - chapter selection, stop, and replay actions preserve per-page intent order\n  ---\n  duration_ms: 0.8798\n  type: 'test'\n  ...\n# Subtest: a file backup can include pending score and replay/notes while the database remains unchanged\nok 241 - a file backup can include pending score and replay/notes while the database remains unchanged\n  ---\n  duration_ms: 1.1871\n  type: 'test'\n  ...\n# Subtest: a backup ignores old pending actions if another page restores between preparation and download\nok 242 - a backup ignores old pending actions if another page restores between preparation and download\n  ---\n  duration_ms: 0.7174\n  type: 'test'\n  ...\n1..242\n# tests 242\n# suites 0\n# pass 242\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 5203.4737\n"
+    },
+    "static": {
+      "exit": 0,
+      "summary": "Generated content matches source configuration.\nStatic files: 138; conservative scene payload: 4.51 MiB / 5 MiB budget\nSyntax, local links and delivery budget passed.\n"
+    }
+  },
+  "unitTestsPassed": 242,
+  "geometry": {
+    "baseline": {
+      "meshes": 115,
+      "triangles": 191260,
+      "geometries": 115,
+      "attributeBytes": 6297408
+    },
+    "candidate": {
+      "meshes": 105,
+      "triangles": 191260,
+      "geometries": 104,
+      "attributeBytes": 6013584
+    },
+    "frames": 360,
+    "vertexChecks": 2630880,
+    "maxWorldPositionError": 3.6358835847098612e-09,
+    "maxWorldNormalError": 4.6896479568619725e-08,
+    "sharedHandGeometryDisposals": 1,
+    "instanceDisposals": 2
+  },
+  "pixelComparison": {
+    "pairs": 45,
+    "screenshots": 90,
+    "maximumChangedPixels": 3,
+    "maximumPixelsAbove12": 1,
+    "maximumExtraSubmittedTriangles": 4256,
+    "evidence": "outputs/hand-pixels-0.42.0.json"
+  },
+  "browserChecks": [
+    {
+      "engine": "chromium",
+      "version": "156.0.8078.80",
+      "coldStandardPreparation": "ready",
+      "postReleaseMemory": {
+        "geometries": 0,
+        "textures": 0
+      },
+      "recoveredAssets": {
+        "transport": "scene-pack-v1",
+        "packRequests": 1,
+        "complete": 23,
+        "total": 23,
+        "failed": 0,
+        "prefetch": {
+          "phase": "ready",
+          "startedMs": 5156,
+          "finishedMs": 5170,
+          "durationMs": 13,
+          "bytes": 1329397,
+          "claimed": true
+        }
+      },
+      "evidence": "outputs/hand-runtime-ch47-0.42.0.json"
+    },
+    {
+      "engine": "firefox",
+      "version": "158.0",
+      "coldStandardPreparation": "ready",
+      "postReleaseMemory": {
+        "geometries": 0,
+        "textures": 0
+      },
+      "recoveredAssets": {
+        "transport": "scene-pack-v1",
+        "packRequests": 1,
+        "complete": 23,
+        "total": 23,
+        "failed": 0,
+        "prefetch": {
+          "phase": "ready",
+          "startedMs": 14012,
+          "finishedMs": 14021,
+          "durationMs": 9,
+          "bytes": 1329397,
+          "claimed": true
+        }
+      },
+      "evidence": "outputs/hand-runtime-ff47-0.42.0.json"
+    },
+    {
+      "engine": "webkit",
+      "version": "27.2",
+      "coldStandardPreparation": "ready",
+      "postReleaseMemory": {
+        "geometries": 0,
+        "textures": 0
+      },
+      "recoveredAssets": {
+        "transport": "scene-pack-v1",
+        "packRequests": 1,
+        "complete": 23,
+        "total": 23,
+        "failed": 0,
+        "prefetch": {
+          "phase": "ready",
+          "startedMs": 8505,
+          "finishedMs": 8518,
+          "durationMs": 13,
+          "bytes": 1329397,
+          "claimed": true
+        }
+      },
+      "evidence": "outputs/hand-runtime-wk47-0.42.0.json"
+    }
+  ],
+  "fixedLiteRoutes": [
+    {
+      "variant": "baseline",
+      "release": "0.41.0",
+      "elapsedSeconds": 125.063,
+      "reached": [
+        "grove",
+        "about",
+        "observatory",
+        "work",
+        "lighthouse",
+        "garden",
+        "coast-approach",
+        "grove",
+        "about",
+        "observatory"
+      ],
+      "startupMs": 1530,
+      "blocks": [
+        {
+          "atSeconds": 60.066,
+          "frames": 4477,
+          "meanMs": 13.410542774181799,
+          "p95Ms": 20.80000000000291,
+          "long50": 1,
+          "long100": 0
+        },
+        {
+          "atSeconds": 120.101,
+          "frames": 4167,
+          "meanMs": 14.410391168706505,
+          "p95Ms": 20.89999999999418,
+          "long50": 0,
+          "long100": 0
+        },
+        {
+          "atSeconds": 125.055,
+          "frames": 412,
+          "meanMs": 12.017233009708717,
+          "p95Ms": 14.10000000000582,
+          "long50": 0,
+          "long100": 0
+        }
+      ],
+      "shaderLinks": {
+        "all": 49,
+        "afterReady": 0
+      },
+      "evidence": "outputs/hand-route-baseline-ch47-0.42.0.json"
+    },
+    {
+      "variant": "candidate",
+      "release": "0.42.0",
+      "elapsedSeconds": 125.119,
+      "reached": [
+        "grove",
+        "about",
+        "observatory",
+        "work",
+        "lighthouse",
+        "garden",
+        "coast-approach",
+        "grove",
+        "about",
+        "observatory"
+      ],
+      "startupMs": 1202,
+      "blocks": [
+        {
+          "atSeconds": 60.101,
+          "frames": 4512,
+          "meanMs": 13.315624999998679,
+          "p95Ms": 20.80000000000291,
+          "long50": 1,
+          "long100": 0
+        },
+        {
+          "atSeconds": 120.174,
+          "frames": 4264,
+          "meanMs": 14.087476547842401,
+          "p95Ms": 20.89999999999418,
+          "long50": 0,
+          "long100": 0
+        },
+        {
+          "atSeconds": 125.115,
+          "frames": 404,
+          "meanMs": 12.254455445544561,
+          "p95Ms": 14.10000000000582,
+          "long50": 0,
+          "long100": 0
+        }
+      ],
+      "shaderLinks": {
+        "all": 50,
+        "afterReady": 0
+      },
+      "evidence": "outputs/hand-route-candidate-ch47-0.42.0.json"
+    }
+  ],
+  "performanceConclusion": "One sequential pair completed the same seven-goal route in fixed lite quality. P95 values were essentially the same; no demonstrated FPS uplift. Submission and reachable attribute reductions are directly measured, not a full VRAM result.",
+  "baselineProvenance": "Runtime snapshot files compared byte-for-byte with git HEAD before build; baseline controller/world/chunks served from that snapshot. The current HTML shell and immutable source assets served on the same local origin. Actual world/report releases verified independently.",
+  "delivery": {
+    "staticFiles": 138,
+    "conservativeScenePayloadMiB": 4.51,
+    "budgetMiB": 5,
+    "assetPackSha256": "19c14b672e7b697c096144aec2bcaff4ba70ada2dc3689bf180f49c7111b91f4"
+  },
+  "clientPackage": {
+    "path": "C:\\Users\\ASUS\\Documents\\Codex\\2026-11-05\\sites-plugin-sites-openai-curated-remote\\outputs\\client-starter-0.42.0-release.zip",
+    "sha256": "2f625bc64201e0248c41c094a52ca25544040f9df93dd3af4709c15b2b10a43b",
+    "testsPassed": 242,
+    "boundToOriginalSite": false
+  },
+  "limits": [
+    "Instances have coarser part culling; one selected wave/face view submits4256 more triangles, despite near-identical pixels.",
+    "A single Windows sequential route comparison does not prove stable45FPS, physical phone30FPS, cold-driver or thermal acceptance.",
+    "Reachable geometry attribute bytes exclude other CPU allocations, internal GPU copies, textures and driver resources.",
+    "Selected model views do not establish every pose, camera or complete art approval.",
+    "Historical unexplained WebKit failures, real assistive technology, real phone and character rights/direction gates remain."
+  ]
+}

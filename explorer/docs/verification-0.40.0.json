@@ -1,0 +1,401 @@
+{
+  "release": "0.40.0",
+  "date": "2026-11-09",
+  "overallCommercialAcceptance": "partial",
+  "scope": "Make route puzzle endpoint position/direction available in visible instructions and accessible cell names; remove unavailable rotation instruction in completed cells. Puzzle generation, scoring, character, world, loading deadlines and visitor save format unchanged.",
+  "baselineCommit": "9eef673b8008bc7d687b94e1ef010307a9247733",
+  "rollbackSavedVersion": "appgprj_6aec4339cda88191909d701e46aa8039~appgver_163a615ee6388191ace7c3c7260c3b6e",
+  "baselineEvidence": "outputs/route-baseline-ch45-0.40.0.json",
+  "checks": {
+    "build": {
+      "exit": 0,
+      "summary": "Content validated; 20 generated artifacts written.\n"
+    },
+    "unit": {
+      "exit": 0,
+      "summary": "ions survive unrelated updates and are retried before export\n  ---\n  duration_ms: 1.6194\n  type: 'test'\n  ...\n# Subtest: restore discards unsaved old actions in the optimistic view instead of resurrecting them\nok 225 - restore discards unsaved old actions in the optimistic view instead of resurrecting them\n  ---\n  duration_ms: 0.5935\n  type: 'test'\n  ...\n# Subtest: chapter selection, stop, and replay actions preserve per-page intent order\nok 226 - chapter selection, stop, and replay actions preserve per-page intent order\n  ---\n  duration_ms: 0.8338\n  type: 'test'\n  ...\n# Subtest: a file backup can include pending score and replay/notes while the database remains unchanged\nok 227 - a file backup can include pending score and replay/notes while the database remains unchanged\n  ---\n  duration_ms: 1.1837\n  type: 'test'\n  ...\n# Subtest: a backup ignores old pending actions if another page restores between preparation and download\nok 228 - a backup ignores old pending actions if another page restores between preparation and download\n  ---\n  duration_ms: 0.9389\n  type: 'test'\n  ...\n1..228\n# tests 228\n# suites 0\n# pass 228\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 4594.077\n"
+    },
+    "static": {
+      "exit": 0,
+      "summary": "Generated content matches source configuration.\nStatic files: 136; conservative scene payload: 4.51 MiB / 5 MiB budget\nSyntax, local links and delivery budget passed.\n"
+    }
+  },
+  "unitTestsPassed": 228,
+  "browserChecks": [
+    {
+      "engine": "chromium",
+      "version": "156.0.8078.80",
+      "completedMaps": [
+        {
+          "seed": 19,
+          "entry": 4,
+          "exit": 11,
+          "beacons": [
+            2,
+            9,
+            10
+          ],
+          "path": [
+            4,
+            5,
+            9,
+            13,
+            14,
+            10,
+            6,
+            2,
+            3,
+            7,
+            11
+          ],
+          "turns": 14,
+          "message": "连通啦！用了 14 次转向，获得 3 枚海风星。",
+          "nativeKeyboard": true
+        },
+        {
+          "seed": 1,
+          "entry": 4,
+          "exit": 11,
+          "beacons": [
+            6,
+            8,
+            13
+          ],
+          "path": [
+            4,
+            5,
+            6,
+            10,
+            9,
+            8,
+            12,
+            13,
+            14,
+            15,
+            11
+          ],
+          "turns": 13,
+          "message": "连通啦！用了 13 次转向，获得 3 枚海风星。",
+          "nativeKeyboard": true
+        },
+        {
+          "seed": 235711,
+          "entry": 4,
+          "exit": 11,
+          "beacons": [
+            2,
+            10,
+            12
+          ],
+          "path": [
+            4,
+            8,
+            12,
+            13,
+            14,
+            10,
+            6,
+            2,
+            3,
+            7,
+            11
+          ],
+          "turns": 6,
+          "message": "连通啦！用了 6 次转向，获得 3 枚海风星。",
+          "nativeKeyboard": true
+        },
+        {
+          "seed": 4294967295,
+          "entry": 4,
+          "exit": 11,
+          "beacons": [
+            2,
+            9,
+            10
+          ],
+          "path": [
+            4,
+            5,
+            9,
+            13,
+            14,
+            10,
+            6,
+            2,
+            3,
+            7,
+            11
+          ],
+          "turns": 11,
+          "message": "连通啦！用了 11 次转向，获得 3 枚海风星。",
+          "nativeKeyboard": true
+        }
+      ],
+      "layoutStates": 24,
+      "focusedActions": 96,
+      "endpointFonts": [
+        "16px"
+      ],
+      "inputScope": "Native keyboard; solution derived solely from accessible tile names, without imports, solutionMask, data-mask, or game state.",
+      "evidence": "outputs/route-semantic-ch45-0.40.0.json"
+    },
+    {
+      "engine": "firefox",
+      "version": "158.0",
+      "completedMaps": [
+        {
+          "seed": 19,
+          "entry": 4,
+          "exit": 11,
+          "beacons": [
+            2,
+            9,
+            10
+          ],
+          "path": [
+            4,
+            5,
+            9,
+            13,
+            14,
+            10,
+            6,
+            2,
+            3,
+            7,
+            11
+          ],
+          "turns": 14,
+          "message": "连通啦！用了 14 次转向，获得 3 枚海风星。",
+          "nativeKeyboard": true
+        },
+        {
+          "seed": 1,
+          "entry": 4,
+          "exit": 11,
+          "beacons": [
+            6,
+            8,
+            13
+          ],
+          "path": [
+            4,
+            5,
+            6,
+            10,
+            9,
+            8,
+            12,
+            13,
+            14,
+            15,
+            11
+          ],
+          "turns": 13,
+          "message": "连通啦！用了 13 次转向，获得 3 枚海风星。",
+          "nativeKeyboard": true
+        },
+        {
+          "seed": 235711,
+          "entry": 4,
+          "exit": 11,
+          "beacons": [
+            2,
+            10,
+            12
+          ],
+          "path": [
+            4,
+            8,
+            12,
+            13,
+            14,
+            10,
+            6,
+            2,
+            3,
+            7,
+            11
+          ],
+          "turns": 6,
+          "message": "连通啦！用了 6 次转向，获得 3 枚海风星。",
+          "nativeKeyboard": true
+        },
+        {
+          "seed": 4294967295,
+          "entry": 4,
+          "exit": 11,
+          "beacons": [
+            2,
+            9,
+            10
+          ],
+          "path": [
+            4,
+            5,
+            9,
+            13,
+            14,
+            10,
+            6,
+            2,
+            3,
+            7,
+            11
+          ],
+          "turns": 11,
+          "message": "连通啦！用了 11 次转向，获得 3 枚海风星。",
+          "nativeKeyboard": true
+        }
+      ],
+      "layoutStates": 24,
+      "focusedActions": 96,
+      "endpointFonts": [
+        "32px"
+      ],
+      "inputScope": "Native keyboard; solution derived solely from accessible tile names, without imports, solutionMask, data-mask, or game state.",
+      "evidence": "outputs/route-semantic-ff45-0.40.0.json"
+    },
+    {
+      "engine": "webkit",
+      "version": "27.2",
+      "completedMaps": [
+        {
+          "seed": 19,
+          "entry": 4,
+          "exit": 11,
+          "beacons": [
+            2,
+            9,
+            10
+          ],
+          "path": [
+            4,
+            5,
+            9,
+            13,
+            14,
+            10,
+            6,
+            2,
+            3,
+            7,
+            11
+          ],
+          "turns": 14,
+          "message": "连通啦！用了 14 次转向，获得 3 枚海风星。",
+          "nativeKeyboard": true
+        },
+        {
+          "seed": 1,
+          "entry": 4,
+          "exit": 11,
+          "beacons": [
+            6,
+            8,
+            13
+          ],
+          "path": [
+            4,
+            5,
+            6,
+            10,
+            9,
+            8,
+            12,
+            13,
+            14,
+            15,
+            11
+          ],
+          "turns": 13,
+          "message": "连通啦！用了 13 次转向，获得 3 枚海风星。",
+          "nativeKeyboard": true
+        },
+        {
+          "seed": 235711,
+          "entry": 4,
+          "exit": 11,
+          "beacons": [
+            2,
+            10,
+            12
+          ],
+          "path": [
+            4,
+            8,
+            12,
+            13,
+            14,
+            10,
+            6,
+            2,
+            3,
+            7,
+            11
+          ],
+          "turns": 6,
+          "message": "连通啦！用了 6 次转向，获得 3 枚海风星。",
+          "nativeKeyboard": true
+        },
+        {
+          "seed": 4294967295,
+          "entry": 4,
+          "exit": 11,
+          "beacons": [
+            2,
+            9,
+            10
+          ],
+          "path": [
+            4,
+            5,
+            9,
+            13,
+            14,
+            10,
+            6,
+            2,
+            3,
+            7,
+            11
+          ],
+          "turns": 11,
+          "message": "连通啦！用了 11 次转向，获得 3 枚海风星。",
+          "nativeKeyboard": true
+        }
+      ],
+      "layoutStates": 24,
+      "focusedActions": 96,
+      "endpointFonts": [
+        "16px"
+      ],
+      "inputScope": "Native keyboard; solution derived solely from accessible tile names, without imports, solutionMask, data-mask, or game state.",
+      "evidence": "outputs/route-semantic-wk45-0.40.0.json"
+    }
+  ],
+  "totalCompletedMaps": 12,
+  "layoutStates": 72,
+  "focusedActions": 288,
+  "delivery": {
+    "staticFiles": 136,
+    "conservativeScenePayloadMiB": 4.51,
+    "budgetMiB": 5
+  },
+  "clientPackage": {
+    "path": "C:\\Users\\ASUS\\Documents\\Codex\\2026-11-05\\sites-plugin-sites-openai-curated-remote\\outputs\\client-starter-0.40.0-release.zip",
+    "sha256": "020a82cc5d8ad9029082085962b081b049c2313e738eb8a064f4a8e152b47413",
+    "testsPassed": 228,
+    "boundToOriginalSite": false
+  },
+  "initialFailure": {
+    "evidence": "outputs/route-semantic-initial-style-0.40.0.json",
+    "reason": "The initial style was appended to generated site.css and overwritten by content build; the actual browser found 14px. Final rule lives in source accessibility.css and uses a selector specific to the route paragraph. Final browsers measured 16px, Firefox native font32 measured32px."
+  },
+  "limits": [
+    "These are accessible-name snapshots and native keyboard tests, not real screen-reader or WCAG conformance acceptance.",
+    "Windows WebKit is not physical Safari. Real phone, thermal and broad graphics recovery acceptance remain incomplete.",
+    "This UI change has no new full-world FPS claim and does not clear historical unexplained graphics failures.",
+    "Original character direction selection and commercial reference rights remain unresolved."
+  ]
+}

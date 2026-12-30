@@ -1,0 +1,260 @@
+{
+  "release": "0.20.0",
+  "goalStatus": "active",
+  "testedAt": "2026-11-08",
+  "timezone": "Asia/Shanghai",
+  "automated": {
+    "tests": 130,
+    "passed": 130,
+    "added": 8,
+    "buildArtifacts": 20,
+    "staticFiles": 120,
+    "sceneMiB": 4.4,
+    "sceneBudgetMiB": 5
+  },
+  "character": {
+    "meshCount": {
+      "before": 163,
+      "after": 115
+    },
+    "fullTriangleCount": 190644,
+    "fullTriangleCountUnchanged": true,
+    "isolatedDraws": {
+      "standingBefore": 161,
+      "standingAfter": 113,
+      "waveBefore": 158,
+      "waveAfter": 110
+    },
+    "method": "Same-parent,compatible opaque fixed detail merged before garment/hair morph binding. Explicit gradientHair selection on head/locks;face,rig,independentgroups,namedcontrols,nonuniformscales,skin/instances/morph andcustomhooks excluded.",
+    "poseTests": [
+      "interpolatedmorphweights underparentmotion:worldvertexerror<1e-5",
+      "liveeyeshape afterbatching",
+      "plantedfootpositions,sit/rise,kneecoverage,bindposerestore,greeting"
+    ],
+    "visual": {
+      "images": 15,
+      "size": [
+        800,
+        900
+      ],
+      "poses": [
+        "stand",
+        "sit",
+        "wave"
+      ],
+      "views": [
+        "front",
+        "quarter",
+        "side",
+        "back",
+        "face"
+      ],
+      "changedPixelRange": [
+        0,
+        206
+      ],
+      "maxPixelsOver12": 92,
+      "maxChannelDelta": 126,
+      "notPixelIdentical": true,
+      "largestDifference": "Seatedback view,visuallyinspected;smallhair/garmentedge/AA/shadow differences. Partialfrustum views may submitmoretriangles aftermerge.",
+      "evidence": "Task outputs/character-pixels-0.20.0.json"
+    }
+  },
+  "worldVisual": {
+    "views": 4,
+    "size": [
+      1280,
+      800
+    ],
+    "cases": "work/lighthouse xstandard/lite",
+    "rgbaEqualTo019": true,
+    "evidence": "Task outputs/world-pixels-0.20.0.json",
+    "scope": "Character-firstpersonhiddeninworldcaptures;characteritselfverifiedseparatelyin15poseviews."
+  },
+  "shaderPreparation": {
+    "method": "Reflectr180getUniforms/getAttributes onceafterlinkcompletion;withKHRsliceat8ms,withoutKHRreflecteachvalidatednewprogram. Errorchecksremain;guardsbeforenextnativequery,afterreturnandyield.",
+    "desktopRoute": {
+      "preparedPrograms": 94,
+      "reflectedPrograms": 94,
+      "reflectionMs": 20.4,
+      "durationMs": 438.1,
+      "programQueriesAfterReady": 0,
+      "shaderLinksAfterReady": 0,
+      "totalLifetimePrograms": 107
+    },
+    "limits": "Warmhostsample;nativecallitselfcannotbeinterrupted.NotstartuporFPSguarantee."
+  },
+  "fixedCameraABBA": {
+    "mode": "lite",
+    "viewport": [
+      1280,
+      800
+    ],
+    "reducedMotion": true,
+    "order": [
+      "0.19",
+      "0.20",
+      "0.20",
+      "0.19"
+    ],
+    "warmupMs": 1800,
+    "sampleMs": 5000,
+    "position": {
+      "x": -4.2,
+      "z": 7.05,
+      "heading": 1.5707963267948966
+    },
+    "sceneDraws": {
+      "before": 308,
+      "after": 260
+    },
+    "triangles": 610318,
+    "cpuMedianMs": [
+      3.4,
+      3.4,
+      2.8,
+      3.1
+    ],
+    "cpuP95Ms": [
+      7.6,
+      6.1,
+      4.6,
+      6.2
+    ],
+    "gpuMedianMs": [
+      10.674739,
+      10.704114,
+      10.111041,
+      10.327239
+    ],
+    "gpuSamples": [
+      36,
+      36,
+      38,
+      38
+    ],
+    "evidence": "Task outputs/render-abba-0.20.0.json",
+    "scope": "GPUrangesoverlap,nouniversalspeedupclaimorstableFPSacceptance."
+  },
+  "route": {
+    "method": "Physicalkeyboardsteering,7goals,minimum90s,max120s. Separatepages,nosimultaneous3Dload;autoeventuallylite.Baselineandcandidate differsteering/positions/adaptation,notisolatedcausalFPSproof.",
+    "baseline": {
+      "seconds": 90.035,
+      "reached": 7,
+      "blockP95Ms": [
+        34.9,
+        27.8,
+        27.9,
+        27.8,
+        27.8
+      ],
+      "maxFrameMs": 131.9,
+      "long50": 33,
+      "long100": 6
+    },
+    "batchOnly": {
+      "seconds": 90.081,
+      "reached": 7,
+      "blockP95Ms": [
+        34.8,
+        27.9,
+        41.6,
+        34.7,
+        34.7
+      ],
+      "maxFrameMs": 118
+    },
+    "finalRenderPath": {
+      "seconds": 90.062,
+      "reached": 7,
+      "blockP95Ms": [
+        34.8,
+        34.7,
+        34.6,
+        27.7,
+        27.8
+      ],
+      "maxFrameMs": 145.9,
+      "long50": 40,
+      "long100": 4
+    },
+    "stable45FPSProven": false,
+    "scope": "Finalroutepredatesonlysubsequentcancellationguards/resourcecleanup,renderloop/batch/reflectionpathunchanged;finalsourcealsocheckedwithnativecurrentrecovery/churn/publicreports.",
+    "evidence": [
+      "Task outputs/route-native-baseline-0.20.0.json",
+      "Task outputs/route-batch-candidate-0.20.0.json",
+      "Task outputs/route-native-final-0.20.0.json"
+    ],
+    "diagnosticOnly": "CPUProfilerbaselineandcandidateprobewithparallelrootchecksretainedbutexcludedfromFPSacceptance."
+  },
+  "resourceCleanup": {
+    "newOwnership": "SharedSkeleton.dispose releasesboneTextureonceincludingmaterial/extrareferences;LightShadow.dispose releasesmap/mapPass targets.",
+    "cycles": 12,
+    "oldGeometryCountEveryCycle": 0,
+    "oldTextureCountEveryCycle": 0,
+    "newGeometryCounts": [
+      321,
+      322
+    ],
+    "newTextureCountEveryCycle": 64,
+    "backingStorageBytesEveryCycle": 17308010,
+    "heapTailBytes": [
+      15749668,
+      15725572,
+      15687484,
+      15737000
+    ],
+    "successfulWorldImports": 1,
+    "packRequests": 13,
+    "errors": [],
+    "evidence": "Task outputs/churn-12-0.20.0.json",
+    "scope": "ForcedGCfinitecycles;notVRAM,all-dayleakorheatproof."
+  },
+  "nativeReflectionCancellation": {
+    "engine": "WebKit27.2",
+    "injection": "Blockfirstshaderreflectionprogramlogquery20.5s.",
+    "failure": {
+      "stage": "shaders",
+      "reason": "timeout",
+      "elapsedMs": 23021,
+      "configuredDeadlineMs": 20000
+    },
+    "oldContextLost": true,
+    "queriesAfterLoss": 0,
+    "readingAccessible": true,
+    "retry": {
+      "completeAssets": 23,
+      "failedAssets": 0,
+      "programs": 94,
+      "reflectedPrograms": 94
+    },
+    "evidence": "Task outputs/reflection-cancel-webkit-0.20.0.json",
+    "scope": "Acquiredbeforelatercleanup-onlychange;finalresourcecleanupverifiedincurrent12cycleChromeandWebKitactivestudio/recovery."
+  },
+  "browserRecovery": {
+    "engines": [
+      "Chromium156",
+      "Firefox158",
+      "WebKit27.2"
+    ],
+    "coverage": [
+      "modulefailure/retry",
+      "actualWebGLloss/retry",
+      "entryfailure/fullrefresh",
+      "2Dplannopack/renderer",
+      "4studiorebuilds",
+      "16modelfits/engine",
+      "actualreadyreport23complete0failed,andprepared/reflectedprogramcountmatch"
+    ],
+    "evidence": "Task outputs/recovery-final-{chromium,firefox,webkit}-0.20.0.json",
+    "qaBoundary": "EarlierWebKitsuite falselytreatedprefetchabortduringinjectedfailureasanormalassetfailure.Finalharnessrecordsrequestownerphase,onlyexemptsabortedpackinexplicitfailurestages,andstrictlychecksnormalreportcontents. Failedclassificationrecordretained."
+  },
+  "remaining": [
+    "Stable45desktop/30targetmobileFPS;routeP95/longframesstillfailfullacceptance.",
+    "Realphones/Safari,fullycoldhardware,heat/longdurationresources.",
+    "All-art/motion/fullaccessibilityandgameinteractionreview.",
+    "Finalcontentandcharacterreferencecommercialrights.",
+    "Client-ownedcontentandhostingbindingforcustomeruse."
+  ],
+  "publication": "Exactsource/archive/version/terminaldeployment,independentcustomerstarterandpublicreportsrecordedinTask outputs/release-0.20.0.json afterpublication."
+}

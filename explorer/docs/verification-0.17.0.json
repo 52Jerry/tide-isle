@@ -1,0 +1,940 @@
+{
+  "release": "0.17.0",
+  "goalStatus": "active",
+  "testedAt": "2026-11-07",
+  "automated": {
+    "tests": 108,
+    "passed": 108,
+    "added": 11,
+    "buildArtifacts": 19,
+    "staticFiles": 119,
+    "sceneMiB": 4.38,
+    "sceneBudgetMiB": 5
+  },
+  "transport": {
+    "members": 23,
+    "originalBytes": 1324948,
+    "packedBytes": 1329397,
+    "headerBytes": 4449,
+    "requestsPerScene": 1,
+    "memberByteProof": "Task outputs/asset-byte-comparison-0.17.0.json:all23 lengths andSHA256 equal0.16 delivery files",
+    "sourceDirectory": "source-assets/delivery",
+    "pack": "dist/assets/scene-pack.bin",
+    "index": "dist/assets/scene-pack.json",
+    "integrity": "Format,size,bounds,uniqueness,CRC32 per member;SHA256 provenance in index. Build compares binary bytes,not UTF8 text.",
+    "deadlines": "7s request,12s main entry,20s scene unchanged;asset request now checks real elapsed time."
+  },
+  "decoding": {
+    "default": "Original ImageBitmap with HTML image fallback;no resize/recompression",
+    "concurrency": 2,
+    "ownership": "Abort rejects waiting and active outer promises immediately;late bitmaps close and cannot recreate a disposed scene;pack cache released after startup/disposal.",
+    "measurements": {
+      "firstMixed": "Task outputs/decode-first-webkit-0.17.0.json",
+      "isolated": "Task outputs/decode-isolated-webkit-0.17.0.json",
+      "bounded": "Task outputs/decode-limited-webkit-0.17.0.json"
+    },
+    "limitation": "API speed order reversed between samples;HTML-first experiment discarded. Two-slot isolatedsample513ms,max20ms-heartbeat122ms;not cross-device speed multiplier or hard latency bound."
+  },
+  "webkitStartup": {
+    "sample": {
+      "engine": "27.2",
+      "domMs": 3054,
+      "totalMs": 18001,
+      "logs": [],
+      "failed": [],
+      "timeline": [
+        {
+          "ms": 3049,
+          "label": "正在准备小岛"
+        },
+        {
+          "ms": 4072,
+          "entry": "ready",
+          "runtime": "loading",
+          "label": "正在准备小岛"
+        },
+        {
+          "ms": 10974,
+          "entry": "ready",
+          "runtime": "loading",
+          "label": "正在载入风景 · 1 / 23"
+        },
+        {
+          "ms": 14827,
+          "entry": "ready",
+          "runtime": "loading",
+          "label": "正在载入风景 · 2 / 23"
+        },
+        {
+          "ms": 14838,
+          "entry": "ready",
+          "runtime": "loading",
+          "label": "正在载入风景 · 3 / 23"
+        },
+        {
+          "ms": 14871,
+          "entry": "ready",
+          "runtime": "loading",
+          "label": "正在载入风景 · 4 / 23"
+        },
+        {
+          "ms": 14879,
+          "entry": "ready",
+          "runtime": "loading",
+          "label": "正在载入风景 · 5 / 23"
+        },
+        {
+          "ms": 14925,
+          "entry": "ready",
+          "runtime": "loading",
+          "label": "正在载入风景 · 6 / 23"
+        },
+        {
+          "ms": 14932,
+          "entry": "ready",
+          "runtime": "loading",
+          "label": "正在载入风景 · 7 / 23"
+        },
+        {
+          "ms": 14962,
+          "entry": "ready",
+          "runtime": "loading",
+          "label": "正在载入风景 · 8 / 23"
+        },
+        {
+          "ms": 14967,
+          "entry": "ready",
+          "runtime": "loading",
+          "label": "正在载入风景 · 9 / 23"
+        },
+        {
+          "ms": 14991,
+          "entry": "ready",
+          "runtime": "loading",
+          "label": "正在载入风景 · 10 / 23"
+        },
+        {
+          "ms": 14999,
+          "entry": "ready",
+          "runtime": "loading",
+          "label": "正在载入风景 · 11 / 23"
+        },
+        {
+          "ms": 15027,
+          "entry": "ready",
+          "runtime": "loading",
+          "label": "正在载入风景 · 12 / 23"
+        },
+        {
+          "ms": 15034,
+          "entry": "ready",
+          "runtime": "loading",
+          "label": "正在载入风景 · 13 / 23"
+        },
+        {
+          "ms": 15070,
+          "entry": "ready",
+          "runtime": "loading",
+          "label": "正在载入风景 · 14 / 23"
+        },
+        {
+          "ms": 15080,
+          "entry": "ready",
+          "runtime": "loading",
+          "label": "正在载入风景 · 15 / 23"
+        },
+        {
+          "ms": 15117,
+          "entry": "ready",
+          "runtime": "loading",
+          "label": "正在载入风景 · 16 / 23"
+        },
+        {
+          "ms": 15122,
+          "entry": "ready",
+          "runtime": "loading",
+          "label": "正在载入风景 · 17 / 23"
+        },
+        {
+          "ms": 15146,
+          "entry": "ready",
+          "runtime": "loading",
+          "label": "正在载入风景 · 18 / 23"
+        },
+        {
+          "ms": 15150,
+          "entry": "ready",
+          "runtime": "loading",
+          "label": "正在载入风景 · 19 / 23"
+        },
+        {
+          "ms": 15178,
+          "entry": "ready",
+          "runtime": "loading",
+          "label": "正在载入风景 · 20 / 23"
+        },
+        {
+          "ms": 15188,
+          "entry": "ready",
+          "runtime": "loading",
+          "label": "正在载入风景 · 21 / 23"
+        },
+        {
+          "ms": 15221,
+          "entry": "ready",
+          "runtime": "loading",
+          "label": "正在载入风景 · 22 / 23"
+        },
+        {
+          "ms": 15302,
+          "entry": "ready",
+          "runtime": "loading",
+          "label": "正在载入风景 · 23 / 23"
+        },
+        {
+          "ms": 15681,
+          "entry": "ready",
+          "runtime": "loading",
+          "label": "正在准备光影"
+        },
+        {
+          "ms": 17880,
+          "entry": "ready",
+          "runtime": "ready",
+          "label": "正在准备光影"
+        }
+      ],
+      "now": 18542,
+      "visibility": "visible",
+      "assetRequests": [
+        {
+          "url": "http://127.0.0.1:8766/assets/scene-pack.bin?v=assets-v17",
+          "duration": 1016
+        }
+      ],
+      "resources": [
+        {
+          "url": "site.css?v=assets-v17",
+          "start": 1023,
+          "duration": 1010
+        },
+        {
+          "url": "site-entry.js?v=assets-v17",
+          "start": 1023,
+          "duration": 2024
+        },
+        {
+          "url": "app.js?v=assets-v17",
+          "start": 3050,
+          "duration": 1010
+        },
+        {
+          "url": "world.js?v=assets-v17&attempt=1",
+          "start": 4075,
+          "duration": 1026
+        },
+        {
+          "url": "chunk-UIXSMTV7.js",
+          "start": 8853,
+          "duration": 1019
+        },
+        {
+          "url": "scene-pack.bin?v=assets-v17",
+          "start": 9920,
+          "duration": 1016
+        }
+      ]
+    },
+    "scope": "Native asset request,no asset interception,one18s navigation sample:scene starts~4.07s,ready~17.88s,23successful assets. Recorded before final immediate-active-promise rejection enhancement;normal rendering path unchanged. Final native smoke and fault/retry cover final code.",
+    "initialFailures": "Task outputs/startup-pack-bitmap-webkit-0.17.0.json,startup-pack-image-webkit-0.17.0.json,startup-native-webkit-0.17.0.json retained;not counted as passes.",
+    "limitation": "Startup remains long/variable;Windows WebKit is not physical Safari."
+  },
+  "visual": {
+    "scope": "Chrome1280x800,work/lighthouse × standard/lite,4frozen frames against0.16;all pixels equal,drawcalls/triangles equal. Not all-angle art acceptance.",
+    "evidence": "Task outputs/asset-pixels-0.17.0.json",
+    "views": [
+      {
+        "view": "work",
+        "quality": "standard",
+        "render": {
+          "calls": 294,
+          "triangles": 766438
+        },
+        "assets": {
+          "transport": "scene-pack-v1",
+          "packRequests": 1,
+          "complete": 23,
+          "total": 23,
+          "failed": 0
+        }
+      },
+      {
+        "view": "lighthouse",
+        "quality": "standard",
+        "render": {
+          "calls": 375,
+          "triangles": 981182
+        },
+        "assets": {
+          "transport": "scene-pack-v1",
+          "packRequests": 1,
+          "complete": 23,
+          "total": 23,
+          "failed": 0
+        }
+      },
+      {
+        "view": "work",
+        "quality": "lite",
+        "render": {
+          "calls": 294,
+          "triangles": 538404
+        },
+        "assets": {
+          "transport": "scene-pack-v1",
+          "packRequests": 1,
+          "complete": 23,
+          "total": 23,
+          "failed": 0
+        }
+      },
+      {
+        "view": "lighthouse",
+        "quality": "lite",
+        "render": {
+          "calls": 378,
+          "triangles": 635994
+        },
+        "assets": {
+          "transport": "scene-pack-v1",
+          "packRequests": 1,
+          "complete": 23,
+          "total": 23,
+          "failed": 0
+        }
+      }
+    ]
+  },
+  "recoverySmoke": {
+    "chromium": {
+      "engine": "chromium",
+      "version": "156.0.8078.80",
+      "moduleFailure": true,
+      "retry": true,
+      "contextRecovery": true,
+      "loaded": {
+        "styles": 1,
+        "entry": "ready",
+        "runtime": "ready",
+        "world": [
+          "world.js?v=assets-v17&attempt=1",
+          "world.js?v=assets-v17&attempt=2"
+        ]
+      },
+      "assetFailures": [],
+      "unexpectedErrors": [],
+      "entryFailure": true,
+      "entryRecovery": true,
+      "planSkipsRenderer": true,
+      "studioPreparation": {
+        "ms": "633.8",
+        "programs": "23"
+      },
+      "modelFits": [
+        {
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "id": "work",
+          "view": "front",
+          "fit": 0.82
+        },
+        {
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "id": "work",
+          "view": "side",
+          "fit": 0.82
+        },
+        {
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "id": "work",
+          "view": "top",
+          "fit": 0.82
+        },
+        {
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "id": "work",
+          "view": "orbit",
+          "fit": 0.832
+        },
+        {
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "id": "lighthouse",
+          "view": "front",
+          "fit": 0.82
+        },
+        {
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "id": "lighthouse",
+          "view": "side",
+          "fit": 0.82
+        },
+        {
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "id": "lighthouse",
+          "view": "top",
+          "fit": 0.82
+        },
+        {
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "id": "lighthouse",
+          "view": "orbit",
+          "fit": 0.852
+        },
+        {
+          "viewport": {
+            "width": 320,
+            "height": 568
+          },
+          "id": "work",
+          "view": "front",
+          "fit": 0.82
+        },
+        {
+          "viewport": {
+            "width": 320,
+            "height": 568
+          },
+          "id": "work",
+          "view": "side",
+          "fit": 0.82
+        },
+        {
+          "viewport": {
+            "width": 320,
+            "height": 568
+          },
+          "id": "work",
+          "view": "top",
+          "fit": 0.82
+        },
+        {
+          "viewport": {
+            "width": 320,
+            "height": 568
+          },
+          "id": "work",
+          "view": "orbit",
+          "fit": 0.872
+        },
+        {
+          "viewport": {
+            "width": 320,
+            "height": 568
+          },
+          "id": "lighthouse",
+          "view": "front",
+          "fit": 0.82
+        },
+        {
+          "viewport": {
+            "width": 320,
+            "height": 568
+          },
+          "id": "lighthouse",
+          "view": "side",
+          "fit": 0.82
+        },
+        {
+          "viewport": {
+            "width": 320,
+            "height": 568
+          },
+          "id": "lighthouse",
+          "view": "top",
+          "fit": 0.82
+        },
+        {
+          "viewport": {
+            "width": 320,
+            "height": 568
+          },
+          "id": "lighthouse",
+          "view": "orbit",
+          "fit": 0.87
+        }
+      ],
+      "studioRebuilds": 4,
+      "studioModuleRequests": 1
+    },
+    "firefox": {
+      "engine": "firefox",
+      "version": "158.0",
+      "moduleFailure": true,
+      "retry": true,
+      "contextRecovery": true,
+      "loaded": {
+        "styles": 1,
+        "entry": "ready",
+        "runtime": "ready",
+        "world": [
+          "world.js?v=assets-v17&attempt=1",
+          "world.js?v=assets-v17&attempt=2"
+        ]
+      },
+      "assetFailures": [],
+      "unexpectedErrors": [],
+      "entryFailure": true,
+      "entryRecovery": true,
+      "planSkipsRenderer": true,
+      "studioPreparation": {
+        "ms": "3021",
+        "programs": "23"
+      },
+      "modelFits": [
+        {
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "id": "work",
+          "view": "front",
+          "fit": 0.82
+        },
+        {
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "id": "work",
+          "view": "side",
+          "fit": 0.82
+        },
+        {
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "id": "work",
+          "view": "top",
+          "fit": 0.82
+        },
+        {
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "id": "work",
+          "view": "orbit",
+          "fit": 0.832
+        },
+        {
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "id": "lighthouse",
+          "view": "front",
+          "fit": 0.82
+        },
+        {
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "id": "lighthouse",
+          "view": "side",
+          "fit": 0.82
+        },
+        {
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "id": "lighthouse",
+          "view": "top",
+          "fit": 0.82
+        },
+        {
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "id": "lighthouse",
+          "view": "orbit",
+          "fit": 0.852
+        },
+        {
+          "viewport": {
+            "width": 320,
+            "height": 568
+          },
+          "id": "work",
+          "view": "front",
+          "fit": 0.82
+        },
+        {
+          "viewport": {
+            "width": 320,
+            "height": 568
+          },
+          "id": "work",
+          "view": "side",
+          "fit": 0.82
+        },
+        {
+          "viewport": {
+            "width": 320,
+            "height": 568
+          },
+          "id": "work",
+          "view": "top",
+          "fit": 0.82
+        },
+        {
+          "viewport": {
+            "width": 320,
+            "height": 568
+          },
+          "id": "work",
+          "view": "orbit",
+          "fit": 0.872
+        },
+        {
+          "viewport": {
+            "width": 320,
+            "height": 568
+          },
+          "id": "lighthouse",
+          "view": "front",
+          "fit": 0.82
+        },
+        {
+          "viewport": {
+            "width": 320,
+            "height": 568
+          },
+          "id": "lighthouse",
+          "view": "side",
+          "fit": 0.82
+        },
+        {
+          "viewport": {
+            "width": 320,
+            "height": 568
+          },
+          "id": "lighthouse",
+          "view": "top",
+          "fit": 0.82
+        },
+        {
+          "viewport": {
+            "width": 320,
+            "height": 568
+          },
+          "id": "lighthouse",
+          "view": "orbit",
+          "fit": 0.87
+        }
+      ],
+      "studioRebuilds": 4,
+      "studioModuleRequests": 1
+    },
+    "webkit": {
+      "engine": "webkit",
+      "version": "27.2",
+      "moduleFailure": true,
+      "retry": true,
+      "contextRecovery": true,
+      "loaded": {
+        "styles": 1,
+        "entry": "ready",
+        "runtime": "ready",
+        "world": [
+          "world.js?v=assets-v17&attempt=2"
+        ]
+      },
+      "assetFailures": [],
+      "unexpectedErrors": [],
+      "entryFailure": true,
+      "entryRecovery": true,
+      "planSkipsRenderer": true,
+      "studioPreparation": {
+        "ms": "688",
+        "programs": "23"
+      },
+      "modelFits": [
+        {
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "id": "work",
+          "view": "front",
+          "fit": 0.82
+        },
+        {
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "id": "work",
+          "view": "side",
+          "fit": 0.82
+        },
+        {
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "id": "work",
+          "view": "top",
+          "fit": 0.82
+        },
+        {
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "id": "work",
+          "view": "orbit",
+          "fit": 0.832
+        },
+        {
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "id": "lighthouse",
+          "view": "front",
+          "fit": 0.82
+        },
+        {
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "id": "lighthouse",
+          "view": "side",
+          "fit": 0.82
+        },
+        {
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "id": "lighthouse",
+          "view": "top",
+          "fit": 0.82
+        },
+        {
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "id": "lighthouse",
+          "view": "orbit",
+          "fit": 0.852
+        },
+        {
+          "viewport": {
+            "width": 320,
+            "height": 568
+          },
+          "id": "work",
+          "view": "front",
+          "fit": 0.82
+        },
+        {
+          "viewport": {
+            "width": 320,
+            "height": 568
+          },
+          "id": "work",
+          "view": "side",
+          "fit": 0.82
+        },
+        {
+          "viewport": {
+            "width": 320,
+            "height": 568
+          },
+          "id": "work",
+          "view": "top",
+          "fit": 0.82
+        },
+        {
+          "viewport": {
+            "width": 320,
+            "height": 568
+          },
+          "id": "work",
+          "view": "orbit",
+          "fit": 0.872
+        },
+        {
+          "viewport": {
+            "width": 320,
+            "height": 568
+          },
+          "id": "lighthouse",
+          "view": "front",
+          "fit": 0.82
+        },
+        {
+          "viewport": {
+            "width": 320,
+            "height": 568
+          },
+          "id": "lighthouse",
+          "view": "side",
+          "fit": 0.82
+        },
+        {
+          "viewport": {
+            "width": 320,
+            "height": 568
+          },
+          "id": "lighthouse",
+          "view": "top",
+          "fit": 0.82
+        },
+        {
+          "viewport": {
+            "width": 320,
+            "height": 568
+          },
+          "id": "lighthouse",
+          "view": "orbit",
+          "fit": 0.87
+        }
+      ],
+      "studioRebuilds": 4,
+      "studioModuleRequests": 1
+    },
+    "scope": "Native module failure/retry,real context loss/retry,entry failure/full refresh,6building selections,4studio opens and16 model-fit checks per engine at1280x800/320x568. No asset interception. Reports show23complete,0failed,1pack request after main recovery."
+  },
+  "faults": {
+    "webkit": {
+      "engine": "webkit",
+      "version": "27.2",
+      "cases": [
+        {
+          "mode": "missing",
+          "ms": 16242,
+          "assets": {
+            "transport": "scene-pack-v1",
+            "packRequests": 1,
+            "complete": 23,
+            "total": 23,
+            "failed": 23
+          },
+          "report": "output/playwright/webkit-asset-missing-17.json",
+          "errors": []
+        },
+        {
+          "mode": "corrupt",
+          "ms": 19604,
+          "assets": {
+            "transport": "scene-pack-v1",
+            "packRequests": 1,
+            "complete": 23,
+            "total": 23,
+            "failed": 1
+          },
+          "report": "output/playwright/webkit-asset-corrupt-17.json",
+          "errors": []
+        },
+        {
+          "mode": "decode-abort",
+          "ms": 39138,
+          "assets": {
+            "transport": "scene-pack-v1",
+            "packRequests": 1,
+            "complete": 23,
+            "total": 23,
+            "failed": 0
+          },
+          "abortEvidence": {
+            "runtime": "unavailable",
+            "pending": 2,
+            "contexts": 1,
+            "lost": true,
+            "canvasHidden": true,
+            "readVisible": true,
+            "late": {
+              "closed": [
+                true,
+                true
+              ],
+              "contexts": 1,
+              "runtime": "unavailable"
+            }
+          },
+          "report": "output/playwright/webkit-asset-decode-abort-17.json",
+          "errors": []
+        }
+      ]
+    },
+    "scope": "Injected503pack⇒23 logical failures/procedural scene;one corrupted member⇒1failure;two hung decoders⇒20s scene cancellation,oldGLlost,reading visible,late bitmaps closed,no spontaneous new context,explicit retry23successful. Active decoder promise cancellation and alternate races also covered in unit tests."
+  },
+  "churn": {
+    "cycles": 12,
+    "contextsAllLost": true,
+    "oldGeometriesAllZero": true,
+    "newMemory": {
+      "geometries": 370,
+      "textures": 103
+    },
+    "heapBytes": [
+      15086380,
+      15622292,
+      16033004,
+      16465120,
+      16932128,
+      17369024,
+      17575752,
+      18181044,
+      16197772,
+      16153368,
+      16159384,
+      16457796
+    ],
+    "worldModuleRequests": 1,
+    "errors": [],
+    "scope": "Chrome headless12 real loss/rebuild/lite/photos,forcedGC;old textures3then2. Limited trend,not long-run no-leak or full VRAM proof. Asset success counters checked separately in browser reports."
+  },
+  "handoff": {
+    "archive": "outputs/client-starter-0.17.0-final.zip",
+    "proof": "Independent generation,108tests,syntax/links/budget and original-site identity scan in handoff-verification.json",
+    "remaining": "Placeholder client content,hosting binding,device/art/rights acceptance;prototype SVG replacement remains required."
+  },
+  "limits": [
+    "No new stable45FPS/phone30FPS acceptance;per-frame render/physics unchanged and4fixed visuals match0.16.",
+    "Cold startup variance,long-run thermals/fullVRAM,physical Safari/phone still open.",
+    "Full art/motion/accessibility,final real content and character-reference commercial rights remain open."
+  ],
+  "productionEvidence": "Task outputs/release-0.17.0.json stores pushed source,saved version,native deployment,public photo and full-asset checks."
+}

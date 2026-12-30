@@ -1,0 +1,183 @@
+{
+  "release": "0.21.0",
+  "goalStatus": "active",
+  "testedAt": "2026-11-08",
+  "timezone": "Asia/Shanghai",
+  "automated": {
+    "tests": 130,
+    "passed": 130,
+    "added": 0,
+    "buildArtifacts": 20,
+    "staticFiles": 121,
+    "sceneMiB": 4.4,
+    "sceneBudgetMiB": 5
+  },
+  "sky": {
+    "changes": [
+      "Visible sky and water share the original panorama and rotation.",
+      "Horizon haze meets the far-water linear colour.",
+      "Remove panorama background hidden underneath the dome.",
+      "Photo shader does not execute procedural cloud noise.",
+      "Keep procedural sky on missing/corrupt photo.",
+      "Atmosphere owns and disposes fallback canvas texture and PMREM target."
+    ],
+    "assetsReencoded": false,
+    "newThirdPartyAssets": false,
+    "characterAndWorldGeometryChanged": false,
+    "visual": {
+      "views": 4,
+      "size": [
+        1280,
+        800
+      ],
+      "qualities": [
+        "standard",
+        "lite"
+      ],
+      "locations": [
+        "work",
+        "lighthouse"
+      ],
+      "evidence": "Task outputs/sky-visual-0.21.0.json"
+    }
+  },
+  "performance": {
+    "fixedCamera": {
+      "order": [
+        "0.20",
+        "0.21",
+        "0.21",
+        "0.20"
+      ],
+      "viewport": [
+        1280,
+        800
+      ],
+      "quality": "lite",
+      "reducedMotion": true,
+      "warmupSeconds": 1.8,
+      "sampleSeconds": 5,
+      "samples": [
+        {
+          "version": "baseline",
+          "cpuMedianMs": 3.0999999940395355,
+          "gpuMedianMs": 10.683593,
+          "gpuSamples": 37,
+          "render": {
+            "calls": 260,
+            "triangles": 610318
+          }
+        },
+        {
+          "version": "candidate",
+          "cpuMedianMs": 3.199999988079071,
+          "gpuMedianMs": 9.864322,
+          "gpuSamples": 39,
+          "render": {
+            "calls": 259,
+            "triangles": 610306
+          }
+        },
+        {
+          "version": "candidate",
+          "cpuMedianMs": 3,
+          "gpuMedianMs": 9.77427,
+          "gpuSamples": 39,
+          "render": {
+            "calls": 259,
+            "triangles": 610306
+          }
+        },
+        {
+          "version": "baseline",
+          "cpuMedianMs": 3.0999999940395355,
+          "gpuMedianMs": 10.302083,
+          "gpuSamples": 37,
+          "render": {
+            "calls": 260,
+            "triangles": 610318
+          }
+        }
+      ],
+      "evidence": "Task outputs/sky-final-abba-0.21.0.json",
+      "limit": "Limited same-machine fixed-camera samples;not universal speedup or stable-FPS proof."
+    },
+    "route": {
+      "elapsedSeconds": 90.062,
+      "reached": [
+        "grove",
+        "about",
+        "observatory",
+        "work",
+        "lighthouse",
+        "garden",
+        "coast-approach"
+      ],
+      "p95Ms": [
+        27.899999999999636,
+        20.900000000001455,
+        20.80000000000291,
+        20.89999999999418,
+        20.90000000000873
+      ],
+      "maximumMs": 76.40000000000009,
+      "quality": {
+        "requested": "auto",
+        "effective": "lite",
+        "framesSampled": 120,
+        "activeFrames": 5944,
+        "activeSeconds": 90.47,
+        "longFrames50ms": 1,
+        "longFrames100ms": 0,
+        "maxFrameMs": 76.4,
+        "frameMedianMs": 14.1,
+        "frameP95Ms": 20.9
+      },
+      "shaderLinksAfterReady": 0,
+      "programQueriesAfterReady": 0,
+      "errors": [],
+      "evidence": "Task outputs/route-native-final-0.21.0.json",
+      "harness": "Same seven destinations and90-second route. Sends keyboard changes only;focus once instead of every100ms. Not directly comparable with previous repeated focus/keydown driver."
+    },
+    "stableDesktop45FpsProven": false,
+    "targetPhone30FpsProven": false
+  },
+  "recovery": {
+    "engines": [
+      "Chromium156",
+      "Firefox158",
+      "Windows WebKit27.2"
+    ],
+    "cases": [
+      "normal photo",
+      "one corrupt sky member",
+      "whole scene pack503"
+    ],
+    "cyclesPerCase": 3,
+    "oldGeometryAndTextureCountsZero": true,
+    "deadlinesChanged": false,
+    "chromium": "All9cycles passed.",
+    "firefox": "All9cycles passed.",
+    "webkit": "Photo and sky-corrupt:3cycles each passed. Initial all-missing run timed out waiting ready;retained. Isolated all-missing diagnosis then passed3cycles. Cause of first timeout not established.",
+    "evidence": [
+      "Task outputs/sky-behavior-chromium-0.21.0.json",
+      "Task outputs/sky-behavior-firefox-0.21.0.json",
+      "Task outputs/sky-behavior-webkit-0.21.0.json",
+      "Task outputs/sky-webkit-diagnose-0.21.0.json"
+    ],
+    "limit": "Warm/repeated simulated-engine tests do not establish cold-driver stability,trueSafari,phone or all-day memory."
+  },
+  "discardedExperiment": {
+    "name": "8m spatial instance partition",
+    "reason": "More draw calls and no clear CPU/GPU gain.",
+    "includedInRelease": false,
+    "prototype": "Task outputs/prototypes/spatial-0.21"
+  },
+  "remaining": [
+    "Stable45desktop and30targetphoneFPS.",
+    "Truephones/Safari,cold-driver loading and long-duration heat/resources.",
+    "Fullart/motion,accessibility and all-game review.",
+    "Characterreference commercialrights and final content."
+  ],
+  "publication": "Exact source/archive/version/deployment and independent customer package recorded in Task outputs/release-0.21.0.json after publication."
+}

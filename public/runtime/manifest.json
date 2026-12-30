@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "compiler": "esbuild@0.28.2",
+  "entries": [
+    "app.js",
+    "world.js",
+    "architecture-studio.js",
+    "architecture-renderer.js",
+    "../site-entry.js",
+    "../pet-world-recovery.js"
+  ],
+  "entryImports": {
+    "app.js": [],
+    "architecture-studio.js": [],
+    "world.js": [
+      "runtime/chunk-YFAPM7KZ.js"
+    ],
+    "architecture-renderer.js": [
+      "runtime/chunk-YFAPM7KZ.js"
+    ],
+    "site-entry.js": [],
+    "pet-world-recovery.js": []
+  },
+  "files": [
+    "pet-world-recovery.js",
+    "runtime/app.js",
+    "runtime/architecture-renderer.js",
+    "runtime/architecture-studio.js",
+    "runtime/chunk-YFAPM7KZ.js",
+    "runtime/world.js",
+    "site-entry.js"
+  ]
+}

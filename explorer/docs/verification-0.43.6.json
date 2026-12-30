@@ -1,0 +1,27 @@
+{
+  "release": "0.43.6",
+  "baseline": "0.43.5 / 1da53ec2822d0f193ca365fff384c9bb251d749d",
+  "scope": "Original-island perspective camera continuity and wall avoidance",
+  "changes": [
+    "Damped orbit/radius follow with a short collision forecast and a collision check after smoothing",
+    "Horizontal clearance for portrait/rest orbit selection instead of picking a grazing wall corner",
+    "Blend the automatic portrait-to-walking transition and its FOV; retain manual view changes and reduced-motion endpoints",
+    "Reuse vectors and skip redundant forecasting when settled; no new scene geometry, textures or runtime dependencies"
+  ],
+  "verification": {
+    "unitTestsPassed": 270,
+    "officialBuild": "passed",
+    "syntaxLinksAndBudget": "passed; 152 static files, 4.59 MiB / 5 MiB",
+    "localIntegration": "Task outputs/motion436-integration-local.json: 12 checks passed",
+    "localActualWalk": "Task outputs/motion436-walk-local.json: four checks passed",
+    "localAutomaticView": "Task outputs/motion436-auto-local.json: five checks passed, actual keyboard start and screenshots",
+    "newTests": 3,
+    "geometryCoverage": "Actual six architecture models, 30/60/120 Hz turning plus 60 Hz perimeter walking; independent forward/reverse sight-line queries",
+    "baselineProbe": "Task outputs/camera-baseline0436.json: 4.838 scene-unit worst third-person frame jump; 35 portrait and 28 combined rest blocked samples in 60 Hz paths",
+    "candidateProbe": "Task outputs/camera-candidate0436.json: zero blocked samples; worst per-frame translation across the six 60 Hz paths below 0.251 scene units",
+    "renderedComparison": "Task outputs/camera-browser0436.json: four checks passed using the actual original character and architecture; screenshot output/playwright/camera-comparison0436.png"
+  },
+  "releaseEvidence": "Task outputs/release-0.43.6.json",
+  "limits": "Sampled geometry and desktop rendering are not proof for every tree, wall, motion, real device or visual acceptance. Forecasting adds ray queries during motion; no FPS improvement is claimed. Pet/account integration remains deferred.",
+  "overallGoalComplete": false
+}

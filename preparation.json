@@ -1,0 +1,14 @@
+{
+  "status": "增加最多两帧待完成的GPU绘制控制，并按实际提交画面的间隔统计自动画质；494项检查通过，正常操作与固定单画面对照已验证。高压力第三窗口仍超时。",
+  "checks": {
+    "tests": 494,
+    "failed": 0,
+    "typesPassed": true,
+    "fullBuildPassed": true,
+    "payloadMiB": 4.84,
+    "budgetMiB": 5
+  },
+  "evidence": "../../outputs/frame-queue-review-20261118.json",
+  "publicDeployment": false,
+  "overallGoalComplete": false
+}

@@ -1,0 +1,156 @@
+{
+  "release": "0.10.0",
+  "goalStatus": "active",
+  "testedAt": "2026-11-07",
+  "environment": "Windows Chrome 156.0.8078.80, Firefox 158.0, Windows WebKit 27.2. Isolated contexts and emulated viewports; no physical Safari/phone or assistive-technology claim.",
+  "automated": {
+    "tests": 58,
+    "passed": 58,
+    "addedAreas": [
+      "pointer opener persists through event listener microtasks and modal focus gaps",
+      "late close cannot steal focus from another dialog or explicit scene focus",
+      "repeated opening and unavailable opener handling"
+    ]
+  },
+  "browserVerified": {
+    "engines": [
+      "Chrome",
+      "Firefox",
+      "Windows WebKit"
+    ],
+    "viewport": [
+      390,
+      844
+    ],
+    "memory": {
+      "actualTabEnterSpace": true,
+      "mismatchAndFourPairs": true,
+      "focusPreserved": true,
+      "repeatFlipBlocked": true,
+      "namedCardStatusPersists": true
+    },
+    "route": {
+      "actualTabArrowsHomeEndEnter": true,
+      "completeThreeStars": true,
+      "focusNewRouteOnWin": true
+    },
+    "dialogFlow": {
+      "memoryBackHubEscapeReturnsOriginalLauncher": true,
+      "routeBackHubEscapeReturnsOriginalLauncher": true,
+      "earlierSettingsDialogCannotOverrideOpener": true,
+      "webkitPointerDoesNotNeedToFocusButton": true
+    },
+    "editor": {
+      "firstInvalidFieldFocused": true,
+      "errorLinkKeyboardJump": true,
+      "errorTextAssociated": true,
+      "correctedErrorRemoved": true,
+      "addRemoveSectionFocus": true,
+      "addRemoveWorkFocus": true,
+      "toolsAtLeast44pxHigh": true,
+      "horizontalOverflow": false
+    },
+    "extraChromeFirefoxEditor": {
+      "multipleArrayItemErrorsAssociatedWithOneField": true,
+      "originalFieldHelpSurvivesErrorCleanup": true
+    },
+    "uncaughtPageErrors": 0
+  },
+  "contrast": {
+    "engine": "Chrome",
+    "themes": [
+      "ocean",
+      "slate",
+      "glacier"
+    ],
+    "statesPerTheme": [
+      "editor",
+      "editor-invalid",
+      "memory-hidden",
+      "memory-revealed",
+      "memory-matched",
+      "memory-won",
+      "route-board",
+      "route-won",
+      "hunt-result-palette-only"
+    ],
+    "totalStates": 27,
+    "targetRatio": 4.5,
+    "scope": "current modal or editor, computed text and control colors over flat/composited panel backgrounds; transitions settled",
+    "exclusions": [
+      "disabled controls",
+      "aria-hidden decoration",
+      "color emoji",
+      "images and scene backgrounds",
+      "unmeasured pseudo-elements"
+    ],
+    "notAConformanceClaim": true,
+    "rawEvidence": "outside checkout: outputs/contrast-0.10.0.json"
+  },
+  "editorLayout": {
+    "themes": 3,
+    "sizes": [
+      [
+        320,
+        568
+      ],
+      [
+        390,
+        844
+      ],
+      [
+        844,
+        390
+      ],
+      [
+        1280,
+        800
+      ]
+    ],
+    "horizontalOverflow": false,
+    "visibleInputsWithoutLabels": 0
+  },
+  "nativeZoom": {
+    "engine": "Chrome",
+    "method": "Settings > Appearance > Page zoom = 200%, restored to 100% afterwards",
+    "before": {
+      "innerWidth": 1440,
+      "innerHeight": 900,
+      "devicePixelRatio": 1
+    },
+    "after": {
+      "innerWidth": 720,
+      "innerHeight": 450,
+      "devicePixelRatio": 2
+    },
+    "verified": [
+      "editor validation focus",
+      "memory flip retains focus",
+      "reading to independent case",
+      "no horizontal overflow",
+      "topbar/directions/camera/status card rectangles do not overlap"
+    ],
+    "notEmulation": true
+  },
+  "deliveryChecks": {
+    "staticFiles": 134,
+    "conservativeScenePayloadMiB": 4.32,
+    "budgetMiB": 5,
+    "generatedContent": "matches source",
+    "syntaxAndLinks": "passed",
+    "customerStarter": "outside checkout: outputs/client-starter-0.10.0.zip",
+    "customerTestsPassed": 58,
+    "originalSiteIdentityIncluded": false
+  },
+  "artifacts": "outside checkout: output/playwright/a11y-10.flow.js, contrast-10.flow.js, native-zoom-10.flow.js; *-editor-10.png, *-route-10.png, native200-*-10.png",
+  "nativePublicationEvidence": "outside checkout: outputs/release-0.10.0.json",
+  "remaining": [
+    "real screen readers, voice and switch controls",
+    "text-only zoom and complete architecture/theme-state review",
+    "physical target devices and Safari",
+    "long-run performance, memory, thermal testing",
+    "all-angle motion and scene art acceptance",
+    "character-reference commercial rights",
+    "real portfolio/client content"
+  ]
+}

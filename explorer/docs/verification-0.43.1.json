@@ -1,0 +1,42 @@
+{
+  "release": "0.43.1",
+  "scope": "Original exploration island contact shadows and stationary turn settling",
+  "baseline": "Published 0.43.0; source 17d3189afd15e3570832903ed20109a83411bf1a",
+  "changes": [
+    "Per-foot contact shadows follow the actual foot heading and support-plane slope; sitting resets the previous slope orientation",
+    "Stationary turning uses accumulated body-to-foot heading differences, with a standing tolerance for small input noise",
+    "Static runtime cache namespace assets-v431"
+  ],
+  "preserved": [
+    "Existing site identity, public audience, homepage, original character and buildings",
+    "Existing game content and browser-local save schemas",
+    "Unpublished account experiment retained in saved version 69 and its original development checkout"
+  ],
+  "implementationEvidence": {
+    "tests": [
+      "tests/companion-shadow.test.mjs",
+      "tests/companion-turn.test.mjs",
+      "tests/companion-footing.test.mjs",
+      "tests/companion-pose.test.mjs"
+    ],
+    "sourcePortProof": "Task outputs/original-release-source-port.json verifies equivalent published/experimental foundations before copying only the motion fixes",
+    "renderedComparison": "Task outputs/original-turn-browser.json: actual character, same 60 Hz slow turn and stop; final foot-heading error 68.7549/68.7549 degrees before, 1.0504/near-zero after",
+    "limits": "Finite desktop samples, not full art, all motion, all browsers, or actual mobile-device acceptance"
+  },
+  "releaseEvidence": "Final build, unit checks, browser checks, native version and publication results are recorded in task outputs/release-0.43.1.json",
+  "overallGoalComplete": false,
+  "checks": {
+    "unitTestsPassed": 253,
+    "officialBuild": "passed",
+    "syntaxLinksAndBudget": "passed",
+    "staticFiles": 147,
+    "scenePayloadMiB": 4.58,
+    "budgetMiB": 5,
+    "localBrowser": "Task outputs/release-0431-local-browser.json: 12 checks passed",
+    "customerStarter": {
+      "testsPassed": 253,
+      "originalSiteIdentityIncluded": false,
+      "artifact": "Task outputs/client-starter-0.43.1-release.zip"
+    }
+  }
+}

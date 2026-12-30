@@ -1,0 +1,1216 @@
+{
+  "version": "6",
+  "dialect": "sqlite",
+  "id": "02099781-61ae-4b6b-a5e1-d9ac20b5aabf",
+  "prevId": "8f05eb72-5d12-4b42-b643-0e2a0a252c96",
+  "tables": {
+    "account_profiles": {
+      "name": "account_profiles",
+      "columns": {
+        "user_id": {
+          "name": "user_id",
+          "type": "text",
+          "primaryKey": true,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "public_id": {
+          "name": "public_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "display_name": {
+          "name": "display_name",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "created_at": {
+          "name": "created_at",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        }
+      },
+      "indexes": {
+        "account_profiles_public_id_unique": {
+          "name": "account_profiles_public_id_unique",
+          "columns": [
+            "public_id"
+          ],
+          "isUnique": true
+        }
+      },
+      "foreignKeys": {},
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "checkConstraints": {}
+    },
+    "friendships": {
+      "name": "friendships",
+      "columns": {
+        "id": {
+          "name": "id",
+          "type": "text",
+          "primaryKey": true,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "low_id": {
+          "name": "low_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "high_id": {
+          "name": "high_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "sender_id": {
+          "name": "sender_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "status": {
+          "name": "status",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "revision": {
+          "name": "revision",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "updated_at": {
+          "name": "updated_at",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        }
+      },
+      "indexes": {
+        "friendship_pair": {
+          "name": "friendship_pair",
+          "columns": [
+            "low_id",
+            "high_id"
+          ],
+          "isUnique": true
+        }
+      },
+      "foreignKeys": {
+        "friendships_low_id_account_profiles_user_id_fk": {
+          "name": "friendships_low_id_account_profiles_user_id_fk",
+          "tableFrom": "friendships",
+          "tableTo": "account_profiles",
+          "columnsFrom": [
+            "low_id"
+          ],
+          "columnsTo": [
+            "user_id"
+          ],
+          "onDelete": "cascade",
+          "onUpdate": "no action"
+        },
+        "friendships_high_id_account_profiles_user_id_fk": {
+          "name": "friendships_high_id_account_profiles_user_id_fk",
+          "tableFrom": "friendships",
+          "tableTo": "account_profiles",
+          "columnsFrom": [
+            "high_id"
+          ],
+          "columnsTo": [
+            "user_id"
+          ],
+          "onDelete": "cascade",
+          "onUpdate": "no action"
+        },
+        "friendships_sender_id_account_profiles_user_id_fk": {
+          "name": "friendships_sender_id_account_profiles_user_id_fk",
+          "tableFrom": "friendships",
+          "tableTo": "account_profiles",
+          "columnsFrom": [
+            "sender_id"
+          ],
+          "columnsTo": [
+            "user_id"
+          ],
+          "onDelete": "cascade",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "checkConstraints": {
+        "friendship_order": {
+          "name": "friendship_order",
+          "value": "\"friendships\".\"low_id\" < \"friendships\".\"high_id\""
+        },
+        "friendship_sender": {
+          "name": "friendship_sender",
+          "value": "\"friendships\".\"sender_id\" IN (\"friendships\".\"low_id\",\"friendships\".\"high_id\")"
+        },
+        "friendship_status": {
+          "name": "friendship_status",
+          "value": "\"friendships\".\"status\" IN ('pending','accepted','declined','cancelled','removed')"
+        },
+        "friendship_revision": {
+          "name": "friendship_revision",
+          "value": "\"friendships\".\"revision\" >= 1"
+        }
+      }
+    },
+    "hall_events": {
+      "name": "hall_events",
+      "columns": {
+        "id": {
+          "name": "id",
+          "type": "text",
+          "primaryKey": true,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "hall_id": {
+          "name": "hall_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "user_id": {
+          "name": "user_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "operation_id": {
+          "name": "operation_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "kind": {
+          "name": "kind",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "created_at": {
+          "name": "created_at",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        }
+      },
+      "indexes": {
+        "hall_event_operation": {
+          "name": "hall_event_operation",
+          "columns": [
+            "hall_id",
+            "user_id",
+            "operation_id"
+          ],
+          "isUnique": true
+        }
+      },
+      "foreignKeys": {
+        "hall_events_hall_id_halls_id_fk": {
+          "name": "hall_events_hall_id_halls_id_fk",
+          "tableFrom": "hall_events",
+          "tableTo": "halls",
+          "columnsFrom": [
+            "hall_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "cascade",
+          "onUpdate": "no action"
+        },
+        "hall_events_user_id_account_profiles_user_id_fk": {
+          "name": "hall_events_user_id_account_profiles_user_id_fk",
+          "tableFrom": "hall_events",
+          "tableTo": "account_profiles",
+          "columnsFrom": [
+            "user_id"
+          ],
+          "columnsTo": [
+            "user_id"
+          ],
+          "onDelete": "cascade",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "checkConstraints": {
+        "hall_event_kind": {
+          "name": "hall_event_kind",
+          "value": "\"hall_events\".\"kind\" = 'wave'"
+        }
+      }
+    },
+    "hall_invites": {
+      "name": "hall_invites",
+      "columns": {
+        "token_hash": {
+          "name": "token_hash",
+          "type": "text",
+          "primaryKey": true,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "hall_id": {
+          "name": "hall_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "operation_id": {
+          "name": "operation_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "max_uses": {
+          "name": "max_uses",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "expires_at": {
+          "name": "expires_at",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "revoked_at": {
+          "name": "revoked_at",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": false,
+          "autoincrement": false
+        },
+        "created_at": {
+          "name": "created_at",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        }
+      },
+      "indexes": {
+        "hall_invite_operation": {
+          "name": "hall_invite_operation",
+          "columns": [
+            "hall_id",
+            "operation_id"
+          ],
+          "isUnique": true
+        }
+      },
+      "foreignKeys": {
+        "hall_invites_hall_id_halls_id_fk": {
+          "name": "hall_invites_hall_id_halls_id_fk",
+          "tableFrom": "hall_invites",
+          "tableTo": "halls",
+          "columnsFrom": [
+            "hall_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "cascade",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "checkConstraints": {
+        "hall_invite_capacity": {
+          "name": "hall_invite_capacity",
+          "value": "\"hall_invites\".\"max_uses\" BETWEEN 1 AND 8"
+        }
+      }
+    },
+    "hall_lanterns": {
+      "name": "hall_lanterns",
+      "columns": {
+        "hall_id": {
+          "name": "hall_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "day": {
+          "name": "day",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "slot": {
+          "name": "slot",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "user_id": {
+          "name": "user_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "created_at": {
+          "name": "created_at",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        }
+      },
+      "indexes": {
+        "hall_lantern_person": {
+          "name": "hall_lantern_person",
+          "columns": [
+            "hall_id",
+            "day",
+            "user_id"
+          ],
+          "isUnique": true
+        }
+      },
+      "foreignKeys": {
+        "hall_lanterns_hall_id_halls_id_fk": {
+          "name": "hall_lanterns_hall_id_halls_id_fk",
+          "tableFrom": "hall_lanterns",
+          "tableTo": "halls",
+          "columnsFrom": [
+            "hall_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "cascade",
+          "onUpdate": "no action"
+        },
+        "hall_lanterns_user_id_account_profiles_user_id_fk": {
+          "name": "hall_lanterns_user_id_account_profiles_user_id_fk",
+          "tableFrom": "hall_lanterns",
+          "tableTo": "account_profiles",
+          "columnsFrom": [
+            "user_id"
+          ],
+          "columnsTo": [
+            "user_id"
+          ],
+          "onDelete": "cascade",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {
+        "hall_lanterns_hall_id_day_slot_pk": {
+          "columns": [
+            "hall_id",
+            "day",
+            "slot"
+          ],
+          "name": "hall_lanterns_hall_id_day_slot_pk"
+        }
+      },
+      "uniqueConstraints": {},
+      "checkConstraints": {
+        "hall_lantern_slot": {
+          "name": "hall_lantern_slot",
+          "value": "\"hall_lanterns\".\"slot\" BETWEEN 0 AND 2"
+        }
+      }
+    },
+    "hall_members": {
+      "name": "hall_members",
+      "columns": {
+        "hall_id": {
+          "name": "hall_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "user_id": {
+          "name": "user_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "nickname": {
+          "name": "nickname",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "status": {
+          "name": "status",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "joined_at": {
+          "name": "joined_at",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "source": {
+          "name": "source",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false,
+          "default": "'invite'"
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "hall_members_hall_id_halls_id_fk": {
+          "name": "hall_members_hall_id_halls_id_fk",
+          "tableFrom": "hall_members",
+          "tableTo": "halls",
+          "columnsFrom": [
+            "hall_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "cascade",
+          "onUpdate": "no action"
+        },
+        "hall_members_user_id_account_profiles_user_id_fk": {
+          "name": "hall_members_user_id_account_profiles_user_id_fk",
+          "tableFrom": "hall_members",
+          "tableTo": "account_profiles",
+          "columnsFrom": [
+            "user_id"
+          ],
+          "columnsTo": [
+            "user_id"
+          ],
+          "onDelete": "cascade",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {
+        "hall_members_hall_id_user_id_pk": {
+          "columns": [
+            "hall_id",
+            "user_id"
+          ],
+          "name": "hall_members_hall_id_user_id_pk"
+        }
+      },
+      "uniqueConstraints": {},
+      "checkConstraints": {
+        "hall_member_status": {
+          "name": "hall_member_status",
+          "value": "\"hall_members\".\"status\" IN ('active','removed')"
+        }
+      }
+    },
+    "hall_presence": {
+      "name": "hall_presence",
+      "columns": {
+        "hall_id": {
+          "name": "hall_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "user_id": {
+          "name": "user_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "lease_id": {
+          "name": "lease_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "generation": {
+          "name": "generation",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "sequence": {
+          "name": "sequence",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "slot": {
+          "name": "slot",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": false,
+          "autoincrement": false
+        },
+        "x": {
+          "name": "x",
+          "type": "real",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "z": {
+          "name": "z",
+          "type": "real",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "heading": {
+          "name": "heading",
+          "type": "real",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "seat_blend": {
+          "name": "seat_blend",
+          "type": "real",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "updated_at": {
+          "name": "updated_at",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "expires_at": {
+          "name": "expires_at",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        }
+      },
+      "indexes": {
+        "presence_slot": {
+          "name": "presence_slot",
+          "columns": [
+            "hall_id",
+            "slot"
+          ],
+          "isUnique": true
+        }
+      },
+      "foreignKeys": {
+        "hall_presence_hall_id_halls_id_fk": {
+          "name": "hall_presence_hall_id_halls_id_fk",
+          "tableFrom": "hall_presence",
+          "tableTo": "halls",
+          "columnsFrom": [
+            "hall_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "cascade",
+          "onUpdate": "no action"
+        },
+        "hall_presence_user_id_account_profiles_user_id_fk": {
+          "name": "hall_presence_user_id_account_profiles_user_id_fk",
+          "tableFrom": "hall_presence",
+          "tableTo": "account_profiles",
+          "columnsFrom": [
+            "user_id"
+          ],
+          "columnsTo": [
+            "user_id"
+          ],
+          "onDelete": "cascade",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {
+        "hall_presence_hall_id_user_id_pk": {
+          "columns": [
+            "hall_id",
+            "user_id"
+          ],
+          "name": "hall_presence_hall_id_user_id_pk"
+        }
+      },
+      "uniqueConstraints": {},
+      "checkConstraints": {
+        "presence_slot_range": {
+          "name": "presence_slot_range",
+          "value": "\"hall_presence\".\"slot\" IS NULL OR \"hall_presence\".\"slot\" BETWEEN 0 AND 3"
+        },
+        "presence_revision": {
+          "name": "presence_revision",
+          "value": "\"hall_presence\".\"generation\" >= 1 AND \"hall_presence\".\"sequence\" >= 0"
+        },
+        "presence_coordinates": {
+          "name": "presence_coordinates",
+          "value": "\"hall_presence\".\"x\" BETWEEN -25.8 AND 25.8 AND \"hall_presence\".\"z\" BETWEEN -19.9 AND 19.9 AND \"hall_presence\".\"seat_blend\" BETWEEN 0 AND 1"
+        }
+      }
+    },
+    "hall_redemptions": {
+      "name": "hall_redemptions",
+      "columns": {
+        "invite_hash": {
+          "name": "invite_hash",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "user_id": {
+          "name": "user_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "created_at": {
+          "name": "created_at",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "hall_redemptions_invite_hash_hall_invites_token_hash_fk": {
+          "name": "hall_redemptions_invite_hash_hall_invites_token_hash_fk",
+          "tableFrom": "hall_redemptions",
+          "tableTo": "hall_invites",
+          "columnsFrom": [
+            "invite_hash"
+          ],
+          "columnsTo": [
+            "token_hash"
+          ],
+          "onDelete": "cascade",
+          "onUpdate": "no action"
+        },
+        "hall_redemptions_user_id_account_profiles_user_id_fk": {
+          "name": "hall_redemptions_user_id_account_profiles_user_id_fk",
+          "tableFrom": "hall_redemptions",
+          "tableTo": "account_profiles",
+          "columnsFrom": [
+            "user_id"
+          ],
+          "columnsTo": [
+            "user_id"
+          ],
+          "onDelete": "cascade",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {
+        "hall_redemptions_invite_hash_user_id_pk": {
+          "columns": [
+            "invite_hash",
+            "user_id"
+          ],
+          "name": "hall_redemptions_invite_hash_user_id_pk"
+        }
+      },
+      "uniqueConstraints": {},
+      "checkConstraints": {}
+    },
+    "hall_round_members": {
+      "name": "hall_round_members",
+      "columns": {
+        "round_id": {
+          "name": "round_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "user_id": {
+          "name": "user_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "nickname": {
+          "name": "nickname",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "ready": {
+          "name": "ready",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "playing": {
+          "name": "playing",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "hall_round_members_round_id_hall_rounds_id_fk": {
+          "name": "hall_round_members_round_id_hall_rounds_id_fk",
+          "tableFrom": "hall_round_members",
+          "tableTo": "hall_rounds",
+          "columnsFrom": [
+            "round_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "cascade",
+          "onUpdate": "no action"
+        },
+        "hall_round_members_user_id_account_profiles_user_id_fk": {
+          "name": "hall_round_members_user_id_account_profiles_user_id_fk",
+          "tableFrom": "hall_round_members",
+          "tableTo": "account_profiles",
+          "columnsFrom": [
+            "user_id"
+          ],
+          "columnsTo": [
+            "user_id"
+          ],
+          "onDelete": "cascade",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {
+        "hall_round_members_round_id_user_id_pk": {
+          "columns": [
+            "round_id",
+            "user_id"
+          ],
+          "name": "hall_round_members_round_id_user_id_pk"
+        }
+      },
+      "uniqueConstraints": {},
+      "checkConstraints": {
+        "hall_round_member_flags": {
+          "name": "hall_round_member_flags",
+          "value": "\"hall_round_members\".\"ready\" IN (0,1) AND \"hall_round_members\".\"playing\" IN (0,1)"
+        }
+      }
+    },
+    "hall_round_pickups": {
+      "name": "hall_round_pickups",
+      "columns": {
+        "round_id": {
+          "name": "round_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "slot": {
+          "name": "slot",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "user_id": {
+          "name": "user_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "collected_at": {
+          "name": "collected_at",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "hall_round_pickups_round_id_hall_rounds_id_fk": {
+          "name": "hall_round_pickups_round_id_hall_rounds_id_fk",
+          "tableFrom": "hall_round_pickups",
+          "tableTo": "hall_rounds",
+          "columnsFrom": [
+            "round_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "cascade",
+          "onUpdate": "no action"
+        },
+        "hall_round_pickups_user_id_account_profiles_user_id_fk": {
+          "name": "hall_round_pickups_user_id_account_profiles_user_id_fk",
+          "tableFrom": "hall_round_pickups",
+          "tableTo": "account_profiles",
+          "columnsFrom": [
+            "user_id"
+          ],
+          "columnsTo": [
+            "user_id"
+          ],
+          "onDelete": "cascade",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {
+        "hall_round_pickups_round_id_slot_pk": {
+          "columns": [
+            "round_id",
+            "slot"
+          ],
+          "name": "hall_round_pickups_round_id_slot_pk"
+        }
+      },
+      "uniqueConstraints": {},
+      "checkConstraints": {
+        "hall_round_shell_slot": {
+          "name": "hall_round_shell_slot",
+          "value": "\"hall_round_pickups\".\"slot\" BETWEEN 0 AND 5"
+        }
+      }
+    },
+    "hall_rounds": {
+      "name": "hall_rounds",
+      "columns": {
+        "id": {
+          "name": "id",
+          "type": "text",
+          "primaryKey": true,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "hall_id": {
+          "name": "hall_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "operation_id": {
+          "name": "operation_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "status": {
+          "name": "status",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "revision": {
+          "name": "revision",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "created_at": {
+          "name": "created_at",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "starts_at": {
+          "name": "starts_at",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": false,
+          "autoincrement": false
+        },
+        "deadline": {
+          "name": "deadline",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "ended_at": {
+          "name": "ended_at",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": false,
+          "autoincrement": false
+        }
+      },
+      "indexes": {
+        "hall_round_operation": {
+          "name": "hall_round_operation",
+          "columns": [
+            "hall_id",
+            "operation_id"
+          ],
+          "isUnique": true
+        },
+        "hall_one_open_round": {
+          "name": "hall_one_open_round",
+          "columns": [
+            "hall_id"
+          ],
+          "isUnique": true,
+          "where": "\"hall_rounds\".\"status\" IN ('lobby','active')"
+        }
+      },
+      "foreignKeys": {
+        "hall_rounds_hall_id_halls_id_fk": {
+          "name": "hall_rounds_hall_id_halls_id_fk",
+          "tableFrom": "hall_rounds",
+          "tableTo": "halls",
+          "columnsFrom": [
+            "hall_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "cascade",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "checkConstraints": {
+        "hall_round_status": {
+          "name": "hall_round_status",
+          "value": "\"hall_rounds\".\"status\" IN ('lobby','active','complete','timeout','cancelled')"
+        }
+      }
+    },
+    "halls": {
+      "name": "halls",
+      "columns": {
+        "id": {
+          "name": "id",
+          "type": "text",
+          "primaryKey": true,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "owner_id": {
+          "name": "owner_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "title": {
+          "name": "title",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "host_name": {
+          "name": "host_name",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "description": {
+          "name": "description",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "theme": {
+          "name": "theme",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "revision": {
+          "name": "revision",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "created_at": {
+          "name": "created_at",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "updated_at": {
+          "name": "updated_at",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        }
+      },
+      "indexes": {
+        "halls_owner_id_unique": {
+          "name": "halls_owner_id_unique",
+          "columns": [
+            "owner_id"
+          ],
+          "isUnique": true
+        }
+      },
+      "foreignKeys": {
+        "halls_owner_id_account_profiles_user_id_fk": {
+          "name": "halls_owner_id_account_profiles_user_id_fk",
+          "tableFrom": "halls",
+          "tableTo": "account_profiles",
+          "columnsFrom": [
+            "owner_id"
+          ],
+          "columnsTo": [
+            "user_id"
+          ],
+          "onDelete": "cascade",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "checkConstraints": {
+        "hall_theme": {
+          "name": "hall_theme",
+          "value": "\"halls\".\"theme\" IN ('ocean','slate','lavender')"
+        },
+        "hall_revision": {
+          "name": "hall_revision",
+          "value": "\"halls\".\"revision\" >= 1"
+        }
+      }
+    },
+    "visitor_archives": {
+      "name": "visitor_archives",
+      "columns": {
+        "owner_id": {
+          "name": "owner_id",
+          "type": "text",
+          "primaryKey": true,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "revision": {
+          "name": "revision",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "archive_json": {
+          "name": "archive_json",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "last_operation_id": {
+          "name": "last_operation_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "updated_at": {
+          "name": "updated_at",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "visitor_archives_owner_id_account_profiles_user_id_fk": {
+          "name": "visitor_archives_owner_id_account_profiles_user_id_fk",
+          "tableFrom": "visitor_archives",
+          "tableTo": "account_profiles",
+          "columnsFrom": [
+            "owner_id"
+          ],
+          "columnsTo": [
+            "user_id"
+          ],
+          "onDelete": "cascade",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "checkConstraints": {
+        "visitor_revision_range": {
+          "name": "visitor_revision_range",
+          "value": "\"visitor_archives\".\"revision\" >= 1 AND \"visitor_archives\".\"revision\" <= 2147483647"
+        }
+      }
+    }
+  },
+  "views": {},
+  "enums": {},
+  "_meta": {
+    "schemas": {},
+    "tables": {},
+    "columns": {}
+  },
+  "internal": {
+    "indexes": {}
+  }
+}

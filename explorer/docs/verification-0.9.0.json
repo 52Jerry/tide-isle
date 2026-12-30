@@ -1,0 +1,110 @@
+{
+  "release": "0.9.0",
+  "goalStatus": "active",
+  "testedAt": "2026-11-07",
+  "environment": "Windows Chrome 156.0.8078.80, Firefox 158.0, Windows WebKit 27.2; isolated contexts, emulated desktop/mobile viewports. Windows WebKit is not physical Safari.",
+  "visualChanges": [
+    "shared curved thin leaves with center fold",
+    "green foliage with separate five-petal white blossom clusters",
+    "thin meadow petals and paired leaves",
+    "reduced foliage emissive and ground whitening; cool neutral white"
+  ],
+  "browserVerified": {
+    "firefoxAndWebkitMobile": {
+      "viewport": [
+        390,
+        844
+      ],
+      "keyboardMovement": true,
+      "memoryGameFourPairs": true,
+      "routeGameThreeStars": true,
+      "postcardDownload": true,
+      "archiveExportImportReload": true,
+      "aboutAndGameRecordsRestored": true,
+      "studioPlanSkipsRenderer": true,
+      "studioModelZoomResetAndDisposal": true,
+      "noJavaScriptReadingAndCase": true,
+      "uncaughtPageErrors": 0
+    },
+    "allThreeEnginesFinalBundles": {
+      "entryModuleFailureAndReload": true,
+      "worldModuleFailureAndRetry": true,
+      "realWebGLContextLossAndRetry": true,
+      "readyAfterRecovery": true,
+      "unexpectedUncaughtErrors": 0
+    },
+    "visualArtifacts": "outside checkout: output/playwright/scene-8766-third.png, scene-8767-third.png, firefox-main.png, webkit-main.png, firefox-postcard.png, chromium-release-09.png, firefox-release-09.png, webkit-release-09.png"
+  },
+  "runtimeBuild": {
+    "compiler": "esbuild@0.28.2",
+    "homepageStylesheetsBefore": 12,
+    "homepageStylesheetsAfter": 1,
+    "entries": [
+      "app",
+      "world",
+      "architecture-studio",
+      "architecture-renderer"
+    ],
+    "sharedChunks": "content-hashed",
+    "lazy3DEntries": true,
+    "sourceAndRetryCacheKeys": true,
+    "siteDataCompiledFromApprovedInMemoryContent": true,
+    "webKitPreviousFailure": "old unbundled dependency graph exceeded 12-second entry deadline; WebGL2 was supported",
+    "webKitAfter": "bundled startup and full flow passed in the same Windows engine",
+    "timeoutsUnchangedMs": {
+      "entry": 12000,
+      "asset": 7000,
+      "scene": 20000
+    }
+  },
+  "automated": {
+    "tests": 55,
+    "passed": 55,
+    "newAreas": [
+      "pending approved brand/origin compiled without stale original content",
+      "bundle compilation failure preserves approved bundle"
+    ]
+  },
+  "developmentFrameSamples": {
+    "engine": "Chrome",
+    "viewport": [
+      1280,
+      800
+    ],
+    "retainedFramesPerMode": 150,
+    "warmupFramesDiscarded": 30,
+    "owned3DPages": 1,
+    "standard": {
+      "medianMs": 20.7,
+      "p95Ms": 27.9
+    },
+    "lite": {
+      "medianMs": 13.9,
+      "p95Ms": 20.9
+    },
+    "notEvidenceOf": [
+      "long-run stable FPS",
+      "physical phone performance"
+    ]
+  },
+  "deliveryChecks": {
+    "staticFiles": 133,
+    "conservativeScenePayloadMiB": 4.31,
+    "budgetMiB": 5,
+    "generatedContent": "matches source",
+    "syntaxAndLinks": "passed",
+    "customerStarter": "outside checkout: outputs/client-starter-0.9.0.zip",
+    "customerTestsPassed": 55,
+    "originalSiteIdentityIncluded": false,
+    "compilerBinaryIncluded": false
+  },
+  "nativePublicationEvidence": "outside checkout: outputs/release-0.9.0.json",
+  "remaining": [
+    "complete scene and all-angle motion art review",
+    "longer routes, target device memory and thermal performance",
+    "physical Safari/iPhone/Android acceptance",
+    "native 200% zoom and assistive technology; remaining game/editor accessibility",
+    "character-reference commercial rights",
+    "real portfolio/client content"
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "reviewedAt": "2026-11-07",
+  "assets": [
+    {
+      "group": "material photography and sky HDR",
+      "source": "https://polyhaven.com/license",
+      "license": "CC0",
+      "sourceLists": [
+        "dist/assets/materials/CREDITS.txt",
+        "dist/assets/daylight/CREDITS.txt"
+      ],
+      "status": "license-source-verified",
+      "derivatives": "512 px WebP maps and 256x128 HDR; original inputs retained under source-assets",
+      "delivery": {
+        "bundle": "dist/assets/scene-pack.bin",
+        "index": "dist/assets/scene-pack.json",
+        "independentFiles": "source-assets/delivery",
+        "transformation": "Byte-identical packaging of23 existing delivery files;no image recompression,resize or license change."
+      }
+    },
+    {
+      "group": "Three.js r180 and HDRLoader",
+      "source": "https://github.com/mrdoob/three.js/tree/r180",
+      "license": "MIT",
+      "notice": "dist/vendor/THREE-LICENSE.txt",
+      "status": "notice-retained"
+    },
+    {
+      "group": "architecture, roads, procedural companion mesh and animation",
+      "source": "project source",
+      "status": "authored-in-project",
+      "referenceCaveat": "Mesh authorship does not establish rights to reproduce the visual identity in the supplied reference illustration."
+    },
+    {
+      "group": "companion character visual reference",
+      "source": "owner-supplied illustration and listed community references",
+      "status": "commercial-reference-rights-unverified",
+      "evidence": "dist/assets/companion/CREDITS.txt",
+      "remaining": "Obtain confirmation of commercial rights to the supplied reference, or approve and implement a distinct original character direction."
+    },
+    {
+      "group": "wind-stamp glyphs, route tiles and passport layout",
+      "source": "dist/adventure-data.mjs, dist/route-game.js, dist/passport.js",
+      "status": "authored-in-project",
+      "note": "Code-rendered vector and canvas artwork; no additional reference images or fonts are distributed."
+    },
+    {
+      "group": "lite-mode foot contact shadow",
+      "source": "dist/companion-grounding.js",
+      "status": "authored-in-project",
+      "note": "64x64 canvas radial gradient; no downloaded texture or new third-party license."
+    },
+    {
+      "group": "seated garment/hair morph targets and seat motion",
+      "source": "dist/companion-cloth.js, dist/seat-motion.mjs",
+      "status": "authored-in-project",
+      "note": "Procedural GPU targets and animation; original character-reference commercial-rights caveat remains unchanged."
+    },
+    {
+      "group": "curved leaves, five-petal blossom clusters and meadow petals",
+      "source": "dist/plant-geometry.js, dist/natural-world.js, dist/world-colors.js",
+      "status": "authored-in-project",
+      "note": "Shared native buffer geometries and instanced meshes; no downloaded bitmap or reference image added."
+    },
+    {
+      "group": "esbuild development compiler",
+      "source": "https://github.com/evanw/esbuild",
+      "version": "0.28.2",
+      "license": "MIT",
+      "status": "locked-development-dependency",
+      "evidence": "package-lock.json; installed package metadata and LICENSE.md",
+      "note": "Compiler binaries and node_modules are excluded from static hosting and customer archives; clients install their own locked development dependencies."
+    },
+    {
+      "group": "pet island original cats, dogs, paw symbol and environment",
+      "source": "dist/pet-model.js, dist/pet-world.js, templates/pet-island.html",
+      "status": "authored-in-project",
+      "note": "Original procedural animal shapes, materials, terrain and UI vector artwork. No third-party pet photo, character mesh or texture is distributed."
+    }
+  ]
+}

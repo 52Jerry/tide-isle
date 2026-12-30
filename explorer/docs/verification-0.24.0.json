@@ -1,0 +1,200 @@
+{
+  "release": "0.24.0",
+  "goalStatus": "active",
+  "testedAt": "2026-11-08",
+  "timezone": "Asia/Shanghai",
+  "sourceBase": "f2534bddaa2afdf0b4c3e555e1e5b6f1bbe85380",
+  "automated": {
+    "tests": 145,
+    "passed": 145,
+    "newTests": 0,
+    "buildArtifacts": 20,
+    "staticFiles": 124,
+    "sceneMiB": 4.43,
+    "budgetMiB": 5
+  },
+  "changes": [
+    "Text font sizes now use rem;the editor root uses 100% with its original body size retained.",
+    "Content-dependent navigation wrapping and a shared header/movement dock layout prevent fixed-position collisions.",
+    "Native focus scrolling is checked after a frame for partially obscured header links.",
+    "Recovery panel has higher stacking priority;disabled scene dock is hidden.",
+    "Route SVG tiles use grid layout to avoid WebKit native-button overflow.",
+    "No-JavaScript view hides the new UI containers and inactive navigation skip link."
+  ],
+  "profiles": [
+    {
+      "key": "chromium",
+      "engine": "chromium",
+      "version": "156.0.8078.80",
+      "rows": 80,
+      "focusChecks": 144,
+      "errors": [],
+      "issues": 0
+    },
+    {
+      "key": "webkit",
+      "engine": "webkit",
+      "version": "27.2",
+      "rows": 80,
+      "focusChecks": 144,
+      "errors": [],
+      "issues": 0
+    },
+    {
+      "key": "firefox16",
+      "engine": "firefox",
+      "version": "158.0",
+      "rows": 80,
+      "focusChecks": 144,
+      "errors": [],
+      "issues": 0
+    },
+    {
+      "key": "firefox32",
+      "engine": "firefox",
+      "version": "158.0",
+      "rows": 80,
+      "focusChecks": 152,
+      "errors": [],
+      "issues": 0
+    }
+  ],
+  "layout": {
+    "viewports": [
+      [
+        320,
+        568
+      ],
+      [
+        390,
+        844
+      ],
+      [
+        844,
+        390
+      ],
+      [
+        1280,
+        800
+      ]
+    ],
+    "states": [
+      "welcome",
+      "island",
+      "about",
+      "work",
+      "garden",
+      "help",
+      "games",
+      "memory",
+      "route",
+      "passport",
+      "settings",
+      "hunt",
+      "hunt-and-stroll",
+      "stroll",
+      "recovery",
+      "read.html",
+      "projects/blue-isle.html",
+      "privacy.html",
+      "credits.html",
+      "content.html"
+    ],
+    "totalRows": 320,
+    "focusChecks": 584,
+    "fontPreferences": {
+      "browser": "Firefox",
+      "defaultSizes": [
+        16,
+        32
+      ],
+      "preferences": [
+        "font.size.variable.x-western",
+        "font.size.variable.zh-CN",
+        "font.size.variable.x-unicode"
+      ],
+      "scope": "Native browser default font preferences, not CSS injection, device-scale emulation or text-only zoom menu."
+    },
+    "icons": "Directional arrows,close glyph and zoom signs retain their graphic icon size;descriptive text scales."
+  },
+  "keyboard": {
+    "engine": "firefox",
+    "scope": "320x568,Firefox32 native default font",
+    "memory": {
+      "message": "全部找到啦！用了 5 步。这是你的本机最佳成绩！",
+      "pairs": "4"
+    },
+    "route": {
+      "message": "连通啦！用了 22 次转向，获得 3 枚海风星。",
+      "focus": {
+        "id": "route-new",
+        "tag": "BUTTON",
+        "text": "换一张路线"
+      }
+    },
+    "gameFocus": true,
+    "editorFocus": true,
+    "errors": []
+  },
+  "touch": {
+    "engine": "chromium",
+    "version": "156.0.8078.80",
+    "scope": "Chromium touch emulation; not a physical phone",
+    "heldMovement": 1.085,
+    "twoPressed": 2,
+    "cancelDrift": 0,
+    "keyboardStep": 0.6445168733245076,
+    "modalCleared": true,
+    "nonSceneShortcutPreserved": true,
+    "errors": []
+  },
+  "noJavaScript": {
+    "engine": "firefox",
+    "font": "32px",
+    "rows": 20,
+    "issues": 0,
+    "paths": [
+      "/",
+      "/read.html",
+      "/projects/blue-isle.html",
+      "/privacy.html",
+      "/credits.html"
+    ]
+  },
+  "failureEvidence": {
+    "recovery": "outputs/text-recovery-failure-0.24.0.json: one failed center hit after resize;fresh844 reproduction did not fail;old stack priority4/5 was verified and replaced by6 plus hidden inactive dock.",
+    "focus": "outputs/text-focus-failure-0.24.0.json: two partially scrolled brand links in390/844 despite waiting a frame;native port scrollTop59.2. Production focus handler resolves both in final matrix.",
+    "webkit": "outputs/text-webkit-grid-before-0.24.0.json:64 tile overflows across4 sizes;display:grid resolved final matrix.",
+    "touch": "Initial probe failed using the12Hz HUD immediately after closing the modal. After250ms observation wait and an explicit opener-focus assertion,the same movement threshold passed. No production input change;the sampling explanation is an inference."
+  },
+  "evidence": [
+    "outputs/text-chromium-0.24.0.json",
+    "outputs/text-webkit-0.24.0.json",
+    "outputs/text-firefox-normal-0.24.0.json",
+    "outputs/text-firefox-large-0.24.0.json",
+    "outputs/text-keyboard-0.24.0.json",
+    "outputs/touch-controls-0.24.0.json",
+    "outputs/text-nojs-0.24.0.json"
+  ],
+  "rollback": {
+    "id": "appgprj_6aec4339cda88191909d701e46aa8039~appgver_5b7560b588e481918462390fbb88e23b",
+    "project_id": "appgprj_6aec4339cda88191909d701e46aa8039",
+    "version_number": 47,
+    "source": {
+      "commit_sha": "f2534bddaa2afdf0b4c3e555e1e5b6f1bbe85380"
+    },
+    "archive_storage": {
+      "archive_format": "tar",
+      "sediment_file_id": "file_00000000cd1c81f4b653499b4d8d6188",
+      "content_hash": "sha256:046daa738571dd0a8c26e4d48588e2d5cc463239518aaba56b65a390b1c3f15b",
+      "size_bytes": 4884480,
+      "file_count": 124
+    }
+  },
+  "remaining": [
+    "Physical target phones/tablets and Safari,real screen readers/voice/switch input",
+    "Full visual/motion and all themes/game states/text-only zoom acceptance",
+    "Cold and sustained thermal/GPU/memory performance;stable45/30FPS not established on all targets",
+    "Character reference commercial-rights confirmation and final client content"
+  ]
+}

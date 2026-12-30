@@ -1,0 +1,215 @@
+{
+  "release": "0.22.0",
+  "goalStatus": "active",
+  "testedAt": "2026-11-08",
+  "timezone": "Asia/Shanghai",
+  "automated": {
+    "tests": 135,
+    "passed": 135,
+    "added": 5,
+    "qualityTests": 10,
+    "buildArtifacts": 20,
+    "staticFiles": 121,
+    "sceneMiB": 4.4,
+    "sceneBudgetMiB": 5
+  },
+  "changes": {
+    "policy": {
+      "targetFps": 45,
+      "graceSeconds": 0.5,
+      "sampleSeconds": 1.25,
+      "minimumFrames": 30,
+      "missedFraction": 0.3,
+      "severeFrameSeconds": 0.05,
+      "severeConsecutiveFrames": 8,
+      "decisionIntervalCapSeconds": 0.1,
+      "pausedOrInvalidResetSample": true,
+      "rawDiagnosticIntervalsNotCapped": true,
+      "manualPreferencesPreserved": true,
+      "noAutomaticUpgradeOscillation": true
+    },
+    "companion": "Effective mode callback on initialization,manual selection and automatic downgrade. Removed passing the literal auto preference into companion.setDetail. Existing standard30Hz/lite18Hz face updates retained.",
+    "report": "quality.adaptation records decision reason/kind,frames,bounded sample seconds,budget-miss fraction and active time."
+  },
+  "controlledPressure": {
+    "order": [
+      "baseline",
+      "candidate",
+      "candidate",
+      "baseline"
+    ],
+    "method": "1280x800;after native render,fill CPU time to32ms each frame. Verify manual standard under same pressure. This measures decision latency,not unmodified FPS.",
+    "samples": [
+      {
+        "version": "baseline",
+        "ms": 6062.200000017881,
+        "manual": "standard",
+        "errors": []
+      },
+      {
+        "version": "candidate",
+        "ms": 1836.4000000059605,
+        "adaptation": {
+          "reason": "frame-budget",
+          "sampleKind": "representative",
+          "sampleFrames": 38,
+          "sampleSeconds": 1.26,
+          "missedBudgetFraction": 1,
+          "changedAtSeconds": 1.78
+        },
+        "manual": "standard",
+        "errors": []
+      },
+      {
+        "version": "candidate",
+        "ms": 1827.9000000059605,
+        "adaptation": {
+          "reason": "frame-budget",
+          "sampleKind": "representative",
+          "sampleFrames": 38,
+          "sampleSeconds": 1.26,
+          "missedBudgetFraction": 1,
+          "changedAtSeconds": 1.8
+        },
+        "manual": "standard",
+        "errors": []
+      },
+      {
+        "version": "baseline",
+        "ms": 6048.899999976158,
+        "manual": "standard",
+        "errors": []
+      }
+    ],
+    "evidence": "Task outputs/adaptation-abba-0.22.0.json"
+  },
+  "nativeRoutes": {
+    "method": "Same90-second true-keyboard seven-goal driver,changes-only input and one initial canvas focus. Candidate then baseline. Candidate screenshot UTC17:04:32.429,baseline firstHTTP17:04:35;measurement periods did not overlap. Position/steering,cache and scheduling differ;one pair does not prove universal stable FPS.",
+    "candidate": {
+      "seconds": 90.057,
+      "reached": [
+        "grove",
+        "about",
+        "observatory",
+        "work",
+        "lighthouse",
+        "garden",
+        "coast-approach"
+      ],
+      "p95Ms": [
+        20.900000000001455,
+        20.899999999997817,
+        20.80000000000291,
+        20.89999999999418,
+        20.89999999999418
+      ],
+      "quality": {
+        "requested": "auto",
+        "effective": "lite",
+        "framesSampled": 120,
+        "activeFrames": 6295,
+        "activeSeconds": 91,
+        "longFrames50ms": 2,
+        "longFrames100ms": 0,
+        "maxFrameMs": 69.4,
+        "frameMedianMs": 14,
+        "frameP95Ms": 20.9,
+        "adaptation": {
+          "reason": "frame-budget",
+          "sampleKind": "representative",
+          "sampleFrames": 55,
+          "sampleSeconds": 1.26,
+          "missedBudgetFraction": 0.473,
+          "changedAtSeconds": 1.76
+        }
+      },
+      "shaderLinks": {
+        "all": 105,
+        "afterReady": 0
+      },
+      "programQueries": {
+        "all": 105,
+        "afterReady": 0,
+        "msAfterReady": 0
+      },
+      "errors": []
+    },
+    "baseline": {
+      "seconds": 90.02,
+      "reached": [
+        "grove",
+        "about",
+        "observatory",
+        "work",
+        "lighthouse",
+        "garden",
+        "coast-approach"
+      ],
+      "p95Ms": [
+        27.899999999999636,
+        20.899999999997817,
+        20.89999999999418,
+        20.89999999999418,
+        20.90000000000873
+      ],
+      "quality": {
+        "requested": "auto",
+        "effective": "lite",
+        "framesSampled": 120,
+        "activeFrames": 5904,
+        "activeSeconds": 90.45,
+        "longFrames50ms": 2,
+        "longFrames100ms": 0,
+        "maxFrameMs": 76.3,
+        "frameMedianMs": 20.8,
+        "frameP95Ms": 21.6
+      },
+      "shaderLinks": {
+        "all": 105,
+        "afterReady": 0
+      },
+      "programQueries": {
+        "all": 105,
+        "afterReady": 0,
+        "msAfterReady": 0
+      },
+      "errors": []
+    },
+    "evidence": [
+      "Task outputs/route-native-candidate-0.22.0.json",
+      "Task outputs/route-native-baseline-0.22.0.json"
+    ]
+  },
+  "browser": {
+    "engines": [
+      "Chromium156",
+      "Firefox158",
+      "Windows WebKit27.2"
+    ],
+    "widths": [
+      1280,
+      320
+    ],
+    "checks": [
+      "Actual world.setDetail calls under auto pressure:standard→lite.",
+      "Manual standard under pressure retained.",
+      "320px initial auto→lite and standard→auto sends lite to character,not auto.",
+      "Actual WebGLloss→old geometry0/texture0→retry.",
+      "Retry complete23/failed0,and companion effective mode matches quality.",
+      "Normal screenshots and no uncaught page errors."
+    ],
+    "evidence": [
+      "Task outputs/quality-live-chromium-0.22.0.json",
+      "Task outputs/quality-live-webkit-0.22.0.json",
+      "Task outputs/quality-live-firefox-0.22.0.json"
+    ],
+    "limits": "Viewports and Windows engine coverage are not physical-phone/Safari acceptance. Prior0.21 WebKit whole-pack-missing startup timeout remains unexplained;this turn did not replace that failure evidence."
+  },
+  "remaining": [
+    "Stable45desktop across full scenarios/hardware;occasional >50ms frames remain.",
+    "Targetphones30FPS,cold-driver startup,long-duration heat/resources.",
+    "Fullart/motion/accessibility/game review.",
+    "Characterreference commercialrights and final content."
+  ],
+  "publication": "Exact source/archive/saved version/terminal deployment and independently verified customer package in Task outputs/release-0.22.0.json after publication."
+}

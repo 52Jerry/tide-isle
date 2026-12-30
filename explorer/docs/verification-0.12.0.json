@@ -1,0 +1,206 @@
+{
+  "release": "0.12.0",
+  "goalStatus": "active",
+  "testedAt": "2026-11-07",
+  "automated": {
+    "tests": 77,
+    "passed": 77,
+    "areas": [
+      "shader preparation profiles, fallback, failure, abort and disposal",
+      "72-angle swept bounds and transformed moving-tip ray",
+      "self-contained controller graph and generated dependencies"
+    ],
+    "staticFiles": 135,
+    "sceneBudgetMiB": 4.35,
+    "sceneBudgetLimitMiB": 5,
+    "build": "16 generated artifacts; approved content matches source"
+  },
+  "environment": {
+    "os": "Windows",
+    "chrome": "156.0.8078.80",
+    "firefox": "158.0",
+    "webkit": "27.2",
+    "viewport": [
+      1280,
+      800
+    ],
+    "notPhysicalPhone": true,
+    "notDedicatedBenchmarkHost": true
+  },
+  "finalRoute": {
+    "seconds": 90.034,
+    "frames": 4687,
+    "startupMs": 1405,
+    "preparation": {
+      "durationMs": 410.4,
+      "programs": 88,
+      "parallelCompilation": true
+    },
+    "reached": [
+      "grove",
+      "about",
+      "observatory",
+      "work",
+      "lighthouse",
+      "garden",
+      "coast-approach"
+    ],
+    "shaderLinks": {
+      "all": 101,
+      "afterReady": 0
+    },
+    "quality": {
+      "requested": "auto",
+      "effective": "lite",
+      "framesSampled": 120,
+      "activeFrames": 4708,
+      "activeSeconds": 90.47,
+      "longFrames50ms": 4,
+      "longFrames100ms": 2,
+      "maxFrameMs": 125.1,
+      "frameMedianMs": 20.8,
+      "frameP95Ms": 27.7
+    },
+    "worldModuleRequests": 1,
+    "errors": []
+  },
+  "comparison": {
+    "baselineRelease": "0.11.0",
+    "baselineAfterReadyShaderLinks": 18,
+    "scope": "Same 90-second outdoor goal route. Baseline included a small concurrent Node geometry diagnostic; no controlled FPS or hitch improvement claim.",
+    "rawFinal": "outputs/shader-final-0.12.0.json",
+    "rawBaseline": "outputs/shader-baseline-0.12.0.json"
+  },
+  "recovery": {
+    "chromium": {
+      "engine": "chromium",
+      "version": "156.0.8078.80",
+      "moduleFailure": true,
+      "retry": true,
+      "contextRecovery": true,
+      "loaded": {
+        "styles": 1,
+        "entry": "ready",
+        "runtime": "ready",
+        "world": [
+          "world.js?v=light-v12&attempt=1",
+          "world.js?v=light-v12&attempt=2"
+        ]
+      },
+      "unexpectedErrors": [],
+      "entryFailure": true,
+      "entryRecovery": true,
+      "planSkipsRenderer": true,
+      "studioPreparation": {
+        "ms": "217.9",
+        "programs": "23"
+      },
+      "studioRebuilds": 3,
+      "studioModuleRequests": 1
+    },
+    "firefox": {
+      "engine": "firefox",
+      "version": "158.0",
+      "moduleFailure": true,
+      "retry": true,
+      "contextRecovery": true,
+      "loaded": {
+        "styles": 1,
+        "entry": "ready",
+        "runtime": "ready",
+        "world": [
+          "world.js?v=light-v12&attempt=1",
+          "world.js?v=light-v12&attempt=2"
+        ]
+      },
+      "unexpectedErrors": [],
+      "entryFailure": true,
+      "entryRecovery": true,
+      "planSkipsRenderer": true,
+      "studioPreparation": {
+        "ms": "2374",
+        "programs": "23"
+      },
+      "studioRebuilds": 3,
+      "studioModuleRequests": 1
+    },
+    "webkit": {
+      "engine": "webkit",
+      "version": "27.2",
+      "moduleFailure": true,
+      "retry": true,
+      "contextRecovery": true,
+      "loaded": {
+        "styles": 1,
+        "entry": "ready",
+        "runtime": "ready",
+        "world": [
+          "world.js?v=light-v12&attempt=2"
+        ]
+      },
+      "unexpectedErrors": [],
+      "entryFailure": true,
+      "entryRecovery": true,
+      "planSkipsRenderer": true,
+      "studioPreparation": {
+        "ms": "205",
+        "programs": "23"
+      },
+      "studioRebuilds": 3,
+      "studioModuleRequests": 1
+    },
+    "scope": [
+      "world import abort then retry",
+      "real WebGL context loss then retry",
+      "actual diagnostic JSON download",
+      "app entry abort then full reload recovery",
+      "plan skips renderer; all six building selections; three studio opens with one successful renderer module request"
+    ],
+    "notCovered": "No repeat of bfcache/listener counts, full games/accessibility/storage/device matrices in this release. Earlier scoped evidence retained."
+  },
+  "preparationCancellation": {
+    "timeoutWaitMs": 19471,
+    "mainReadsAfterLoss": 0,
+    "mainRecovered": true,
+    "cancelledStudioReadsAfterLoss": 0,
+    "studioRecovered": true,
+    "studioPreparation": {
+      "ms": "245.4",
+      "programs": "23"
+    },
+    "errors": [],
+    "scope": "Chromium 390x844, stall KHR completion, actual 20-second scene deadline, retry; studio cancel to plan during preparation then reopen"
+  },
+  "firefoxStartup": {
+    "startupMs": 9660,
+    "preparation": {
+      "durationMs": 8151,
+      "programs": 88,
+      "parallelCompilation": false
+    },
+    "heartbeat": {
+      "maxMs": 6868,
+      "count": 22
+    },
+    "limitation": "No KHR parallel extension on this backend. Timer heartbeat still delayed up to 6868ms by native work; cooperative 8ms slice target does not guarantee response time."
+  },
+  "geometry": {
+    "movingTipBeyondInitialBoxMetres": 0.006334277,
+    "anglesVerified": 72,
+    "stepDegrees": 5,
+    "layoutChanged": false
+  },
+  "limits": [
+    "90 seconds and seven outdoor goals do not cover every camera, room, future program or animation state.",
+    "No shader links after ready in measured Chrome route; long frames still occurred; not stable 45 FPS acceptance.",
+    "Studio startup preparation covers initial selection, not all later building choices.",
+    "Windows WebKit is not physical iPhone Safari.",
+    "Target phone, long-run thermals, full art/motion/accessibility and character commercial rights remain outstanding."
+  ],
+  "handoff": {
+    "directory": "outputs/client-starter-0.12.0-final",
+    "archive": "outputs/client-starter-0.12.0-final.zip",
+    "checks": "Generated independently by scripts/package-client.py; exact checks stored in its handoff-verification.json."
+  },
+  "productionEvidence": "Task outputs/release-0.12.0.json records native publication after source push; local browser evidence does not itself prove publication."
+}

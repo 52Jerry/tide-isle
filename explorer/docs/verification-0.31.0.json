@@ -1,0 +1,505 @@
+{
+  "release": "0.31.0",
+  "date": "2026-11-08",
+  "overallCommercialAcceptance": "partial",
+  "scope": "Loading-time 2D games, independent failure recovery, inert focus boundaries, explicit lite retry and optional native exclusive shader preparation only on non-KHR backends. Existing world/art/content and visitor format retained.",
+  "previousRelease": {
+    "release": "0.30.0",
+    "savedVersion": 55,
+    "source": "bf8b0062e870a76a093d5cb90900199006671323"
+  },
+  "checks": {
+    "build": {
+      "exit": 0
+    },
+    "unit": {
+      "exit": 0,
+      "passed": 186,
+      "failed": 0
+    },
+    "check": {
+      "exit": 0,
+      "summary": [
+        "Static files: 130; conservative scene payload: 4.47 MiB / 5 MiB budget",
+        "Syntax, local links and delivery budget passed."
+      ]
+    },
+    "assetPackSha256": "19c14b672e7b697c096144aec2bcaff4ba70ada2dc3689bf180f49c7111b91f4",
+    "qaHooksShipped": [],
+    "buildArtifacts": 20,
+    "staticFiles": 130,
+    "conservativeSceneMiB": 4.47,
+    "sceneBudgetMiB": 5,
+    "deadlinesMs": {
+      "asset": 7000,
+      "entry": 12000,
+      "scene": 20000
+    }
+  },
+  "browsers": [
+    {
+      "engine": "chromium",
+      "version": "156.0.8078.80",
+      "earlyGame": {
+        "boundOnlyAfterController": true,
+        "worldLayersInert": 3,
+        "dialogsOutsideInert": true,
+        "backgroundHeaderInert": true,
+        "pairs": "4",
+        "moves": "4",
+        "gameOpenAfterReady": true,
+        "welcomeOpen": false,
+        "focusReturnedToHeader": true,
+        "errors": []
+      },
+      "moduleFailureAndRetry": {
+        "layouts": [
+          {
+            "width": 240,
+            "height": 400,
+            "buttons": 6,
+            "scrollWidth": 240
+          },
+          {
+            "width": 320,
+            "height": 568,
+            "buttons": 6,
+            "scrollWidth": 320
+          },
+          {
+            "width": 390,
+            "height": 844,
+            "buttons": 6,
+            "scrollWidth": 390
+          },
+          {
+            "width": 844,
+            "height": 390,
+            "buttons": 6,
+            "scrollWidth": 844
+          }
+        ],
+        "requested": "lite",
+        "effective": "lite",
+        "entryFailureReadingOpened": true,
+        "unboundContentHidden": true,
+        "unboundGameHidden": true,
+        "errors": []
+      },
+      "realContextLoss": {
+        "oldLost": true,
+        "oldMemory": {
+          "geometries": 0,
+          "textures": 0
+        },
+        "retryQuality": "lite",
+        "allWorldEnabled": true,
+        "errors": []
+      },
+      "architecture": {
+        "plan": {
+          "canvasAbsent": true,
+          "drawing": "./design/island-plan.svg"
+        },
+        "modelAndBack": {
+          "ready": "true",
+          "programs": "22",
+          "preparationMs": "600",
+          "fit": "0.873",
+          "backToSketch": true
+        }
+      },
+      "evidence": [
+        "outputs/early-games-chromium-0.31.0.json",
+        "outputs/recovery-chromium-0.31.0.json",
+        "outputs/context-studio-chromium-0.31.0.json"
+      ]
+    },
+    {
+      "engine": "firefox",
+      "version": "158.0",
+      "earlyGame": {
+        "boundOnlyAfterController": true,
+        "worldLayersInert": 3,
+        "dialogsOutsideInert": true,
+        "backgroundHeaderInert": true,
+        "pairs": "4",
+        "moves": "4",
+        "gameOpenAfterReady": true,
+        "welcomeOpen": false,
+        "focusReturnedToHeader": true,
+        "errors": []
+      },
+      "moduleFailureAndRetry": {
+        "layouts": [
+          {
+            "width": 240,
+            "height": 400,
+            "buttons": 6,
+            "scrollWidth": 240
+          },
+          {
+            "width": 320,
+            "height": 568,
+            "buttons": 6,
+            "scrollWidth": 320
+          },
+          {
+            "width": 390,
+            "height": 844,
+            "buttons": 6,
+            "scrollWidth": 390
+          },
+          {
+            "width": 844,
+            "height": 390,
+            "buttons": 6,
+            "scrollWidth": 844
+          }
+        ],
+        "requested": "lite",
+        "effective": "lite",
+        "entryFailureReadingOpened": true,
+        "unboundContentHidden": true,
+        "unboundGameHidden": true,
+        "errors": []
+      },
+      "realContextLoss": {
+        "oldLost": true,
+        "oldMemory": {
+          "geometries": 0,
+          "textures": 0
+        },
+        "retryQuality": "lite",
+        "allWorldEnabled": true,
+        "errors": []
+      },
+      "architecture": {
+        "plan": {
+          "canvasAbsent": true,
+          "drawing": "./design/island-plan.svg"
+        },
+        "modelAndBack": {
+          "ready": "true",
+          "programs": "22",
+          "preparationMs": "3051",
+          "fit": "0.873",
+          "backToSketch": true
+        }
+      },
+      "evidence": [
+        "outputs/early-games-firefox-0.31.0.json",
+        "outputs/recovery-firefox-0.31.0.json",
+        "outputs/context-studio-firefox-0.31.0.json"
+      ]
+    },
+    {
+      "engine": "webkit",
+      "version": "27.2",
+      "earlyGame": {
+        "boundOnlyAfterController": true,
+        "worldLayersInert": 3,
+        "dialogsOutsideInert": true,
+        "backgroundHeaderInert": true,
+        "pairs": "4",
+        "moves": "4",
+        "gameOpenAfterReady": true,
+        "welcomeOpen": false,
+        "focusReturnedToHeader": true,
+        "errors": []
+      },
+      "moduleFailureAndRetry": {
+        "layouts": [
+          {
+            "width": 240,
+            "height": 400,
+            "buttons": 6,
+            "scrollWidth": 240
+          },
+          {
+            "width": 320,
+            "height": 568,
+            "buttons": 6,
+            "scrollWidth": 320
+          },
+          {
+            "width": 390,
+            "height": 844,
+            "buttons": 6,
+            "scrollWidth": 390
+          },
+          {
+            "width": 844,
+            "height": 390,
+            "buttons": 6,
+            "scrollWidth": 844
+          }
+        ],
+        "requested": "lite",
+        "effective": "lite",
+        "entryFailureReadingOpened": true,
+        "unboundContentHidden": true,
+        "unboundGameHidden": true,
+        "errors": []
+      },
+      "realContextLoss": {
+        "oldLost": true,
+        "oldMemory": {
+          "geometries": 0,
+          "textures": 0
+        },
+        "retryQuality": "lite",
+        "allWorldEnabled": true,
+        "errors": []
+      },
+      "architecture": {
+        "plan": {
+          "canvasAbsent": true,
+          "drawing": "./design/island-plan.svg"
+        },
+        "modelAndBack": {
+          "ready": "true",
+          "programs": "22",
+          "preparationMs": "437",
+          "fit": "0.873",
+          "backToSketch": true
+        }
+      },
+      "evidence": [
+        "outputs/early-games-webkit-0.31.0.json",
+        "outputs/recovery-webkit-0.31.0.json",
+        "outputs/context-studio-webkit-0.31.0.json"
+      ]
+    }
+  ],
+  "loadingLayouts": [
+    {
+      "engine": "chromium",
+      "layouts": [
+        {
+          "width": 240,
+          "height": 400,
+          "buttons": 2,
+          "font": "16px",
+          "backgroundBlocked": true
+        },
+        {
+          "width": 320,
+          "height": 568,
+          "buttons": 2,
+          "font": "16px",
+          "backgroundBlocked": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "buttons": 2,
+          "font": "16px",
+          "backgroundBlocked": true
+        },
+        {
+          "width": 844,
+          "height": 390,
+          "buttons": 2,
+          "font": "16px",
+          "backgroundBlocked": true
+        }
+      ]
+    },
+    {
+      "engine": "firefox",
+      "layouts": [
+        {
+          "width": 240,
+          "height": 400,
+          "buttons": 2,
+          "font": "32px",
+          "backgroundBlocked": true
+        },
+        {
+          "width": 320,
+          "height": 568,
+          "buttons": 2,
+          "font": "32px",
+          "backgroundBlocked": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "buttons": 2,
+          "font": "32px",
+          "backgroundBlocked": true
+        },
+        {
+          "width": 844,
+          "height": 390,
+          "buttons": 2,
+          "font": "32px",
+          "backgroundBlocked": true
+        }
+      ]
+    },
+    {
+      "engine": "webkit",
+      "layouts": [
+        {
+          "width": 240,
+          "height": 400,
+          "buttons": 2,
+          "font": "16px",
+          "backgroundBlocked": true
+        },
+        {
+          "width": 320,
+          "height": 568,
+          "buttons": 2,
+          "font": "16px",
+          "backgroundBlocked": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "buttons": 2,
+          "font": "16px",
+          "backgroundBlocked": true
+        },
+        {
+          "width": 844,
+          "height": 390,
+          "buttons": 2,
+          "font": "16px",
+          "backgroundBlocked": true
+        }
+      ]
+    }
+  ],
+  "largeFontRecovery": {
+    "configuration": "output/playwright/firefox-font32.config.json; variable fonts x-western/zh-CN/x-unicode=32",
+    "observedLoadingFont": "32px",
+    "layouts": [
+      {
+        "width": 240,
+        "height": 400,
+        "buttons": 6,
+        "scrollWidth": 240
+      },
+      {
+        "width": 320,
+        "height": 568,
+        "buttons": 6,
+        "scrollWidth": 320
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "buttons": 6,
+        "scrollWidth": 390
+      },
+      {
+        "width": 844,
+        "height": 390,
+        "buttons": 6,
+        "scrollWidth": 844
+      }
+    ],
+    "evidence": "outputs/recovery-firefox-font32-0.31.0.json"
+  },
+  "nativeWebLocks": {
+    "engine": "firefox",
+    "version": "158.0",
+    "runs": [
+      {
+        "scenario": "owner-close-quality",
+        "initialNativeLockState": {
+          "held": 1,
+          "pending": 1
+        },
+        "errors": [],
+        "qualityAfterCrossPageChange": "lite",
+        "preparation": {
+          "durationMs": 10294,
+          "programs": 94,
+          "parallelCompilation": false,
+          "reflectedPrograms": 94,
+          "reflectionMs": 36,
+          "workMs": 10218,
+          "coordination": {
+            "mode": "exclusive",
+            "waitMs": 76
+          }
+        },
+        "runtime": "ready"
+      },
+      {
+        "scenario": "deadline-cancellation",
+        "initialNativeLockState": {
+          "held": 1,
+          "pending": 1
+        },
+        "errors": [],
+        "failure": {
+          "attempt": 1,
+          "step": "shaders",
+          "reason": "timeout",
+          "elapsedMs": 20000
+        },
+        "lateWorldAccepted": false,
+        "pendingAfterTimeout": 0,
+        "retryQuality": "lite"
+      },
+      {
+        "scenario": "queued-page-close",
+        "initialNativeLockState": {
+          "held": 1,
+          "pending": 1
+        },
+        "errors": [],
+        "pendingAfterClose": 0
+      }
+    ],
+    "scope": "Same origin/storage bucket only; native lifecycle/cancellation. Optional denial/missing API and parallel bypass additionally covered by unit tests.",
+    "evidence": "outputs/native-preparation-0.31.0.json"
+  },
+  "simultaneousFreshFirefox": {
+    "baseline": [
+      {
+        "runtime": "unavailable",
+        "quality": "standard",
+        "elapsedMs": 20278
+      },
+      {
+        "runtime": "unavailable",
+        "quality": "standard",
+        "elapsedMs": 20278
+      }
+    ],
+    "candidate": [
+      {
+        "runtime": "unavailable",
+        "quality": "standard",
+        "elapsedMs": 20317
+      },
+      {
+        "runtime": "ready",
+        "quality": "standard",
+        "elapsedMs": 13920
+      }
+    ],
+    "interpretation": "Single controlled local standard-quality comparison; one page is protected, the other still exceeds the original deadline. No general speedup or universal multi-page success claim. No injected clocks/locks/shader wrappers in this two-page comparison.",
+    "evidence": [
+      "outputs/two-fresh-baseline-0.31.0.json",
+      "outputs/two-fresh-final-0.31.0.json",
+      "outputs/two-fresh-prototype-0.31.0.json"
+    ]
+  },
+  "qaNavigationCorrection": "Delayed-entry fixture now waits DOMContentLoaded before releasing the intercepted module. Firefox load-event waiting initially blocked that fixture; product entry/scene deadlines unchanged.",
+  "remaining": [
+    "Simultaneous fresh standard Firefox scenes can still exceed20s; original WebKit whole-pack fallback anomaly remains unclosed.",
+    "Full-route stable desktop45FPS and real-phone30FPS, thermal/GPU/long-run acceptance.",
+    "Physical target devices, Safari and assistive technology.",
+    "Complete art/motion acceptance; local 2D original character candidates await user selection before independent3D. Existing reference-character commercial rights remain pending.",
+    "Real customer content and client-owned hosting for actual customer delivery."
+  ],
+  "qaOutsideSource": true,
+  "publication": "Exact pushed source and native saved/deployed state retained in task outputs/release-0.31.0.json after publication."
+}

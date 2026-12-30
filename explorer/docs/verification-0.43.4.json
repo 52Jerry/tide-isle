@@ -1,0 +1,29 @@
+{
+  "release": "0.43.4",
+  "baseline": "0.43.3 / 89990eeae7aa48e5dd1f59aa2a888e414cf49786",
+  "scope": "Main ring/cross-road grounding, exact road footprints and unified world paving UVs",
+  "changes": [
+    "Main rings and cross-roads share one geometry producer and top height, replacing separately maintained drawing and walking values",
+    "Walking queries use the actual Float32 road triangles; mathematical ellipse coverage no longer creates invisible paved support outside the visible polygon",
+    "Connection strips render at their existing intended support height, removing the separate 0.008 drawing/walking offset",
+    "All paving projects UVs in actual world XZ, including rotated and translated older planes"
+  ],
+  "verification": {
+    "unitTestsPassed": 265,
+    "newTests": ["published horizontal vertex-buffer hashes and triangle counts preserved", "main road ray hits match walking height", "outside-polygon phantom support rejected", "actual shoe sole vertices rest close to visible ring and cross-roads", "world tile phase across rotated and translated shapes"],
+    "realGeometry": "Task outputs/paving-browser0434.json: 1428 actual sole vertices checked per variant; minimum gap on the ring 0.023000006 before, 0.002999999 after, in scene units; five WebGL comparison checks passed",
+    "layoutFixture": "tests/fixtures/main-paving-layout.json records the published 0.43.3 XZ hashes and geometry counts",
+    "mainRoadGeometryCounts": "Six main-road meshes retain 804 vertices and 756 triangles",
+    "officialBuild": "passed",
+    "syntaxLinksAndBudget": "passed",
+    "staticFiles": 150,
+    "scenePayloadMiB": 4.59,
+    "budgetMiB": 5,
+    "localIntegration": "Task outputs/paving434-integration-local.json: 12 checks passed",
+    "localWalk": "Task outputs/paving434-walk-local.json: four checks passed, actual keyboard route from spawn around the bench to the inner ring, with road ray confirmation"
+  },
+  "compatibility": "Existing character shape, main-road XZ geometry, games and browser save schemas remain. The stronger visible-surface contract replaces 0.43.3's separate 0.008 support offset; the established flat support height remains 0.34.",
+  "releaseEvidence": "Task outputs/release-0.43.4.json",
+  "limits": "Finite poses, geometry and desktop samples are not full artistic, all-terrain, actual-device, accessibility or FPS acceptance. Diagnostic comparison uses consistent simple materials and scene units, not calibrated metres.",
+  "overallGoalComplete": false
+}

@@ -1,0 +1,297 @@
+{
+  "release": "0.41.0",
+  "date": "2026-11-09",
+  "overallCommercialAcceptance": "partial",
+  "scope": "Own completed and late asynchronous initialization results until successful transfer in main world and studio. Release HDR/sky and temporary PMREM targets after a synchronous exception, and release partially initialized PBR material textures after an internal canvas exception.",
+  "baselineCommit": "01965720bd9516b4b6bc284160f3b9cd8b47fe7a",
+  "rollbackSavedVersion": "appgprj_6aec4339cda88191909d701e46aa8039~appgver_b0d4277f95ac819186bb268adf4905fa",
+  "baselineEvidence": {
+    "environment": "outputs/init-failure-baseline-0.40.0.json",
+    "openImagesAfterFailure": 22,
+    "stillOpenAfterRetry": 22,
+    "materialInternalFailure": "outputs/init-material-initial-0.41.0.json",
+    "openImagesOnInternalFailure": 21
+  },
+  "checks": {
+    "build": {
+      "exit": 0,
+      "summary": "Content validated; 20 generated artifacts written.\n"
+    },
+    "unit": {
+      "exit": 0,
+      "summary": "ons survive unrelated updates and are retried before export\n  ---\n  duration_ms: 2.0202\n  type: 'test'\n  ...\n# Subtest: restore discards unsaved old actions in the optimistic view instead of resurrecting them\nok 237 - restore discards unsaved old actions in the optimistic view instead of resurrecting them\n  ---\n  duration_ms: 0.6324\n  type: 'test'\n  ...\n# Subtest: chapter selection, stop, and replay actions preserve per-page intent order\nok 238 - chapter selection, stop, and replay actions preserve per-page intent order\n  ---\n  duration_ms: 0.9148\n  type: 'test'\n  ...\n# Subtest: a file backup can include pending score and replay/notes while the database remains unchanged\nok 239 - a file backup can include pending score and replay/notes while the database remains unchanged\n  ---\n  duration_ms: 1.3034\n  type: 'test'\n  ...\n# Subtest: a backup ignores old pending actions if another page restores between preparation and download\nok 240 - a backup ignores old pending actions if another page restores between preparation and download\n  ---\n  duration_ms: 0.8337\n  type: 'test'\n  ...\n1..240\n# tests 240\n# suites 0\n# pass 240\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 4539.0425\n"
+    },
+    "static": {
+      "exit": 0,
+      "summary": "Generated content matches source configuration.\nStatic files: 138; conservative scene payload: 4.51 MiB / 5 MiB budget\nSyntax, local links and delivery budget passed.\n"
+    }
+  },
+  "unitTestsPassed": 240,
+  "browserChecks": [
+    {
+      "engine": "chromium",
+      "version": "156.0.8078.80",
+      "case": "init-failure",
+      "afterFailure": {
+        "created": 22,
+        "closed": 22,
+        "active": 0,
+        "faultFired": true,
+        "faultAt": 258.40000000596046
+      },
+      "afterRetry": {
+        "created": 44,
+        "closed": 22,
+        "active": 0,
+        "faultFired": true,
+        "faultAt": 258.40000000596046
+      },
+      "afterFinalRelease": {
+        "created": 44,
+        "closed": 44,
+        "active": 0,
+        "faultFired": true,
+        "faultAt": 258.40000000596046
+      },
+      "evidence": "outputs/init-failure-ch46-0.41.0.json"
+    },
+    {
+      "engine": "chromium",
+      "version": "156.0.8078.80",
+      "case": "init-studio",
+      "afterFailure": {
+        "created": 22,
+        "closed": 22,
+        "active": 0,
+        "faultFired": true,
+        "faultAt": 270.09999999403954
+      },
+      "afterRetry": {
+        "created": 44,
+        "closed": 22,
+        "active": 0,
+        "faultFired": true,
+        "faultAt": 270.09999999403954
+      },
+      "afterFinalRelease": {
+        "created": 44,
+        "closed": 44,
+        "active": 0,
+        "faultFired": true,
+        "faultAt": 270.09999999403954
+      },
+      "evidence": "outputs/init-studio-ch46-0.41.0.json"
+    },
+    {
+      "engine": "chromium",
+      "version": "156.0.8078.80",
+      "case": "init-material",
+      "afterFailure": {
+        "created": 21,
+        "closed": 21,
+        "active": 0,
+        "faultFired": true,
+        "faultAt": 219.2999999821186
+      },
+      "afterRetry": {
+        "created": 43,
+        "closed": 21,
+        "active": 0,
+        "faultFired": true,
+        "faultAt": 219.2999999821186
+      },
+      "afterFinalRelease": {
+        "created": 43,
+        "closed": 43,
+        "active": 0,
+        "faultFired": true,
+        "faultAt": 219.2999999821186
+      },
+      "evidence": "outputs/init-material-ch46-0.41.0.json"
+    },
+    {
+      "engine": "webkit",
+      "version": "27.2",
+      "case": "init-failure",
+      "afterFailure": {
+        "created": 22,
+        "closed": 22,
+        "active": 0,
+        "faultFired": true,
+        "faultAt": 666
+      },
+      "afterRetry": {
+        "created": 44,
+        "closed": 22,
+        "active": 0,
+        "faultFired": true,
+        "faultAt": 666
+      },
+      "afterFinalRelease": {
+        "created": 44,
+        "closed": 44,
+        "active": 0,
+        "faultFired": true,
+        "faultAt": 666
+      },
+      "evidence": "outputs/init-failure-wk46-0.41.0.json"
+    },
+    {
+      "engine": "webkit",
+      "version": "27.2",
+      "case": "init-studio",
+      "afterFailure": {
+        "created": 22,
+        "closed": 22,
+        "active": 0,
+        "faultFired": true,
+        "faultAt": 613
+      },
+      "afterRetry": {
+        "created": 44,
+        "closed": 22,
+        "active": 0,
+        "faultFired": true,
+        "faultAt": 613
+      },
+      "afterFinalRelease": {
+        "created": 44,
+        "closed": 44,
+        "active": 0,
+        "faultFired": true,
+        "faultAt": 613
+      },
+      "evidence": "outputs/init-studio-wk46-0.41.0.json"
+    },
+    {
+      "engine": "webkit",
+      "version": "27.2",
+      "case": "init-material",
+      "afterFailure": {
+        "created": 22,
+        "closed": 22,
+        "active": 0,
+        "faultFired": true,
+        "faultAt": 562
+      },
+      "afterRetry": {
+        "created": 44,
+        "closed": 22,
+        "active": 0,
+        "faultFired": true,
+        "faultAt": 562
+      },
+      "afterFinalRelease": {
+        "created": 44,
+        "closed": 44,
+        "active": 0,
+        "faultFired": true,
+        "faultAt": 562
+      },
+      "evidence": "outputs/init-material-wk46-0.41.0.json"
+    },
+    {
+      "engine": "firefox",
+      "version": "158.0",
+      "case": "init-failure",
+      "afterFailure": {
+        "created": 22,
+        "closed": 22,
+        "active": 0,
+        "faultFired": true,
+        "faultAt": 437
+      },
+      "afterRetry": {
+        "created": 44,
+        "closed": 22,
+        "active": 0,
+        "faultFired": true,
+        "faultAt": 437
+      },
+      "afterFinalRelease": {
+        "created": 44,
+        "closed": 44,
+        "active": 0,
+        "faultFired": true,
+        "faultAt": 437
+      },
+      "evidence": "outputs/init-failure-ff46-0.41.0.json"
+    },
+    {
+      "engine": "firefox",
+      "version": "158.0",
+      "case": "init-studio",
+      "afterFailure": {
+        "created": 22,
+        "closed": 22,
+        "active": 0,
+        "faultFired": true,
+        "faultAt": 409
+      },
+      "afterRetry": {
+        "created": 44,
+        "closed": 22,
+        "active": 0,
+        "faultFired": true,
+        "faultAt": 409
+      },
+      "afterFinalRelease": {
+        "created": 44,
+        "closed": 44,
+        "active": 0,
+        "faultFired": true,
+        "faultAt": 409
+      },
+      "evidence": "outputs/init-studio-ff46-0.41.0.json"
+    },
+    {
+      "engine": "firefox",
+      "version": "158.0",
+      "case": "init-material",
+      "afterFailure": {
+        "created": 22,
+        "closed": 22,
+        "active": 0,
+        "faultFired": true,
+        "faultAt": 383
+      },
+      "afterRetry": {
+        "created": 44,
+        "closed": 22,
+        "active": 0,
+        "faultFired": true,
+        "faultAt": 383
+      },
+      "afterFinalRelease": {
+        "created": 44,
+        "closed": 44,
+        "active": 0,
+        "faultFired": true,
+        "faultAt": 383
+      },
+      "evidence": "outputs/init-material-ff46-0.41.0.json"
+    }
+  ],
+  "browserFaultScenarios": 9,
+  "delivery": {
+    "staticFiles": 138,
+    "conservativeScenePayloadMiB": 4.51,
+    "budgetMiB": 5,
+    "assetPackSha256": "19c14b672e7b697c096144aec2bcaff4ba70ada2dc3689bf180f49c7111b91f4"
+  },
+  "clientPackage": {
+    "path": "C:\\Users\\ASUS\\Documents\\Codex\\2026-11-05\\sites-plugin-sites-openai-curated-remote\\outputs\\client-starter-0.41.0-release.zip",
+    "sha256": "b0efe7aa2be47f632d6f2c43f0432ef3bfdf2044886b789a4fdc13657c2a8251",
+    "testsPassed": 240,
+    "boundToOriginalSite": false
+  },
+  "limits": [
+    "One-shot native API exceptions validate these cleanup paths; they do not identify the historical intermittent WebKit failure cause.",
+    "ImageBitmap dimensions verify explicit closure of tracked decoded images; this is not a full CPU/GPU memory or VRAM measurement.",
+    "Windows desktop engines do not establish physical Safari, phone, thermal, eviction or all-day stability.",
+    "No new full-route frame-rate result, complete art acceptance, real assistive technology acceptance or character reference rights confirmation."
+  ],
+  "fixtureCorrections": [
+    "Firefox console.text represented the injected Error only as Error; fixture now captures the actual console argument message. Original false-positive records retained in outputs/init-*-firefox-console-fixture-0.41.0.json."
+  ]
+}

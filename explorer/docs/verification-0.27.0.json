@@ -1,0 +1,103 @@
+{
+  "release": "0.27.0",
+  "date": "2026-11-08",
+  "scope": "Transactional browser-local visitor saves, operation-based merging, restoration generations, optimistic failure recovery and file backup compatibility. Commercial goal remains active.",
+  "checks": {
+    "automatedTests": {
+      "passed": 167,
+      "failed": 0,
+      "log": "outputs/unit-0.27.0.log"
+    },
+    "build": {
+      "generatedArtifacts": 20
+    },
+    "delivery": {
+      "staticFiles": 128,
+      "conservativeSceneMiB": 4.46,
+      "budgetMiB": 5
+    },
+    "sceneDeadlinesMs": {
+      "asset": 7000,
+      "entry": 12000,
+      "scene": 20000
+    },
+    "qaHooksShipped": false
+  },
+  "implementation": {
+    "canonicalStorage": "IndexedDB blue-isle-visitor-store-v1 / visitor / snapshot",
+    "commit": "Read current, apply operations and put complete snapshot within one native readwrite transaction; only acknowledge oncomplete.",
+    "migration": "Read legacy localStorage only when no database snapshot exists; preserve old keys and separate private drafts.",
+    "restore": "Validate archive; one transaction replaces complete record with new generation. Old queued regular operations fail VISITOR_REPLACED.",
+    "notifications": "Optional storage notice/BroadcastChannel {v:1}, visibility/focus/pageshow refresh; no data payload; coalesced reads; channels close/reopen with lifecycle.",
+    "failures": "Quota keeps pending actions visible. Backup reads canonical record and may include same-generation unsaved operations/preferences without writing. Failed or future snapshots are never overwritten.",
+    "fileFormat": "blue-isle-visitor-save schemaVersion 2; imports v1 and v2; old 0.26 source file interchange exercised."
+  },
+  "nativeBrowserVerification": {
+    "concurrency": [
+      "outputs/visitor-transactions-chromium-0.27.0.json",
+      "outputs/visitor-transactions-firefox-0.27.0.json",
+      "outputs/visitor-transactions-webkit-0.27.0.json"
+    ],
+    "concurrencyPerEngine": {
+      "documents": 3,
+      "normalCommits": 120,
+      "concurrentRestoreCommits": 40,
+      "mixedProfilesObserved": 0,
+      "staleGenerationRejected": true,
+      "freshOperationAccepted": true,
+      "closedHoldingPageReleased": true
+    },
+    "ui": [
+      "outputs/visitor-ui-chromium-0.27.0.json",
+      "outputs/visitor-ui-firefox-0.27.0.json",
+      "outputs/visitor-ui-webkit-0.27.0.json"
+    ],
+    "uiScope": "Two actual island documents per engine with lite initial quality. Native memory buttons, immediate backup download, restore file input/reload, second-page refresh, retained deck, injected put quota failure, pending file preserves score4/standard quality while DB remains score9/lite, then write retry. Not two active gameplay FPS measurement.",
+    "faults": [
+      "outputs/visitor-faults-chromium-0.27.0.json",
+      "outputs/visitor-faults-firefox-0.27.0.json",
+      "outputs/visitor-faults-webkit-0.27.0.json"
+    ],
+    "faultScope": "Abort after native put leaves old revision1, queued100ms acquisition timeout returns within2000ms (Chrome112/Firefox101/WebKit112), no late callback after holder release; future database format rejected for refresh/write/restore/export and remains unchanged.",
+    "unavailable": "outputs/visitor-unavailable-chromium-0.27.0.json",
+    "unavailableScope": "IndexedDB disabled by external init script; 320x568 Chromium entry and memory game usable, session-only score4 and explicit notice. Not a physical phone.",
+    "rollbackArchive": "outputs/visitor-rollback-0.27.0.json",
+    "screenshots": [
+      "output/playwright/visitor-ui-chromium-27.png",
+      "output/playwright/visitor-ui-firefox-27.png",
+      "output/playwright/visitor-ui-webkit-27.png"
+    ]
+  },
+  "rejectedExperiments": [
+    "outputs/visitor-localstorage-lock-rejected-0.27.0.json",
+    "outputs/visitor-firefox-abort-events-rejected-0.27.0.json"
+  ],
+  "rollback": {
+    "savedVersion": {
+      "id": "appgprj_6aec4339cda88191909d701e46aa8039~appgver_9b96bbd741688191bb825ed45eb3ee2f",
+      "project_id": "appgprj_6aec4339cda88191909d701e46aa8039",
+      "version_number": 50,
+      "source": {
+        "commit_sha": "fa131973df33ddc14c877640fe4eb8ca55c30125"
+      },
+      "archive_storage": {
+        "archive_format": "tar",
+        "sediment_file_id": "file_000000004ec081f4bbd5e034835e7e1b",
+        "content_hash": "sha256:cb5674b3f6c204aacb1a62e867f4451044c0d902677daf72fb4b5fb0efbf8e92",
+        "size_bytes": 4915200,
+        "file_count": 127
+      },
+      "deployment_id": "appgdep_6aef8859a92081918b4fc0cc56b1751c"
+    },
+    "fileHandoffRequired": true,
+    "procedure": "Export on0.27, deploy verified0.26 version50, explicitly restore exported file on old code. On return to0.27, explicitly import latest rollback-period file. Never delete original legacy keys or new DB.",
+    "productionRollbackExecutedThisTurn": false
+  },
+  "remaining": [
+    "Physical target phones/tablets and Safari; real assistive technology.",
+    "Sustained desktop45/mobile30FPS, long-duration/thermal/storage-pressure and power-loss acceptance; prior unresolved WebKit0.21 fault-profile timeout.",
+    "Complete art, terrain, motion and theme/game/text-size states.",
+    "Real client content and character reference commercial rights.",
+    "No cross-device server save. Old deployed pages require refresh; automatic old-code/live-new-database interoperability is not claimed."
+  ]
+}

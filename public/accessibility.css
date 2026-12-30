@@ -1,0 +1,95 @@
+/* Final interaction and readability layer; preserve the established cool palette. */
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+.skip:focus{max-width:calc(100% - 32px)}
+.topbar button,.camera-toolbar button,.reset-button,.stroll-launch{min-height:44px}
+.topbar .icon-button{width:44px;height:44px;flex:0 0 44px}
+.camera-toolbar .zoom-button{min-width:44px}
+.world-label{min-height:44px;font-size:0.875rem}
+.world-label .label-number{font-size:0.75rem}
+dialog{max-height:calc(100dvh - 32px);overflow:auto;overscroll-behavior:contain;overflow-wrap:anywhere}
+dialog .dialog-close{width:44px;height:44px;min-height:44px;right:12px;top:12px;font-size:1.625rem}
+dialog .dialog-close:focus-visible{outline-offset:1px}
+dialog .eyebrow{padding-right:34px}
+dialog .blue-button,dialog .text-button,dialog .profile-trigger,dialog .note-collect,dialog .work-link,dialog .settings-extras a,dialog .settings-extras button,dialog .stroll-steps li button,dialog .route-actions button{min-height:44px;display:inline-flex;align-items:center;justify-content:center;font-size:0.875rem}
+dialog .body-copy,dialog .garden-note p,dialog .work-tile p,dialog .games-intro{font-size:0.9375rem}
+dialog .help-note,dialog .games-footnote,dialog .dialog-bottom>span,.welcome-steps p,.stroll-steps li p{font-size:0.875rem;color:#48677f}
+.welcome-steps p{line-height:1.85}
+.journey-chapter small,.journey-chapter .chapter-number,.journey-section-heading>span,.journey-stamp span,.journey-badge{font-size:0.875rem}
+.journey-stamp{opacity:1;color:#506e86;background:#f0f5f9}
+.journey-badge{color:#506b81}
+.stroll-card h3{font-size:1.0625rem}.stroll-card p{font-size:0.875rem}
+.stroll-card .stroll-journal-link{font-size:0.875rem;min-height:44px;white-space:normal;line-height:1.6}
+.stroll-card button{min-height:44px;font-size:0.875rem}
+.stroll-direction-row div,.stroll-direction-row small,.stroll-card .card-top{font-size:0.8125rem}
+.settings-zoom{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:center}
+.settings-zoom button{min-height:44px;padding:9px;background:#e8f1fa;border:1px solid #c8dcea;border-radius:8px;color:#285b84;font-size:0.875rem}
+.settings-zoom output{font-size:0.875rem;font-variant-numeric:tabular-nums;min-width:44px;text-align:center}
+.help-list p{flex-wrap:wrap;gap:4px 18px}.help-list p>span{min-width:140px;flex:0 0 140px}
+#scene:focus-visible{outline:3px solid #245e9f;outline-offset:-4px}
+@media(max-width:1000px) and (min-width:701px){
+ .topbar{gap:10px;left:20px;right:20px}.topbar .brand{font-size:1rem;gap:6px}.topbar nav button{padding:8px 10px;font-size:0.75rem}.topbar .games-launch{font-size:0.75rem;padding:9px 12px}
+}
+@media(max-width:700px){
+ .topbar{top:16px;gap:6px;left:16px;right:16px}.topbar .brand{padding:7px 8px;font-size:0.9375rem;gap:5px}.topbar .brand small{font-size:0.6875rem;letter-spacing:0}.topbar .brand-symbol{width:23px}
+ .topbar .games-launch{min-height:44px;font-size:0.75rem;padding:8px 10px;margin-left:auto}.topbar .icon-button{margin-left:0}.topbar nav{margin-top:6px;padding:3px}.topbar nav button{font-size:0.8125rem;padding:8px 10px;gap:5px}.topbar nav button span{font-size:0.6875rem}
+ .camera-toolbar .view-zoom{display:none}.camera-toolbar .view-buttons button{font-size:0.875rem;min-height:44px}.camera-toolbar #settings-button{font-size:0.875rem;min-width:54px;min-height:44px}
+ .discovery .reset-button{min-height:44px;font-size:0.8125rem}.discovery small{font-size:0.8125rem}.bottom-left{width:150px}.discovery{width:150px}
+ .stroll-launch{top:198px;right:16px;font-size:0.875rem}.view-hint{font-size:0.8125rem}
+ .stroll-card{width:222px}.stroll-card h3{font-size:1rem}.stroll-card p{font-size:0.875rem}.stroll-card button{min-height:44px;font-size:0.875rem}.stroll-card .stroll-journal-link{font-size:0.8125rem}.stroll-direction-row div,.stroll-direction-row small{font-size:0.8125rem}
+ .world-label{font-size:0.8125rem}.world-label .label-number{font-size:0.75rem}
+ .journey-chapter strong{font-size:0.9375rem}.journey-stamp span,.journey-chapter small,.journey-badge{font-size:0.8125rem}
+ .route-dialog .games-intro,.route-message,.route-actions button{font-size:0.875rem}.route-actions button{min-height:44px}
+ .context-action{font-size:0.875rem;min-height:44px}
+ .settings-zoom{gap:6px}.settings-zoom button{font-size:0.8125rem}
+}
+@media(max-width:360px){
+ .topbar{left:12px;right:12px;gap:5px}.topbar .brand{font-size:0.875rem;padding:7px 5px}.topbar .brand small{font-size:0.625rem}.brand-copy{max-width:92px}
+ .bottom-left{right:12px;width:142px}.discovery{width:142px}.discovery small{font-size:0.75rem}.discovery .reset-button{font-size:0.75rem}
+ .stroll-card{width:196px}.stroll-card h3{font-size:0.9375rem}
+}
+@media(max-height:600px) and (max-width:900px) and (orientation:landscape){
+ .topbar{top:10px}.topbar nav{display:none}.camera-toolbar .view-zoom{display:none}.camera-toolbar .view-buttons button,.camera-toolbar #settings-button{min-height:44px;min-width:44px;font-size:0.875rem}
+ .stroll-launch{top:76px}.view-hint{top:76px}.stroll-card{top:76px;width:222px}.stroll-card p,.stroll-direction-row{display:none}.stroll-card h3{font-size:0.9375rem}.stroll-card button{min-height:44px}
+ .discovery .reset-button{min-height:44px;font-size:0.8125rem}.discovery small{font-size:0.75rem}
+}
+@media(prefers-reduced-motion:reduce){#scene{scroll-behavior:auto}.stroll-compass{transition:none}}
+
+.nav-passport{display:none}
+@media(max-width:700px) and (orientation:portrait){
+ .topbar nav button{padding:8px;font-size:0.8125rem;justify-content:center;white-space:nowrap}
+ .topbar nav button>span{display:none}
+ .topbar nav .nav-passport{display:inline-flex}
+ #stroll-launch{display:none}
+ body[data-camera-view="portrait"] .view-hint{display:none}
+}
+
+dialog .dialog-close{color:#3e6b91}
+.journey-chapter .chapter-number{color:#4d6d88}
+dialog .settings-extras a,dialog .settings-extras button{color:#32618a}
+
+.settings-reset{margin-top:14px;padding:9px 0}
+.discovery .context-action{position:static;transform:none;max-width:none;width:100%;pointer-events:auto;justify-content:center;min-height:44px;padding:6px 7px;border:1px solid #bfd4e6;background:#e4f0fb;border-radius:8px;font-size:0.8125rem;line-height:1.6;box-shadow:none}
+.discovery .context-action .dot{display:none}
+.has-context .discovery .reset-button{display:none}
+.memory-card{color:#315c85}.memory-card[aria-disabled="true"]{cursor:default}.memory-card[aria-disabled="true"]:hover{transform:none}#help-button{color:var(--blue,#2567b9);background:var(--panel-bg,#f7fbff)}
+.discovery #discovered{color:var(--blue,#2567b9)}
+.loading{overflow:auto;justify-content:safe center}
+.world-content{display:contents}
+#quality-status{font-size:1rem;line-height:1.7}
+body[data-entry="unavailable"] .world-content{display:none}
+.loading .controller-entry,.recovery-actions .controller-entry{display:none;font-size:1rem;min-height:44px;max-width:100%;white-space:normal}
+body[data-entry="ready"] .controller-entry{display:inline-flex;align-items:center;justify-content:center}
+
+/* Keep small scene text readable as the camera crosses bright and dark scenery. */
+.topbar nav,.discovery,#camera-toolbar,#stroll-launch,#view-hint{background:var(--panel-bg,#f7fbff)!important}
+.scene-dock .bottom-left .discovery{background:var(--panel-bg,#f7fbff)!important}
+/* These surfaces are opaque; filtering the hidden backdrop adds no content. */
+.topbar nav,.discovery,#camera-toolbar{-webkit-backdrop-filter:none;backdrop-filter:none}
+.topbar nav button>span,.discovery small,#camera-toolbar #view-scale,#stroll-launch{color:var(--muted,#496d8c)}
+.keyboard-hint,.coordinates,.footer-note{background:var(--panel-bg,#f7fbff);color:var(--ink,#183e67);border-radius:8px;padding:6px 10px}
+.keyboard-hint small{color:var(--muted,#496d8c)}
+.footer-note{bottom:4px;padding:2px 10px;font-size:.8125rem;line-height:1.4}
+input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--blue,#2567b9);outline-offset:3px}
+
+#fallback #last-report-note{font-size:1rem;line-height:1.7}
+.route-dialog .route-endpoints{font-size:1rem;line-height:1.8;margin:12px 0;color:inherit}

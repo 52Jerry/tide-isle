@@ -1,0 +1,1718 @@
+{
+  "release": "0.14.0",
+  "goalStatus": "active",
+  "testedAt": "2026-11-07",
+  "automated": {
+    "tests": 82,
+    "passed": 82,
+    "addedTest": "Generated architecture branding is escaped and all six static descriptions match the model specification without requiring JavaScript.",
+    "buildArtifacts": 17,
+    "staticFiles": 135,
+    "sceneMiB": 4.35,
+    "sceneBudgetMiB": 5
+  },
+  "changes": [
+    "15-16px auxiliary text and rem-based studio typography",
+    "Wrapping controls, model instructions below the canvas, expanding recovery panel",
+    "Inactive canvas hidden and removed from Tab; recovery focus respects existing outside focus",
+    "Explicit zero tabindex for skip links; semantic preview heading and mobile heading focus",
+    "Static text alternatives generated from architecture-spec and approved brand",
+    "No-JavaScript and controller-failure access to all six descriptions and seven drawings"
+  ],
+  "keyboard": {
+    "chromium": {
+      "engine": "chromium",
+      "version": "156.0.8078.80",
+      "skipPreview": {
+        "id": "design-workspace",
+        "tag": "DIV"
+      },
+      "stageKeepsFocus": {
+        "id": "",
+        "stage": "model",
+        "tag": "BUTTON"
+      },
+      "front": {
+        "focus": {
+          "id": "",
+          "view": "front",
+          "tag": "BUTTON"
+        },
+        "view": "front",
+        "pressed": "true"
+      },
+      "cameraKeyboard": {
+        "view": "orbit",
+        "zoom": "1.174"
+      },
+      "home": {
+        "view": "orbit",
+        "zoom": "1.000"
+      },
+      "tabLeavesCanvas": {
+        "id": "",
+        "tag": "SUMMARY"
+      },
+      "failure": {
+        "focus": {
+          "id": "model-retry",
+          "tag": "BUTTON"
+        },
+        "canvas": {
+          "tabIndex": -1,
+          "hidden": true
+        }
+      },
+      "retryFocus": {
+        "id": "model-scene",
+        "tag": "CANVAS"
+      },
+      "outsideFocus": {
+        "id": "building",
+        "tag": "SELECT"
+      },
+      "sketchFocus": {
+        "id": "",
+        "stage": "sketch",
+        "tag": "BUTTON"
+      },
+      "mobileLoadingFocus": {
+        "id": "viewer-title",
+        "tag": "H2"
+      },
+      "mobileReadyFocus": {
+        "id": "viewer-title",
+        "tag": "H2"
+      },
+      "buildingLabel": "风车林地的独立建筑模型",
+      "mobilePlanFocus": {
+        "id": "viewer-title",
+        "tag": "H2"
+      },
+      "detailsOpen": "",
+      "errors": []
+    },
+    "firefox": {
+      "engine": "firefox",
+      "version": "158.0",
+      "skipPreview": {
+        "id": "design-workspace",
+        "tag": "DIV"
+      },
+      "stageKeepsFocus": {
+        "id": "",
+        "stage": "model",
+        "tag": "BUTTON"
+      },
+      "front": {
+        "focus": {
+          "id": "",
+          "view": "front",
+          "tag": "BUTTON"
+        },
+        "view": "front",
+        "pressed": "true"
+      },
+      "cameraKeyboard": {
+        "view": "orbit",
+        "zoom": "1.174"
+      },
+      "home": {
+        "view": "orbit",
+        "zoom": "1.000"
+      },
+      "tabLeavesCanvas": {
+        "id": "",
+        "tag": "SUMMARY"
+      },
+      "failure": {
+        "focus": {
+          "id": "model-retry",
+          "tag": "BUTTON"
+        },
+        "canvas": {
+          "tabIndex": -1,
+          "hidden": true
+        }
+      },
+      "retryFocus": {
+        "id": "model-scene",
+        "tag": "CANVAS"
+      },
+      "outsideFocus": {
+        "id": "building",
+        "tag": "SELECT"
+      },
+      "sketchFocus": {
+        "id": "",
+        "stage": "sketch",
+        "tag": "BUTTON"
+      },
+      "mobileLoadingFocus": {
+        "id": "viewer-title",
+        "tag": "H2"
+      },
+      "mobileReadyFocus": {
+        "id": "viewer-title",
+        "tag": "H2"
+      },
+      "buildingLabel": "风车林地的独立建筑模型",
+      "mobilePlanFocus": {
+        "id": "viewer-title",
+        "tag": "H2"
+      },
+      "detailsOpen": "",
+      "errors": []
+    },
+    "webkit": {
+      "engine": "webkit",
+      "version": "27.2",
+      "skipPreview": {
+        "id": "design-workspace",
+        "tag": "DIV"
+      },
+      "stageKeepsFocus": {
+        "id": "",
+        "stage": "model",
+        "tag": "BUTTON"
+      },
+      "front": {
+        "focus": {
+          "id": "",
+          "view": "front",
+          "tag": "BUTTON"
+        },
+        "view": "front",
+        "pressed": "true"
+      },
+      "cameraKeyboard": {
+        "view": "orbit",
+        "zoom": "1.174"
+      },
+      "home": {
+        "view": "orbit",
+        "zoom": "1.000"
+      },
+      "tabLeavesCanvas": {
+        "id": "",
+        "tag": "SUMMARY"
+      },
+      "failure": {
+        "focus": {
+          "id": "model-retry",
+          "tag": "BUTTON"
+        },
+        "canvas": {
+          "tabIndex": -1,
+          "hidden": true
+        }
+      },
+      "retryFocus": {
+        "id": "model-scene",
+        "tag": "CANVAS"
+      },
+      "outsideFocus": {
+        "id": "building",
+        "tag": "SELECT"
+      },
+      "sketchFocus": {
+        "id": "",
+        "stage": "sketch",
+        "tag": "BUTTON"
+      },
+      "mobileLoadingFocus": {
+        "id": "viewer-title",
+        "tag": "H2"
+      },
+      "mobileReadyFocus": {
+        "id": "viewer-title",
+        "tag": "H2"
+      },
+      "buildingLabel": "风车林地的独立建筑模型",
+      "mobilePlanFocus": {
+        "id": "viewer-title",
+        "tag": "H2"
+      },
+      "detailsOpen": "",
+      "errors": []
+    },
+    "scope": "Keyboard activation and component controls use prepared focus positions; actual Tab verifies skip navigation and exit from canvas. Context loss injected through the native extension. Not a full assistive-technology navigation audit.",
+    "beforeFix": "At 320x568, model context loss left focus on model-scene, tabIndex0 and visible; 12-13px auxiliary text observed. WebKit skip link only entered natural Tab order after explicit tabindex=0."
+  },
+  "textResize": {
+    "method": "Two isolated Firefox configurations with native font.size.variable x-western/zh-CN/x-unicode preferences 16 and 32. No CSS/font injection or device scale changes.",
+    "normal": {
+      "width": 1280,
+      "dpr": 1,
+      "fonts": {
+        "html": "16px",
+        ".heading>p:last-child": "16px",
+        ".reference small": "15px",
+        ".version": "15px",
+        "footer": "15px"
+      }
+    },
+    "large": {
+      "width": 1280,
+      "dpr": 1,
+      "fonts": {
+        "html": "32px",
+        ".heading>p:last-child": "32px",
+        ".reference small": "30px",
+        ".version": "30px",
+        "footer": "30px"
+      }
+    },
+    "normalRows": [
+      {
+        "state": "plan-details",
+        "size": [
+          320,
+          568
+        ],
+        "width": 320,
+        "dpr": 1,
+        "root": "16px",
+        "paragraph": "16px",
+        "overflow": false,
+        "clipped": [],
+        "undersized": [],
+        "controlCount": 14,
+        "help": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "state": "plan-details",
+        "size": [
+          390,
+          844
+        ],
+        "width": 390,
+        "dpr": 1,
+        "root": "16px",
+        "paragraph": "16px",
+        "overflow": false,
+        "clipped": [],
+        "undersized": [],
+        "controlCount": 14,
+        "help": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "state": "plan-details",
+        "size": [
+          844,
+          390
+        ],
+        "width": 844,
+        "dpr": 1,
+        "root": "16px",
+        "paragraph": "16px",
+        "overflow": false,
+        "clipped": [],
+        "undersized": [],
+        "controlCount": 14,
+        "help": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "state": "plan-details",
+        "size": [
+          1280,
+          800
+        ],
+        "width": 1280,
+        "dpr": 1,
+        "root": "16px",
+        "paragraph": "16px",
+        "overflow": false,
+        "clipped": [],
+        "undersized": [],
+        "controlCount": 14,
+        "help": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "state": "loading",
+        "size": [
+          320,
+          568
+        ],
+        "width": 320,
+        "dpr": 1,
+        "root": "16px",
+        "paragraph": "16px",
+        "overflow": false,
+        "clipped": [],
+        "undersized": [],
+        "controlCount": 22,
+        "help": {
+          "x": 17,
+          "y": 2108.199951171875,
+          "width": 286,
+          "height": 100.5,
+          "top": 2108.199951171875,
+          "right": 303,
+          "bottom": 2208.699951171875,
+          "left": 17
+        },
+        "canvas": {
+          "x": 17,
+          "y": 1788.199951171875,
+          "width": 286,
+          "height": 320,
+          "top": 1788.199951171875,
+          "right": 303,
+          "bottom": 2108.199951171875,
+          "left": 17
+        }
+      },
+      {
+        "state": "loading",
+        "size": [
+          390,
+          844
+        ],
+        "width": 390,
+        "dpr": 1,
+        "root": "16px",
+        "paragraph": "16px",
+        "overflow": false,
+        "clipped": [],
+        "undersized": [],
+        "controlCount": 22,
+        "help": {
+          "x": 17,
+          "y": 2086.89990234375,
+          "width": 356,
+          "height": 100.5,
+          "top": 2086.89990234375,
+          "right": 373,
+          "bottom": 2187.39990234375,
+          "left": 17
+        },
+        "canvas": {
+          "x": 17,
+          "y": 1622.699951171875,
+          "width": 356,
+          "height": 464.20001220703125,
+          "top": 1622.699951171875,
+          "right": 373,
+          "bottom": 2086.8999633789062,
+          "left": 17
+        }
+      },
+      {
+        "state": "loading",
+        "size": [
+          844,
+          390
+        ],
+        "width": 844,
+        "dpr": 1,
+        "root": "16px",
+        "paragraph": "16px",
+        "overflow": false,
+        "clipped": [],
+        "undersized": [],
+        "controlCount": 22,
+        "help": {
+          "x": 34.75,
+          "y": 1814.800048828125,
+          "width": 774.5,
+          "height": 49.5,
+          "top": 1814.800048828125,
+          "right": 809.25,
+          "bottom": 1864.300048828125,
+          "left": 34.75
+        },
+        "canvas": {
+          "x": 34.75,
+          "y": 1494.800048828125,
+          "width": 774.5,
+          "height": 320,
+          "top": 1494.800048828125,
+          "right": 809.25,
+          "bottom": 1814.800048828125,
+          "left": 34.75
+        }
+      },
+      {
+        "state": "loading",
+        "size": [
+          1280,
+          800
+        ],
+        "width": 1280,
+        "dpr": 1,
+        "root": "16px",
+        "paragraph": "16px",
+        "overflow": false,
+        "clipped": [],
+        "undersized": [],
+        "controlCount": 22,
+        "help": {
+          "x": 364.20001220703125,
+          "y": 1058.199951171875,
+          "width": 863.5999755859375,
+          "height": 49.5,
+          "top": 1058.199951171875,
+          "right": 1227.7999877929688,
+          "bottom": 1107.699951171875,
+          "left": 364.20001220703125
+        },
+        "canvas": {
+          "x": 364.20001220703125,
+          "y": 618.2000122070312,
+          "width": 863.5999755859375,
+          "height": 440,
+          "top": 618.2000122070312,
+          "right": 1227.7999877929688,
+          "bottom": 1058.2000122070312,
+          "left": 364.20001220703125
+        }
+      },
+      {
+        "state": "model",
+        "size": [
+          320,
+          568
+        ],
+        "width": 320,
+        "dpr": 1,
+        "root": "16px",
+        "paragraph": "16px",
+        "overflow": false,
+        "clipped": [],
+        "undersized": [],
+        "controlCount": 22,
+        "help": {
+          "x": 17,
+          "y": 2108.199951171875,
+          "width": 286,
+          "height": 100.5,
+          "top": 2108.199951171875,
+          "right": 303,
+          "bottom": 2208.699951171875,
+          "left": 17
+        },
+        "canvas": {
+          "x": 17,
+          "y": 1788.199951171875,
+          "width": 286,
+          "height": 320,
+          "top": 1788.199951171875,
+          "right": 303,
+          "bottom": 2108.199951171875,
+          "left": 17
+        }
+      },
+      {
+        "state": "model",
+        "size": [
+          390,
+          844
+        ],
+        "width": 390,
+        "dpr": 1,
+        "root": "16px",
+        "paragraph": "16px",
+        "overflow": false,
+        "clipped": [],
+        "undersized": [],
+        "controlCount": 22,
+        "help": {
+          "x": 17,
+          "y": 2086.89990234375,
+          "width": 356,
+          "height": 100.5,
+          "top": 2086.89990234375,
+          "right": 373,
+          "bottom": 2187.39990234375,
+          "left": 17
+        },
+        "canvas": {
+          "x": 17,
+          "y": 1622.699951171875,
+          "width": 356,
+          "height": 464.20001220703125,
+          "top": 1622.699951171875,
+          "right": 373,
+          "bottom": 2086.8999633789062,
+          "left": 17
+        }
+      },
+      {
+        "state": "model",
+        "size": [
+          844,
+          390
+        ],
+        "width": 844,
+        "dpr": 1,
+        "root": "16px",
+        "paragraph": "16px",
+        "overflow": false,
+        "clipped": [],
+        "undersized": [],
+        "controlCount": 22,
+        "help": {
+          "x": 34.75,
+          "y": 1814.800048828125,
+          "width": 774.5,
+          "height": 49.5,
+          "top": 1814.800048828125,
+          "right": 809.25,
+          "bottom": 1864.300048828125,
+          "left": 34.75
+        },
+        "canvas": {
+          "x": 34.75,
+          "y": 1494.800048828125,
+          "width": 774.5,
+          "height": 320,
+          "top": 1494.800048828125,
+          "right": 809.25,
+          "bottom": 1814.800048828125,
+          "left": 34.75
+        }
+      },
+      {
+        "state": "model",
+        "size": [
+          1280,
+          800
+        ],
+        "width": 1280,
+        "dpr": 1,
+        "root": "16px",
+        "paragraph": "16px",
+        "overflow": false,
+        "clipped": [],
+        "undersized": [],
+        "controlCount": 22,
+        "help": {
+          "x": 364.20001220703125,
+          "y": 1058.199951171875,
+          "width": 863.5999755859375,
+          "height": 49.5,
+          "top": 1058.199951171875,
+          "right": 1227.7999877929688,
+          "bottom": 1107.699951171875,
+          "left": 364.20001220703125
+        },
+        "canvas": {
+          "x": 364.20001220703125,
+          "y": 618.2000122070312,
+          "width": 863.5999755859375,
+          "height": 440,
+          "top": 618.2000122070312,
+          "right": 1227.7999877929688,
+          "bottom": 1058.2000122070312,
+          "left": 364.20001220703125
+        }
+      },
+      {
+        "state": "recovery",
+        "size": [
+          320,
+          568
+        ],
+        "width": 320,
+        "dpr": 1,
+        "root": "16px",
+        "paragraph": "16px",
+        "overflow": false,
+        "clipped": [],
+        "undersized": [],
+        "controlCount": 25,
+        "help": {
+          "x": 17,
+          "y": 2112.199951171875,
+          "width": 286,
+          "height": 100.5,
+          "top": 2112.199951171875,
+          "right": 303,
+          "bottom": 2212.699951171875,
+          "left": 17
+        },
+        "canvas": {
+          "x": 17,
+          "y": 1788.199951171875,
+          "width": 286,
+          "height": 324,
+          "top": 1788.199951171875,
+          "right": 303,
+          "bottom": 2112.199951171875,
+          "left": 17
+        }
+      },
+      {
+        "state": "recovery",
+        "size": [
+          390,
+          844
+        ],
+        "width": 390,
+        "dpr": 1,
+        "root": "16px",
+        "paragraph": "16px",
+        "overflow": false,
+        "clipped": [],
+        "undersized": [],
+        "controlCount": 25,
+        "help": {
+          "x": 17,
+          "y": 1942.699951171875,
+          "width": 356,
+          "height": 100.5,
+          "top": 1942.699951171875,
+          "right": 373,
+          "bottom": 2043.199951171875,
+          "left": 17
+        },
+        "canvas": {
+          "x": 17,
+          "y": 1622.699951171875,
+          "width": 356,
+          "height": 320,
+          "top": 1622.699951171875,
+          "right": 373,
+          "bottom": 1942.699951171875,
+          "left": 17
+        }
+      },
+      {
+        "state": "recovery",
+        "size": [
+          844,
+          390
+        ],
+        "width": 844,
+        "dpr": 1,
+        "root": "16px",
+        "paragraph": "16px",
+        "overflow": false,
+        "clipped": [],
+        "undersized": [],
+        "controlCount": 25,
+        "help": {
+          "x": 34.75,
+          "y": 1814.800048828125,
+          "width": 774.5,
+          "height": 49.5,
+          "top": 1814.800048828125,
+          "right": 809.25,
+          "bottom": 1864.300048828125,
+          "left": 34.75
+        },
+        "canvas": {
+          "x": 34.75,
+          "y": 1494.800048828125,
+          "width": 774.5,
+          "height": 320,
+          "top": 1494.800048828125,
+          "right": 809.25,
+          "bottom": 1814.800048828125,
+          "left": 34.75
+        }
+      },
+      {
+        "state": "recovery",
+        "size": [
+          1280,
+          800
+        ],
+        "width": 1280,
+        "dpr": 1,
+        "root": "16px",
+        "paragraph": "16px",
+        "overflow": false,
+        "clipped": [],
+        "undersized": [],
+        "controlCount": 25,
+        "help": {
+          "x": 364.20001220703125,
+          "y": 938.2000122070312,
+          "width": 863.5999755859375,
+          "height": 49.5,
+          "top": 938.2000122070312,
+          "right": 1227.7999877929688,
+          "bottom": 987.7000122070312,
+          "left": 364.20001220703125
+        },
+        "canvas": {
+          "x": 364.20001220703125,
+          "y": 618.2000122070312,
+          "width": 863.5999755859375,
+          "height": 320,
+          "top": 618.2000122070312,
+          "right": 1227.7999877929688,
+          "bottom": 938.2000122070312,
+          "left": 364.20001220703125
+        }
+      }
+    ],
+    "largeRows": [
+      {
+        "state": "plan-details",
+        "size": [
+          320,
+          568
+        ],
+        "width": 320,
+        "dpr": 1,
+        "root": "32px",
+        "paragraph": "32px",
+        "overflow": false,
+        "clipped": [],
+        "undersized": [],
+        "controlCount": 14,
+        "help": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "state": "plan-details",
+        "size": [
+          390,
+          844
+        ],
+        "width": 390,
+        "dpr": 1,
+        "root": "32px",
+        "paragraph": "32px",
+        "overflow": false,
+        "clipped": [],
+        "undersized": [],
+        "controlCount": 14,
+        "help": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "state": "plan-details",
+        "size": [
+          844,
+          390
+        ],
+        "width": 844,
+        "dpr": 1,
+        "root": "32px",
+        "paragraph": "32px",
+        "overflow": false,
+        "clipped": [],
+        "undersized": [],
+        "controlCount": 14,
+        "help": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "state": "plan-details",
+        "size": [
+          1280,
+          800
+        ],
+        "width": 1280,
+        "dpr": 1,
+        "root": "32px",
+        "paragraph": "32px",
+        "overflow": false,
+        "clipped": [],
+        "undersized": [],
+        "controlCount": 14,
+        "help": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "state": "loading",
+        "size": [
+          320,
+          568
+        ],
+        "width": 320,
+        "dpr": 1,
+        "root": "32px",
+        "paragraph": "32px",
+        "overflow": false,
+        "clipped": [],
+        "undersized": [],
+        "controlCount": 22,
+        "help": {
+          "x": 17,
+          "y": 4387.60009765625,
+          "width": 286,
+          "height": 330,
+          "top": 4387.60009765625,
+          "right": 303,
+          "bottom": 4717.60009765625,
+          "left": 17
+        },
+        "canvas": {
+          "x": 17,
+          "y": 4067.60009765625,
+          "width": 286,
+          "height": 320,
+          "top": 4067.60009765625,
+          "right": 303,
+          "bottom": 4387.60009765625,
+          "left": 17
+        }
+      },
+      {
+        "state": "loading",
+        "size": [
+          390,
+          844
+        ],
+        "width": 390,
+        "dpr": 1,
+        "root": "32px",
+        "paragraph": "32px",
+        "overflow": false,
+        "clipped": [],
+        "undersized": [],
+        "controlCount": 22,
+        "help": {
+          "x": 17,
+          "y": 4116.60009765625,
+          "width": 356,
+          "height": 279,
+          "top": 4116.60009765625,
+          "right": 373,
+          "bottom": 4395.60009765625,
+          "left": 17
+        },
+        "canvas": {
+          "x": 17,
+          "y": 3652.39990234375,
+          "width": 356,
+          "height": 464.20001220703125,
+          "top": 3652.39990234375,
+          "right": 373,
+          "bottom": 4116.599914550781,
+          "left": 17
+        }
+      },
+      {
+        "state": "loading",
+        "size": [
+          844,
+          390
+        ],
+        "width": 844,
+        "dpr": 1,
+        "root": "32px",
+        "paragraph": "32px",
+        "overflow": false,
+        "clipped": [],
+        "undersized": [],
+        "controlCount": 22,
+        "help": {
+          "x": 17,
+          "y": 2873.39990234375,
+          "width": 810,
+          "height": 126,
+          "top": 2873.39990234375,
+          "right": 827,
+          "bottom": 2999.39990234375,
+          "left": 17
+        },
+        "canvas": {
+          "x": 17,
+          "y": 2553.39990234375,
+          "width": 810,
+          "height": 320,
+          "top": 2553.39990234375,
+          "right": 827,
+          "bottom": 2873.39990234375,
+          "left": 17
+        }
+      },
+      {
+        "state": "loading",
+        "size": [
+          1280,
+          800
+        ],
+        "width": 1280,
+        "dpr": 1,
+        "root": "32px",
+        "paragraph": "32px",
+        "overflow": false,
+        "clipped": [],
+        "undersized": [],
+        "controlCount": 22,
+        "help": {
+          "x": 17,
+          "y": 2939,
+          "width": 1246,
+          "height": 126,
+          "top": 2939,
+          "right": 1263,
+          "bottom": 3065,
+          "left": 17
+        },
+        "canvas": {
+          "x": 17,
+          "y": 2499,
+          "width": 1246,
+          "height": 440,
+          "top": 2499,
+          "right": 1263,
+          "bottom": 2939,
+          "left": 17
+        }
+      },
+      {
+        "state": "model",
+        "size": [
+          320,
+          568
+        ],
+        "width": 320,
+        "dpr": 1,
+        "root": "32px",
+        "paragraph": "32px",
+        "overflow": false,
+        "clipped": [],
+        "undersized": [],
+        "controlCount": 22,
+        "help": {
+          "x": 17,
+          "y": 4387.60009765625,
+          "width": 286,
+          "height": 330,
+          "top": 4387.60009765625,
+          "right": 303,
+          "bottom": 4717.60009765625,
+          "left": 17
+        },
+        "canvas": {
+          "x": 17,
+          "y": 4067.60009765625,
+          "width": 286,
+          "height": 320,
+          "top": 4067.60009765625,
+          "right": 303,
+          "bottom": 4387.60009765625,
+          "left": 17
+        }
+      },
+      {
+        "state": "model",
+        "size": [
+          390,
+          844
+        ],
+        "width": 390,
+        "dpr": 1,
+        "root": "32px",
+        "paragraph": "32px",
+        "overflow": false,
+        "clipped": [],
+        "undersized": [],
+        "controlCount": 22,
+        "help": {
+          "x": 17,
+          "y": 4116.60009765625,
+          "width": 356,
+          "height": 279,
+          "top": 4116.60009765625,
+          "right": 373,
+          "bottom": 4395.60009765625,
+          "left": 17
+        },
+        "canvas": {
+          "x": 17,
+          "y": 3652.39990234375,
+          "width": 356,
+          "height": 464.20001220703125,
+          "top": 3652.39990234375,
+          "right": 373,
+          "bottom": 4116.599914550781,
+          "left": 17
+        }
+      },
+      {
+        "state": "model",
+        "size": [
+          844,
+          390
+        ],
+        "width": 844,
+        "dpr": 1,
+        "root": "32px",
+        "paragraph": "32px",
+        "overflow": false,
+        "clipped": [],
+        "undersized": [],
+        "controlCount": 22,
+        "help": {
+          "x": 17,
+          "y": 2873.39990234375,
+          "width": 810,
+          "height": 126,
+          "top": 2873.39990234375,
+          "right": 827,
+          "bottom": 2999.39990234375,
+          "left": 17
+        },
+        "canvas": {
+          "x": 17,
+          "y": 2553.39990234375,
+          "width": 810,
+          "height": 320,
+          "top": 2553.39990234375,
+          "right": 827,
+          "bottom": 2873.39990234375,
+          "left": 17
+        }
+      },
+      {
+        "state": "model",
+        "size": [
+          1280,
+          800
+        ],
+        "width": 1280,
+        "dpr": 1,
+        "root": "32px",
+        "paragraph": "32px",
+        "overflow": false,
+        "clipped": [],
+        "undersized": [],
+        "controlCount": 22,
+        "help": {
+          "x": 17,
+          "y": 2939,
+          "width": 1246,
+          "height": 126,
+          "top": 2939,
+          "right": 1263,
+          "bottom": 3065,
+          "left": 17
+        },
+        "canvas": {
+          "x": 17,
+          "y": 2499,
+          "width": 1246,
+          "height": 440,
+          "top": 2499,
+          "right": 1263,
+          "bottom": 2939,
+          "left": 17
+        }
+      },
+      {
+        "state": "recovery",
+        "size": [
+          320,
+          568
+        ],
+        "width": 320,
+        "dpr": 1,
+        "root": "32px",
+        "paragraph": "32px",
+        "overflow": false,
+        "clipped": [],
+        "undersized": [],
+        "controlCount": 25,
+        "help": {
+          "x": 17,
+          "y": 4672,
+          "width": 286,
+          "height": 330,
+          "top": 4672,
+          "right": 303,
+          "bottom": 5002,
+          "left": 17
+        },
+        "canvas": {
+          "x": 17,
+          "y": 4067.60009765625,
+          "width": 286,
+          "height": 604.4000244140625,
+          "top": 4067.60009765625,
+          "right": 303,
+          "bottom": 4672.0001220703125,
+          "left": 17
+        }
+      },
+      {
+        "state": "recovery",
+        "size": [
+          390,
+          844
+        ],
+        "width": 390,
+        "dpr": 1,
+        "root": "32px",
+        "paragraph": "32px",
+        "overflow": false,
+        "clipped": [],
+        "undersized": [],
+        "controlCount": 25,
+        "help": {
+          "x": 17,
+          "y": 4202.39990234375,
+          "width": 356,
+          "height": 279,
+          "top": 4202.39990234375,
+          "right": 373,
+          "bottom": 4481.39990234375,
+          "left": 17
+        },
+        "canvas": {
+          "x": 17,
+          "y": 3652.39990234375,
+          "width": 356,
+          "height": 550,
+          "top": 3652.39990234375,
+          "right": 373,
+          "bottom": 4202.39990234375,
+          "left": 17
+        }
+      },
+      {
+        "state": "recovery",
+        "size": [
+          844,
+          390
+        ],
+        "width": 844,
+        "dpr": 1,
+        "root": "32px",
+        "paragraph": "32px",
+        "overflow": false,
+        "clipped": [],
+        "undersized": [],
+        "controlCount": 25,
+        "help": {
+          "x": 17,
+          "y": 2989,
+          "width": 810,
+          "height": 126,
+          "top": 2989,
+          "right": 827,
+          "bottom": 3115,
+          "left": 17
+        },
+        "canvas": {
+          "x": 17,
+          "y": 2553.39990234375,
+          "width": 810,
+          "height": 435.6000061035156,
+          "top": 2553.39990234375,
+          "right": 827,
+          "bottom": 2988.9999084472656,
+          "left": 17
+        }
+      },
+      {
+        "state": "recovery",
+        "size": [
+          1280,
+          800
+        ],
+        "width": 1280,
+        "dpr": 1,
+        "root": "32px",
+        "paragraph": "32px",
+        "overflow": false,
+        "clipped": [],
+        "undersized": [],
+        "controlCount": 25,
+        "help": {
+          "x": 17,
+          "y": 2934.60009765625,
+          "width": 1246,
+          "height": 126,
+          "top": 2934.60009765625,
+          "right": 1263,
+          "bottom": 3060.60009765625,
+          "left": 17
+        },
+        "canvas": {
+          "x": 17,
+          "y": 2499,
+          "width": 1246,
+          "height": 435.6000061035156,
+          "top": 2499,
+          "right": 1263,
+          "bottom": 2934.6000061035156,
+          "left": 17
+        }
+      }
+    ],
+    "scope": "Four viewports x plan+expanded descriptions/loading/model/recovery, each font configuration: 32 total rows. No horizontal page overflow, measured control clipping or targets under44 CSS px tall; help boxes below canvas.",
+    "notMenuTextZoom": true
+  },
+  "nativeZoom": {
+    "browser": "156.0.8078.80",
+    "method": "Actual Chrome Settings > Appearance > Page zoom",
+    "rows": [
+      {
+        "label": "100%",
+        "plan": {
+          "width": 1280,
+          "height": 900,
+          "dpr": 1,
+          "overflow": false,
+          "active": "BODY",
+          "focus": {
+            "top": 0,
+            "bottom": 1961.484375,
+            "left": 0,
+            "right": 1265
+          },
+          "focusVisible": true
+        },
+        "keyboard": {
+          "view": "orbit",
+          "zoom": "1.174"
+        },
+        "failure": {
+          "width": 1280,
+          "height": 900,
+          "dpr": 1,
+          "overflow": false,
+          "active": "model-retry",
+          "focus": {
+            "top": 585.171875,
+            "bottom": 634.359375,
+            "left": 595.5,
+            "right": 721.5
+          },
+          "focusVisible": true
+        },
+        "hit": true
+      },
+      {
+        "label": "200%",
+        "plan": {
+          "width": 640,
+          "height": 450,
+          "dpr": 2,
+          "overflow": false,
+          "active": "BODY",
+          "focus": {
+            "top": 0,
+            "bottom": 2938.4921875,
+            "left": 0,
+            "right": 632.5
+          },
+          "focusVisible": true
+        },
+        "keyboard": {
+          "view": "orbit",
+          "zoom": "1.174"
+        },
+        "failure": {
+          "width": 640,
+          "height": 450,
+          "dpr": 2,
+          "overflow": false,
+          "active": "model-retry",
+          "focus": {
+            "top": 183.7734375,
+            "bottom": 232.96875,
+            "left": 35,
+            "right": 597.5
+          },
+          "focusVisible": true
+        },
+        "hit": true
+      },
+      {
+        "label": "400%",
+        "plan": {
+          "width": 320,
+          "height": 225,
+          "dpr": 4,
+          "overflow": false,
+          "active": "BODY",
+          "focus": {
+            "top": 0,
+            "bottom": 3144.0234375,
+            "left": 0,
+            "right": 316.25
+          },
+          "focusVisible": true
+        },
+        "keyboard": {
+          "view": "orbit",
+          "zoom": "1.174"
+        },
+        "failure": {
+          "width": 320,
+          "height": 225,
+          "dpr": 4,
+          "overflow": false,
+          "active": "model-retry",
+          "focus": {
+            "top": 86.8359375,
+            "bottom": 136.03515625,
+            "left": 35,
+            "right": 281.25
+          },
+          "focusVisible": true
+        },
+        "hit": true
+      }
+    ],
+    "window": {
+      "windowId": 478580867,
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "width": 1296,
+        "height": 988,
+        "windowState": "normal"
+      }
+    },
+    "scope": "Chrome actual browser preference, aligned real window and 1280x900 viewport; restore100% in finally. Plan and error overflow checked; model keyboard controls, focus visibility and hit test checked.",
+    "raster": "High-level screenshot path could be blank. Actual Page.captureScreenshot after window alignment produced nonblank full400% recovery panel and focus ring; screenshots inspected.",
+    "rasterFile": "output/playwright/studio-native-400-cdp-true-14.png"
+  },
+  "contrast": {
+    "method": "Computed visible HTML text colors with ancestor backgrounds; themes selected by root data-theme in one Chrome session. Excludes closed details, disabled controls, hidden text, SVG-internal text, canvas materials and some pseudo-elements.",
+    "states": [
+      {
+        "state": "plan",
+        "theme": "ocean",
+        "measured": 51,
+        "minimum": 5.22,
+        "failures": []
+      },
+      {
+        "state": "plan",
+        "theme": "slate",
+        "measured": 51,
+        "minimum": 5.22,
+        "failures": []
+      },
+      {
+        "state": "plan",
+        "theme": "glacier",
+        "measured": 51,
+        "minimum": 5.22,
+        "failures": []
+      },
+      {
+        "state": "sketch-and-text-details",
+        "theme": "ocean",
+        "measured": 65,
+        "minimum": 5.22,
+        "failures": []
+      },
+      {
+        "state": "sketch-and-text-details",
+        "theme": "slate",
+        "measured": 65,
+        "minimum": 5.22,
+        "failures": []
+      },
+      {
+        "state": "sketch-and-text-details",
+        "theme": "glacier",
+        "measured": 65,
+        "minimum": 5.22,
+        "failures": []
+      },
+      {
+        "state": "module-failure",
+        "theme": "ocean",
+        "measured": 74,
+        "minimum": 5.09,
+        "failures": []
+      },
+      {
+        "state": "module-failure",
+        "theme": "slate",
+        "measured": 74,
+        "minimum": 5.09,
+        "failures": []
+      },
+      {
+        "state": "module-failure",
+        "theme": "glacier",
+        "measured": 74,
+        "minimum": 5.09,
+        "failures": []
+      },
+      {
+        "state": "model-ready",
+        "theme": "ocean",
+        "measured": 76,
+        "minimum": 5.22,
+        "failures": []
+      },
+      {
+        "state": "model-ready",
+        "theme": "slate",
+        "measured": 76,
+        "minimum": 5.22,
+        "failures": []
+      },
+      {
+        "state": "model-ready",
+        "theme": "glacier",
+        "measured": 76,
+        "minimum": 5.22,
+        "failures": []
+      },
+      {
+        "state": "front-without-character",
+        "theme": "ocean",
+        "measured": 76,
+        "minimum": 5.22,
+        "failures": []
+      },
+      {
+        "state": "front-without-character",
+        "theme": "slate",
+        "measured": 76,
+        "minimum": 5.22,
+        "failures": []
+      },
+      {
+        "state": "front-without-character",
+        "theme": "glacier",
+        "measured": 76,
+        "minimum": 5.22,
+        "failures": []
+      }
+    ],
+    "minimumRatio": 5.09,
+    "targetRatio": 4.5
+  },
+  "staticFallback": {
+    "chromium": {
+      "engine": "chromium",
+      "version": "156.0.8078.80",
+      "noJS": {
+        "title": "BLUE ISLE · 小岛设计台",
+        "notice": "当前可以查看总平面、六栋建筑的文字说明，以及下方七张图纸原件。三维模型与预览切换需要启用 JavaScript。",
+        "stagesHidden": true,
+        "sidebarHidden": true,
+        "textCount": 6,
+        "gardenText": "03 灵感花园\n\n白色双拱花架、蓝紫花境；中央留出连续通道，座椅与花箱在两侧。\n\n外廓宽 × 深\n5.8 × 4.8 场景单位\n总高\n5.6 场景单位\n入口净宽\n3.1 场景单位\n通过净高\n3.65 场景单位\n中心位置（x, z）\n5.7, 4.5\n入口位置（x, z）\n5.7, 7.4\n打开这栋建筑的图纸 ↗",
+        "open": "",
+        "overflow": false,
+        "svg": 1
+      },
+      "failedEntry": {
+        "textVisible": true,
+        "modelDisabled": true,
+        "notice": true,
+        "drawing": "./design/about-sketch.svg"
+      }
+    },
+    "firefox": {
+      "engine": "firefox",
+      "version": "158.0",
+      "noJS": {
+        "title": "BLUE ISLE · 小岛设计台",
+        "notice": "当前可以查看总平面、六栋建筑的文字说明，以及下方七张图纸原件。三维模型与预览切换需要启用 JavaScript。",
+        "stagesHidden": true,
+        "sidebarHidden": true,
+        "textCount": 6,
+        "gardenText": "03 灵感花园\n\n白色双拱花架、蓝紫花境；中央留出连续通道，座椅与花箱在两侧。\n\n外廓宽 × 深\n5.8 × 4.8 场景单位\n总高\n5.6 场景单位\n入口净宽\n3.1 场景单位\n通过净高\n3.65 场景单位\n中心位置（x, z）\n5.7, 4.5\n入口位置（x, z）\n5.7, 7.4\n打开这栋建筑的图纸 ↗",
+        "open": "",
+        "overflow": false,
+        "svg": 1
+      },
+      "failedEntry": {
+        "textVisible": true,
+        "modelDisabled": true,
+        "notice": true,
+        "drawing": "./design/about-sketch.svg"
+      }
+    },
+    "webkit": {
+      "engine": "webkit",
+      "version": "27.2",
+      "noJS": {
+        "title": "BLUE ISLE · 小岛设计台",
+        "notice": "当前可以查看总平面、六栋建筑的文字说明，以及下方七张图纸原件。三维模型与预览切换需要启用 JavaScript。",
+        "stagesHidden": true,
+        "sidebarHidden": true,
+        "textCount": 6,
+        "gardenText": "03 灵感花园\n\n白色双拱花架、蓝紫花境；中央留出连续通道，座椅与花箱在两侧。\n\n外廓宽 × 深\n5.8 × 4.8 场景单位\n总高\n5.6 场景单位\n入口净宽\n3.1 场景单位\n通过净高\n3.65 场景单位\n中心位置（x, z）\n5.7, 4.5\n入口位置（x, z）\n5.7, 7.4\n打开这栋建筑的图纸 ↗",
+        "open": "",
+        "overflow": false,
+        "svg": 1
+      },
+      "failedEntry": {
+        "textVisible": true,
+        "modelDisabled": true,
+        "notice": true,
+        "drawing": "./design/about-sketch.svg"
+      }
+    },
+    "scope": "320x568, JavaScript disabled: native details expanded, six descriptions available, garden original SVG opened. Controller abort: notice, disabled model, text and sketch switch still available."
+  },
+  "mainSmoke": {
+    "runtime": "ready",
+    "firstTab": "跳到地点导航",
+    "errors": [],
+    "engine": "Chrome156",
+    "scope": "One homepage startup after shared generated skip-link changes; no new full game/performance matrix."
+  },
+  "handoff": {
+    "archive": "outputs/client-starter-0.14.0-final.zip",
+    "directory": "outputs/client-starter-0.14.0-final",
+    "proof": "Independent generation,82 tests,syntax/link/budget checks and identity scan recorded in handoff-verification.json.",
+    "diagramBranding": "Existing seven SVGs retain BLUE ISLE prototype drawings; client guide explicitly requires artwork/spec replacement for final client branding."
+  },
+  "limits": [
+    "No claim of full WCAG conformance or real screen-reader/voice/switch-control acceptance.",
+    "Windows WebKit27.2 is not physical Safari/iPhone.",
+    "Other pages text-only resizing, all game/theme states and real phone remain outstanding.",
+    "Stable desktop/mobile FPS, long-run thermals/VRAM, full art/motion and character commercial rights still open."
+  ],
+  "productionEvidence": "Task outputs/release-0.14.0.json stores pushed source, saved version and native deployment result."
+}

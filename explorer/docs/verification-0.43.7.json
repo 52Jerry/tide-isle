@@ -1,0 +1,27 @@
+{
+  "release": "0.43.7",
+  "baseline": "0.43.6 / aa428ac65b1e398cd4d792c1937066a6ada8d8dd",
+  "scope": "Original-island street furniture and shared resting surfaces",
+  "changes": [
+    "Keep the separate coast-pad finish on its own biased material to avoid coplanar paving flicker without changing geometry or walking height",
+    "Add connected rear uprights and under-seat side frames so the backrest has visible structural support",
+    "Seven benches keep level seats with four independently fitted posts sampled against actual low receiving meshes",
+    "Twelve lamps attach to the visible terrain/paving/foundations instead of a global zero height",
+    "Two rest platforms share their actual Float32 triangles with walking queries and retain the existing horizontal outlines",
+    "Keep the coast seat top at its existing 0.79 scene units; retain seat actions, collision envelopes and bench locations",
+    "Batch each bench into two fixed-material meshes; ground ray queries occur only while building the scene"
+  ],
+  "verification": {
+    "unitTestsPassed": 274,
+    "officialBuild": "passed",
+    "syntaxLinksAndBudget": "passed; 154 static files, 4.60 MiB / 5 MiB",
+    "webglComparison": "Task outputs/bench-browser0437.json: six checks passed; sampled slope foot gaps improve from -0.279..+0.070 to -0.048..-0.020 scene units",
+    "localBrowser": "Task outputs/props437-{integration,walk,seat}-local.json: 12 integration, four main-road walking and seven actual coast sit/rise checks passed",
+    "newTests": 4,
+    "baseline": "Task outputs/furniture-baseline0437.json: one slope bench has foot samples 0.070 above the ground and 0.279 below; rest platforms differ from walking support; pole bases start below the grass",
+    "coverage": "Actual seven bench locations, twelve lamp locations, platform interior and polygon boundaries, seated character soles and original coast seat height"
+  },
+  "releaseEvidence": "Task outputs/release-0.43.7.json",
+  "limits": "Finite geometry and desktop checks do not constitute full artistic, all-terrain, physical-phone, performance or accessibility acceptance. Real pet/account integration remains deferred.",
+  "overallGoalComplete": false
+}

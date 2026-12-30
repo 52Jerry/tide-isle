@@ -1,0 +1,224 @@
+{
+  "release": "0.11.0",
+  "goalStatus": "active",
+  "testedAt": "2026-11-07",
+  "automated": {
+    "tests": 70,
+    "passed": 70,
+    "addedAreas": [
+      "adaptive 45 FPS budget and isolated hitch handling",
+      "raw active long-frame diagnostics",
+      "instance buffers and deduplicated cached model cleanup",
+      "third-person broad phase and room front-face walls",
+      "architectural repeat placements, bounds and ray hits",
+      "route consistency just outside collision boundaries",
+      "shared successful module import, failure attempt and canceled generation isolation",
+      "hung import abort permits new attempt; late failure cannot erase newer cache; successful cache survives scene abort"
+    ]
+  },
+  "environment": {
+    "os": "Windows",
+    "browser": "156.0.8078.80",
+    "viewport": [
+      1280,
+      800
+    ],
+    "rendererObservation": "ANGLE / Intel UHD Graphics / D3D11; observed in a same-machine route run",
+    "notPhysicalPhone": true,
+    "notDedicatedBenchmarkHost": true
+  },
+  "continuousRoute": {
+    "seconds": 180.057,
+    "frames": 9552,
+    "averageFPS": 53.05,
+    "reached": [
+      "grove",
+      "about",
+      "observatory",
+      "work",
+      "lighthouse",
+      "garden",
+      "coast-approach",
+      "grove",
+      "about",
+      "observatory",
+      "work",
+      "lighthouse",
+      "garden",
+      "coast-approach"
+    ],
+    "automaticQuality": {
+      "requested": "auto",
+      "effective": "lite",
+      "framesSampled": 120,
+      "activeFrames": 9569,
+      "activeSeconds": 180.4,
+      "longFrames50ms": 3,
+      "longFrames100ms": 2,
+      "maxFrameMs": 159.8,
+      "frameMedianMs": 20.9,
+      "frameP95Ms": 27.8
+    },
+    "uncaughtPageErrors": 0,
+    "interpretation": "Automatic switched to lite. P95 intervals are commonly about 27.8 ms; this is not proof of stable 45 FPS, physical phone performance or absence of long-run leaks.",
+    "rawEvidence": "outside checkout: outputs/soak-0.11.0.json",
+    "sourceScope": "Same scene, camera, physics and automatic quality as final build; recorded before the final pending-import abort guard and full-page refresh button. Final build separately reverified with 24 rebuilds and import-cancel/shared-chunk recovery."
+  },
+  "resourceRebuilds": {
+    "cycles": 24,
+    "allPreviousContextsLost": true,
+    "previousGeometryCounts": [
+      0
+    ],
+    "previousTextureCounters": [
+      3
+    ],
+    "newSceneGeometries": [
+      503
+    ],
+    "newSceneTextures": [
+      103
+    ],
+    "moduleRequests": 1,
+    "heapAfterGCBytes": [
+      13736792,
+      14184240,
+      14477888,
+      15624512,
+      15063180,
+      15347648,
+      16339276,
+      16236740,
+      16473688,
+      16728156,
+      16887924,
+      17138204,
+      17601468,
+      17560808,
+      17764900,
+      18008432,
+      18068968,
+      15148136,
+      15169236,
+      15258696,
+      15231900,
+      15278504,
+      15287408,
+      15344416
+    ],
+    "tailCycles": "18-24",
+    "tailHeapRangeMiB": [
+      14.45,
+      14.63
+    ],
+    "interpretation": "Heap warms then fluctuates rather than rising with every later cycle. Internal renderer texture counters are not complete VRAM measurements. This finite run does not prove permanent leak freedom.",
+    "rawEvidence": "outside checkout: outputs/churn-final-0.11.0.json",
+    "domCountersAtEnd": {
+      "documents": 1,
+      "nodes": 831,
+      "jsEventListeners": 217
+    }
+  },
+  "browserVerified": {
+    "Chrome": {
+      "engine": "chromium",
+      "version": "156.0.8078.80",
+      "moduleFailure": true,
+      "retry": true,
+      "contextRecovery": true,
+      "loaded": {
+        "styles": 1,
+        "entry": "ready",
+        "runtime": "ready",
+        "world": [
+          "world.js?v=perf-v11&attempt=1",
+          "world.js?v=perf-v11&attempt=2"
+        ]
+      },
+      "unexpectedErrors": [],
+      "entryFailure": true,
+      "entryRecovery": true,
+      "planSkipsRenderer": true,
+      "studioRebuilds": 3,
+      "studioModuleRequests": 1
+    },
+    "Firefox": {
+      "engine": "firefox",
+      "version": "158.0",
+      "moduleFailure": true,
+      "retry": true,
+      "contextRecovery": true,
+      "loaded": {
+        "styles": 1,
+        "entry": "ready",
+        "runtime": "ready",
+        "world": [
+          "world.js?v=perf-v11&attempt=1",
+          "world.js?v=perf-v11&attempt=2"
+        ]
+      },
+      "unexpectedErrors": [],
+      "entryFailure": true,
+      "entryRecovery": true,
+      "planSkipsRenderer": true,
+      "studioRebuilds": 3,
+      "studioModuleRequests": 1
+    },
+    "WindowsWebKit": {
+      "engine": "webkit",
+      "version": "27.2",
+      "moduleFailure": true,
+      "retry": true,
+      "contextRecovery": true,
+      "loaded": {
+        "styles": 1,
+        "entry": "ready",
+        "runtime": "ready",
+        "world": [
+          "world.js?v=perf-v11&attempt=2"
+        ]
+      },
+      "unexpectedErrors": [],
+      "entryFailure": true,
+      "entryRecovery": true,
+      "planSkipsRenderer": true,
+      "studioRebuilds": 3,
+      "studioModuleRequests": 1
+    },
+    "ChromeHangingImportCancellation": {
+      "worldTimeoutMs": 20021,
+      "retryBeforeOldImportFinished": true,
+      "worldLiveContexts": 1,
+      "studioRetryBeforeOldImportFinished": true,
+      "studioLiveContexts": 1
+    },
+    "ChromeSharedChunkReload": {
+      "engine": "chromium",
+      "sharedChunk": "runtime/chunk-TPPVMJV3.js",
+      "sharedChunkFailureObserved": true,
+      "fullReloadRecovered": true,
+      "storageRetained": true
+    },
+    "transientObservation": "An earlier Windows WebKit navigation exceeded the QA 15-second navigation wait; the final run used a 30-second QA navigation wait with unchanged product 12/7/20-second deadlines and passed."
+  },
+  "deliveryChecks": {
+    "staticFiles": 137,
+    "conservativeScenePayloadMiB": 4.32,
+    "budgetMiB": 5,
+    "generatedContent": "matches source",
+    "syntaxAndLinks": "passed",
+    "customerStarter": "outside checkout: outputs/client-starter-0.11.0-final.zip",
+    "customerTestsPassed": 70,
+    "originalSiteIdentityIncluded": false
+  },
+  "nativePublicationEvidence": "outside checkout: outputs/release-0.11.0.json",
+  "remaining": [
+    "target devices and real Safari",
+    "stable 45 FPS desktop / 30 FPS target phone acceptance",
+    "shader warmup and extended memory/thermal runs",
+    "all-angle motion, scene art and animated obstruction-envelope review",
+    "real assistive technology and remaining design-tool/theme accessibility",
+    "character-reference commercial rights",
+    "real portfolio/client content"
+  ]
+}

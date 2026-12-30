@@ -1,0 +1,19 @@
+雾汐 / Wuxi — original procedural 3D island companion
+
+Model, procedural materials, outfit, whale tail and animations were authored for BLUE ISLE.
+No third-party character artwork, textures or models are included.
+
+Current visual direction follows the blue-haired chibi whale-maid illustration
+supplied by the site owner: navy-to-sea-blue curls, white ruffled headdress and apron,
+blue eyes, whale embroidery, small fins and a full whale tail. The supplied artwork
+is a visual reference only; its pixels are not redistributed in the site.
+
+Earlier design references requested by the site owner included community-created
+DeepSeek whale-girl, GPT-niang and Claude lady personifications.
+
+Reference pages:
+https://linux.do/t/topic/2878430
+https://github.com/suhong11300/gpt-niang
+https://genderswapai.com/zh-CN/ai-gijinka
+
+This is an original fan-inspired companion, not an official brand mascot.

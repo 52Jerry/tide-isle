@@ -1,0 +1,2267 @@
+{
+  "release": "0.35.0",
+  "date": "2026-11-09",
+  "overallCommercialAcceptance": "partial",
+  "previousGoalTurn": "Progress:0.34 published as saved version59, source5b9eb626c695810073c884c6ba4bc965fae72a17.",
+  "scope": "Live scene-local media preference and paused decorative clock; functional movement/game timers preserved. Responsive settings columns and visible modal focus after native focus/resize.",
+  "checks": {
+    "release": "0.35.0",
+    "checks": {
+      "unit": {
+        "exit": 0,
+        "summary": "378\n  type: 'test'\n  ...\n# Subtest: a file backup can include pending score and replay/notes while the database remains unchanged\nok 214 - a file backup can include pending score and replay/notes while the database remains unchanged\n  ---\n  duration_ms: 1.1348\n  type: 'test'\n  ...\n# Subtest: a backup ignores old pending actions if another page restores between preparation and download\nok 215 - a backup ignores old pending actions if another page restores between preparation and download\n  ---\n  duration_ms: 0.6845\n  type: 'test'\n  ...\n1..215\n# tests 215\n# suites 0\n# pass 215\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 4341.0035\n",
+        "passed": 215,
+        "failed": 0
+      },
+      "static": {
+        "exit": 0,
+        "summary": "Generated content matches source configuration.\nStatic files: 133; conservative scene payload: 4.49 MiB / 5 MiB budget\nSyntax, local links and delivery budget passed.\n"
+      }
+    },
+    "assetPackSha256": "19c14b672e7b697c096144aec2bcaff4ba70ada2dc3689bf180f49c7111b91f4",
+    "vendorUnchanged": true,
+    "qaHooksShipped": [],
+    "browserEvidence": [
+      "motion-baseline-ch36-0.35.0.json",
+      "motion-context-failure-ch36-0.35.0.json",
+      "motion-context-failure-ff36-0.35.0.json",
+      "motion-context-failure-wk36-0.35.0.json",
+      "motion-layout-ch36-0.35.0.json",
+      "motion-layout-ff36-0.35.0.json",
+      "motion-layout-wk36-0.35.0.json",
+      "motion-live-ch36-0.35.0.json",
+      "motion-live-ff36-0.35.0.json",
+      "motion-live-wk36-0.35.0.json"
+    ]
+  },
+  "baseline": {
+    "engine": "chromium",
+    "version": "156.0.8078.80",
+    "expectedOldFailure": true,
+    "errors": [],
+    "before": {
+      "system": false,
+      "scene": false,
+      "rotor": 0
+    },
+    "after": {
+      "system": true,
+      "scene": false,
+      "rotor": -0.024574000000000013
+    },
+    "later": {
+      "system": true,
+      "scene": false,
+      "rotor": -0.09334600000000004
+    },
+    "reproduced": true
+  },
+  "mediaEmulation": {
+    "chromium": {
+      "engine": "chromium",
+      "version": "156.0.8078.80",
+      "runs": [
+        {
+          "initial": "no-preference",
+          "ready": {
+            "reduced": false,
+            "player": {
+              "x": -4.2,
+              "z": 7.05,
+              "heading": 1.5707963267948966,
+              "posture": "idle"
+            },
+            "rotor": 0,
+            "water": 0,
+            "bird": [
+              39,
+              12,
+              0
+            ],
+            "head": [
+              0,
+              0,
+              0,
+              "XYZ"
+            ],
+            "tail": [
+              0,
+              0,
+              0,
+              "XYZ"
+            ],
+            "expression": "smile",
+            "listeners": 1
+          },
+          "normal": {
+            "reduced": false,
+            "player": {
+              "x": -4.2,
+              "z": 7.05,
+              "heading": 1.5707963267948966,
+              "posture": "idle"
+            },
+            "rotor": -0.06120400000000001,
+            "water": 0.2782,
+            "bird": [
+              38.99260511852329,
+              12.038938153740137,
+              0.5841830744250415
+            ],
+            "head": [
+              0,
+              0.003466296596324969,
+              0.0031070905282983125,
+              "XYZ"
+            ],
+            "tail": [
+              0.0036151913126361533,
+              0.010132340740754142,
+              0,
+              "XYZ"
+            ],
+            "expression": "smile",
+            "listeners": 1
+          },
+          "quiet": {
+            "reduced": true,
+            "player": {
+              "x": -4.2,
+              "z": 7.05,
+              "heading": 1.5707963267948966,
+              "posture": "idle"
+            },
+            "rotor": -0.06578,
+            "water": 0.29899999999999993,
+            "bird": [
+              38.991458046284336,
+              12.041847776139875,
+              0.6278541575123257
+            ],
+            "head": [
+              0,
+              0,
+              0,
+              "XYZ"
+            ],
+            "tail": [
+              0,
+              0,
+              0,
+              "XYZ"
+            ],
+            "expression": "smile",
+            "listeners": 1
+          },
+          "quietLater": {
+            "reduced": true,
+            "player": {
+              "x": -4.2,
+              "z": 7.05,
+              "heading": 1.5707963267948966,
+              "posture": "idle"
+            },
+            "rotor": -0.06578,
+            "water": 0.29899999999999993,
+            "bird": [
+              38.991458046284336,
+              12.041847776139875,
+              0.6278541575123257
+            ],
+            "head": [
+              0,
+              0,
+              0,
+              "XYZ"
+            ],
+            "tail": [
+              0,
+              0,
+              0,
+              "XYZ"
+            ],
+            "expression": "smile",
+            "listeners": 1
+          },
+          "walking": {
+            "reduced": true,
+            "player": {
+              "x": -3.8636783191214996,
+              "z": 7.05,
+              "heading": 1.5707963267948966,
+              "posture": "idle"
+            },
+            "rotor": -0.06578,
+            "water": 0.29899999999999993,
+            "bird": [
+              38.991458046284336,
+              12.041847776139875,
+              0.6278541575123257
+            ],
+            "head": [
+              0,
+              0,
+              0,
+              "XYZ"
+            ],
+            "tail": [
+              0,
+              0,
+              0,
+              "XYZ"
+            ],
+            "expression": "smile",
+            "listeners": 1
+          },
+          "gamePreserved": {
+            "focus": true,
+            "moves": "0",
+            "pairs": "0"
+          },
+          "settingsTab": {
+            "reset": true,
+            "focus": "<button type=\"button\" class=\"text-button settings-reset\" data-reset-world=\"\">回到小岛起点 ↗</button>"
+          },
+          "disposed": {
+            "reduced": true,
+            "memory": {
+              "geometries": 0,
+              "textures": 0
+            },
+            "listeners": 0
+          },
+          "retry": {
+            "reduced": false,
+            "player": {
+              "x": -4.2,
+              "z": 7.05,
+              "heading": 1.5707963267948966,
+              "posture": "idle"
+            },
+            "rotor": -0.007700000000000001,
+            "water": 0.035,
+            "bird": [
+              38.99988295130855,
+              12.004899980391857,
+              0.07349992646939707
+            ],
+            "head": [
+              0,
+              0.0004374776696127702,
+              0.00039370478183137285,
+              "XYZ"
+            ],
+            "tail": [
+              0.0004618858752084021,
+              0.0013118971533982952,
+              0,
+              "XYZ"
+            ],
+            "expression": "smile",
+            "listeners": 1
+          },
+          "studioQuiet": {
+            "rotor": -0.009217999999999997,
+            "sceneChildren": 8,
+            "listeners": 1
+          },
+          "studioNormal": {
+            "rotor": -0.06421799999999998,
+            "sceneChildren": 8,
+            "listeners": 1
+          },
+          "studioDisposed": {
+            "rotor": null,
+            "sceneChildren": 0,
+            "listeners": 0
+          },
+          "studioReopened": {
+            "rotor": -0.007700000000000001,
+            "sceneChildren": 8,
+            "listeners": 1
+          }
+        },
+        {
+          "initial": "reduce",
+          "ready": {
+            "reduced": true,
+            "player": {
+              "x": -4.2,
+              "z": 7.05,
+              "heading": 1.5707963267948966,
+              "posture": "idle"
+            },
+            "rotor": 0,
+            "water": 0,
+            "bird": [
+              39,
+              12,
+              0
+            ],
+            "head": [
+              0,
+              0,
+              0,
+              "XYZ"
+            ],
+            "tail": [
+              0,
+              0,
+              0,
+              "XYZ"
+            ],
+            "expression": "smile",
+            "listeners": 1
+          },
+          "normal": {
+            "reduced": false,
+            "player": {
+              "x": -4.2,
+              "z": 7.05,
+              "heading": 1.5707963267948966,
+              "posture": "idle"
+            },
+            "rotor": -0.08102599999999999,
+            "water": 0.3683,
+            "bird": [
+              38.9870398486255,
+              12.05153915557236,
+              0.7733443248550189
+            ],
+            "head": [
+              0,
+              0.0045777742841232975,
+              0.004090885556749594,
+              "XYZ"
+            ],
+            "tail": [
+              0.004729658884231404,
+              0.013119358580147228,
+              0,
+              "XYZ"
+            ],
+            "expression": "smile",
+            "listeners": 1
+          },
+          "quiet": {
+            "reduced": true,
+            "player": {
+              "x": -4.2,
+              "z": 7.05,
+              "heading": 1.5707963267948966,
+              "posture": "idle"
+            },
+            "rotor": -0.084084,
+            "water": 0.3822000000000001,
+            "bird": [
+              38.98604319046417,
+              12.053482470475082,
+              0.802524254002156
+            ],
+            "head": [
+              0,
+              0,
+              0,
+              "XYZ"
+            ],
+            "tail": [
+              0,
+              0,
+              0,
+              "XYZ"
+            ],
+            "expression": "smile",
+            "listeners": 1
+          },
+          "quietLater": {
+            "reduced": true,
+            "player": {
+              "x": -4.2,
+              "z": 7.05,
+              "heading": 1.5707963267948966,
+              "posture": "idle"
+            },
+            "rotor": -0.084084,
+            "water": 0.3822000000000001,
+            "bird": [
+              38.98604319046417,
+              12.053482470475082,
+              0.802524254002156
+            ],
+            "head": [
+              0,
+              0,
+              0,
+              "XYZ"
+            ],
+            "tail": [
+              0,
+              0,
+              0,
+              "XYZ"
+            ],
+            "expression": "smile",
+            "listeners": 1
+          },
+          "walking": {
+            "reduced": true,
+            "player": {
+              "x": -3.838394876402562,
+              "z": 7.05,
+              "heading": 1.5707963267948966,
+              "posture": "idle"
+            },
+            "rotor": -0.084084,
+            "water": 0.3822000000000001,
+            "bird": [
+              38.98604319046417,
+              12.053482470475082,
+              0.802524254002156
+            ],
+            "head": [
+              0,
+              0,
+              0,
+              "XYZ"
+            ],
+            "tail": [
+              0,
+              0,
+              0,
+              "XYZ"
+            ],
+            "expression": "smile",
+            "listeners": 1
+          },
+          "gamePreserved": {
+            "focus": true,
+            "moves": "0",
+            "pairs": "0"
+          },
+          "settingsTab": {
+            "reset": true,
+            "focus": "<button type=\"button\" class=\"text-button settings-reset\" data-reset-world=\"\">回到小岛起点 ↗</button>"
+          },
+          "disposed": {
+            "reduced": true,
+            "memory": {
+              "geometries": 0,
+              "textures": 0
+            },
+            "listeners": 0
+          },
+          "retry": {
+            "reduced": false,
+            "player": {
+              "x": -4.2,
+              "z": 7.05,
+              "heading": 1.5707963267948966,
+              "posture": "idle"
+            },
+            "rotor": -0.007700000000000001,
+            "water": 0.035,
+            "bird": [
+              38.99988295130855,
+              12.004899980391857,
+              0.07349992646939707
+            ],
+            "head": [
+              0,
+              0.0004374776696127702,
+              0.00039370478183137285,
+              "XYZ"
+            ],
+            "tail": [
+              0.0004618858752084021,
+              0.0013118971533982952,
+              0,
+              "XYZ"
+            ],
+            "expression": "smile",
+            "listeners": 1
+          },
+          "studioQuiet": {
+            "rotor": -0.009217999999999997,
+            "sceneChildren": 8,
+            "listeners": 1
+          },
+          "studioNormal": {
+            "rotor": -0.06571399999999998,
+            "sceneChildren": 8,
+            "listeners": 1
+          },
+          "studioDisposed": {
+            "rotor": null,
+            "sceneChildren": 0,
+            "listeners": 0
+          },
+          "studioReopened": {
+            "rotor": -0.007700000000000001,
+            "sceneChildren": 8,
+            "listeners": 1
+          }
+        }
+      ],
+      "errors": []
+    },
+    "firefox": {
+      "engine": "firefox",
+      "version": "158.0",
+      "runs": [
+        {
+          "initial": "no-preference",
+          "ready": {
+            "reduced": false,
+            "player": {
+              "x": -4.2,
+              "z": 7.05,
+              "heading": 1.5707963267948966,
+              "posture": "idle"
+            },
+            "rotor": 0,
+            "water": 0,
+            "bird": [
+              39,
+              12,
+              0
+            ],
+            "head": [
+              0,
+              0,
+              0,
+              "XYZ"
+            ],
+            "tail": [
+              0,
+              0,
+              0,
+              "XYZ"
+            ],
+            "expression": "smile",
+            "listeners": 1
+          },
+          "normal": {
+            "reduced": false,
+            "player": {
+              "x": -4.2,
+              "z": 7.05,
+              "heading": 1.5707963267948966,
+              "posture": "idle"
+            },
+            "rotor": -0.0703912,
+            "water": 0.3199600000000001,
+            "bird": [
+              38.990218534830795,
+              12.044779421223197,
+              0.6718598253602616
+            ],
+            "head": [
+              0,
+              0.003982461550917904,
+              0.003565102292713909,
+              "XYZ"
+            ],
+            "tail": [
+              0.004136814760293838,
+              0.011543148875373643,
+              0,
+              "XYZ"
+            ],
+            "expression": "smile",
+            "listeners": 1
+          },
+          "quiet": {
+            "reduced": true,
+            "player": {
+              "x": -4.2,
+              "z": 7.05,
+              "heading": 1.5707963267948966,
+              "posture": "idle"
+            },
+            "rotor": -0.0703912,
+            "water": 0.3199600000000001,
+            "bird": [
+              38.990218534830795,
+              12.044779421223197,
+              0.6718598253602616
+            ],
+            "head": [
+              0,
+              0,
+              0,
+              "XYZ"
+            ],
+            "tail": [
+              0,
+              0,
+              0,
+              "XYZ"
+            ],
+            "expression": "smile",
+            "listeners": 1
+          },
+          "quietLater": {
+            "reduced": true,
+            "player": {
+              "x": -4.2,
+              "z": 7.05,
+              "heading": 1.5707963267948966,
+              "posture": "idle"
+            },
+            "rotor": -0.0703912,
+            "water": 0.3199600000000001,
+            "bird": [
+              38.990218534830795,
+              12.044779421223197,
+              0.6718598253602616
+            ],
+            "head": [
+              0,
+              0,
+              0,
+              "XYZ"
+            ],
+            "tail": [
+              0,
+              0,
+              0,
+              "XYZ"
+            ],
+            "expression": "smile",
+            "listeners": 1
+          },
+          "walking": {
+            "reduced": true,
+            "player": {
+              "x": -3.8466747474101592,
+              "z": 7.05,
+              "heading": 1.5707963267948966,
+              "posture": "idle"
+            },
+            "rotor": -0.0703912,
+            "water": 0.3199600000000001,
+            "bird": [
+              38.990218534830795,
+              12.044779421223197,
+              0.6718598253602616
+            ],
+            "head": [
+              0,
+              0,
+              0,
+              "XYZ"
+            ],
+            "tail": [
+              0,
+              0,
+              0,
+              "XYZ"
+            ],
+            "expression": "smile",
+            "listeners": 1
+          },
+          "gamePreserved": {
+            "focus": true,
+            "moves": "0",
+            "pairs": "0"
+          },
+          "settingsTab": {
+            "reset": true,
+            "focus": "<button type=\"button\" class=\"text-button settings-reset\" data-reset-world=\"\">回到小岛起点 ↗</button>"
+          },
+          "disposed": {
+            "reduced": true,
+            "memory": {
+              "geometries": 0,
+              "textures": 0
+            },
+            "listeners": 0
+          },
+          "retry": {
+            "reduced": false,
+            "player": {
+              "x": -4.2,
+              "z": 7.05,
+              "heading": 1.5707963267948966,
+              "posture": "idle"
+            },
+            "rotor": -0.007700000000000001,
+            "water": 0.035,
+            "bird": [
+              38.99988295130855,
+              12.004899980391857,
+              0.07349992646939707
+            ],
+            "head": [
+              0,
+              0.0004374776696127702,
+              0.00039370478183137285,
+              "XYZ"
+            ],
+            "tail": [
+              0.0004618858752084021,
+              0.0013118971533982952,
+              0,
+              "XYZ"
+            ],
+            "expression": "smile",
+            "listeners": 1
+          },
+          "studioQuiet": {
+            "rotor": -0.007700000000000001,
+            "sceneChildren": 8,
+            "listeners": 1
+          },
+          "studioNormal": {
+            "rotor": -0.06422240000000003,
+            "sceneChildren": 8,
+            "listeners": 1
+          },
+          "studioDisposed": {
+            "rotor": null,
+            "sceneChildren": 0,
+            "listeners": 0
+          },
+          "studioReopened": {
+            "rotor": -0.007700000000000001,
+            "sceneChildren": 8,
+            "listeners": 1
+          }
+        },
+        {
+          "initial": "reduce",
+          "ready": {
+            "reduced": true,
+            "player": {
+              "x": -4.2,
+              "z": 7.05,
+              "heading": 1.5707963267948966,
+              "posture": "idle"
+            },
+            "rotor": 0,
+            "water": 0,
+            "bird": [
+              39,
+              12,
+              0
+            ],
+            "head": [
+              0,
+              0,
+              0,
+              "XYZ"
+            ],
+            "tail": [
+              0,
+              0,
+              0,
+              "XYZ"
+            ],
+            "expression": "smile",
+            "listeners": 1
+          },
+          "normal": {
+            "reduced": false,
+            "player": {
+              "x": -4.2,
+              "z": 7.05,
+              "heading": 1.5707963267948966,
+              "posture": "idle"
+            },
+            "rotor": -0.07949480000000003,
+            "water": 0.36134000000000016,
+            "bird": [
+              38.98752502691106,
+              12.050566026261667,
+              0.7587330907170191
+            ],
+            "head": [
+              0,
+              0.0044922177116872184,
+              0.00401549837360896,
+              "XYZ"
+            ],
+            "tail": [
+              0.004645086028038449,
+              0.012896473659043573,
+              0,
+              "XYZ"
+            ],
+            "expression": "smile",
+            "listeners": 1
+          },
+          "quiet": {
+            "reduced": true,
+            "player": {
+              "x": -4.2,
+              "z": 7.05,
+              "heading": 1.5707963267948966,
+              "posture": "idle"
+            },
+            "rotor": -0.07949480000000003,
+            "water": 0.36134000000000016,
+            "bird": [
+              38.98752502691106,
+              12.050566026261667,
+              0.7587330907170191
+            ],
+            "head": [
+              0,
+              0,
+              0,
+              "XYZ"
+            ],
+            "tail": [
+              0,
+              0,
+              0,
+              "XYZ"
+            ],
+            "expression": "smile",
+            "listeners": 1
+          },
+          "quietLater": {
+            "reduced": true,
+            "player": {
+              "x": -4.2,
+              "z": 7.05,
+              "heading": 1.5707963267948966,
+              "posture": "idle"
+            },
+            "rotor": -0.07949480000000003,
+            "water": 0.36134000000000016,
+            "bird": [
+              38.98752502691106,
+              12.050566026261667,
+              0.7587330907170191
+            ],
+            "head": [
+              0,
+              0,
+              0,
+              "XYZ"
+            ],
+            "tail": [
+              0,
+              0,
+              0,
+              "XYZ"
+            ],
+            "expression": "smile",
+            "listeners": 1
+          },
+          "walking": {
+            "reduced": true,
+            "player": {
+              "x": -3.8368756454018684,
+              "z": 7.05,
+              "heading": 1.5707963267948966,
+              "posture": "idle"
+            },
+            "rotor": -0.07949480000000003,
+            "water": 0.36134000000000016,
+            "bird": [
+              38.98752502691106,
+              12.050566026261667,
+              0.7587330907170191
+            ],
+            "head": [
+              0,
+              0,
+              0,
+              "XYZ"
+            ],
+            "tail": [
+              0,
+              0,
+              0,
+              "XYZ"
+            ],
+            "expression": "smile",
+            "listeners": 1
+          },
+          "gamePreserved": {
+            "focus": true,
+            "moves": "0",
+            "pairs": "0"
+          },
+          "settingsTab": {
+            "reset": true,
+            "focus": "<button type=\"button\" class=\"text-button settings-reset\" data-reset-world=\"\">回到小岛起点 ↗</button>"
+          },
+          "disposed": {
+            "reduced": true,
+            "memory": {
+              "geometries": 0,
+              "textures": 0
+            },
+            "listeners": 0
+          },
+          "retry": {
+            "reduced": false,
+            "player": {
+              "x": -4.2,
+              "z": 7.05,
+              "heading": 1.5707963267948966,
+              "posture": "idle"
+            },
+            "rotor": -0.007700000000000001,
+            "water": 0.035,
+            "bird": [
+              38.99988295130855,
+              12.004899980391857,
+              0.07349992646939707
+            ],
+            "head": [
+              0,
+              0.0004374776696127702,
+              0.00039370478183137285,
+              "XYZ"
+            ],
+            "tail": [
+              0.0004618858752084021,
+              0.0013118971533982952,
+              0,
+              "XYZ"
+            ],
+            "expression": "smile",
+            "listeners": 1
+          },
+          "studioQuiet": {
+            "rotor": -0.007700000000000001,
+            "sceneChildren": 8,
+            "listeners": 1
+          },
+          "studioNormal": {
+            "rotor": -0.06574920000000004,
+            "sceneChildren": 8,
+            "listeners": 1
+          },
+          "studioDisposed": {
+            "rotor": null,
+            "sceneChildren": 0,
+            "listeners": 0
+          },
+          "studioReopened": {
+            "rotor": -0.007700000000000001,
+            "sceneChildren": 8,
+            "listeners": 1
+          }
+        }
+      ],
+      "errors": []
+    },
+    "webkit": {
+      "engine": "webkit",
+      "version": "27.2",
+      "runs": [
+        {
+          "initial": "no-preference",
+          "ready": {
+            "reduced": false,
+            "player": {
+              "x": -4.2,
+              "z": 7.05,
+              "heading": 1.5707963267948966,
+              "posture": "idle"
+            },
+            "rotor": 0,
+            "water": 0,
+            "bird": [
+              39,
+              12,
+              0
+            ],
+            "head": [
+              0,
+              0,
+              0,
+              "XYZ"
+            ],
+            "tail": [
+              0,
+              0,
+              0,
+              "XYZ"
+            ],
+            "expression": "smile",
+            "listeners": 1
+          },
+          "normal": {
+            "reduced": false,
+            "player": {
+              "x": -4.2,
+              "z": 7.05,
+              "heading": 1.5707963267948966,
+              "posture": "idle"
+            },
+            "rotor": -0.06864,
+            "water": 0.31200000000000006,
+            "bird": [
+              38.99069915050642,
+              12.043666111504317,
+              0.6551479144146994
+            ],
+            "head": [
+              0,
+              0.003884200836680148,
+              0.0034780553236753026,
+              "XYZ"
+            ],
+            "tail": [
+              0.004038026333632267,
+              0.01127755610547916,
+              0,
+              "XYZ"
+            ],
+            "expression": "smile",
+            "listeners": 1
+          },
+          "quiet": {
+            "reduced": true,
+            "player": {
+              "x": -4.2,
+              "z": 7.05,
+              "heading": 1.5707963267948966,
+              "posture": "idle"
+            },
+            "rotor": -0.06864,
+            "water": 0.31200000000000006,
+            "bird": [
+              38.99069915050642,
+              12.043666111504317,
+              0.6551479144146994
+            ],
+            "head": [
+              0,
+              0,
+              0,
+              "XYZ"
+            ],
+            "tail": [
+              0,
+              0,
+              0,
+              "XYZ"
+            ],
+            "expression": "smile",
+            "listeners": 1
+          },
+          "quietLater": {
+            "reduced": true,
+            "player": {
+              "x": -4.2,
+              "z": 7.05,
+              "heading": 1.5707963267948966,
+              "posture": "idle"
+            },
+            "rotor": -0.06864,
+            "water": 0.31200000000000006,
+            "bird": [
+              38.99069915050642,
+              12.043666111504317,
+              0.6551479144146994
+            ],
+            "head": [
+              0,
+              0,
+              0,
+              "XYZ"
+            ],
+            "tail": [
+              0,
+              0,
+              0,
+              "XYZ"
+            ],
+            "expression": "smile",
+            "listeners": 1
+          },
+          "walking": {
+            "reduced": true,
+            "player": {
+              "x": -3.8357371337089363,
+              "z": 7.05,
+              "heading": 1.5707963267948966,
+              "posture": "idle"
+            },
+            "rotor": -0.06864,
+            "water": 0.31200000000000006,
+            "bird": [
+              38.99069915050642,
+              12.043666111504317,
+              0.6551479144146994
+            ],
+            "head": [
+              0,
+              0,
+              0,
+              "XYZ"
+            ],
+            "tail": [
+              0,
+              0,
+              0,
+              "XYZ"
+            ],
+            "expression": "smile",
+            "listeners": 1
+          },
+          "gamePreserved": {
+            "focus": true,
+            "moves": "0",
+            "pairs": "0"
+          },
+          "settingsTab": {
+            "reset": true,
+            "focus": "<button type=\"button\" class=\"text-button settings-reset\" data-reset-world=\"\">回到小岛起点 ↗</button>"
+          },
+          "disposed": {
+            "reduced": true,
+            "memory": {
+              "geometries": 0,
+              "textures": 0
+            },
+            "listeners": 0
+          },
+          "retry": {
+            "reduced": false,
+            "player": {
+              "x": -4.2,
+              "z": 7.05,
+              "heading": 1.5707963267948966,
+              "posture": "idle"
+            },
+            "rotor": -0.007700000000000001,
+            "water": 0.035,
+            "bird": [
+              38.99988295130855,
+              12.004899980391857,
+              0.07349992646939707
+            ],
+            "head": [
+              0,
+              0.0004374776696127702,
+              0.00039370478183137285,
+              "XYZ"
+            ],
+            "tail": [
+              0.0004618858752084021,
+              0.0013118971533982952,
+              0,
+              "XYZ"
+            ],
+            "expression": "smile",
+            "listeners": 1
+          },
+          "studioQuiet": {
+            "rotor": -0.007700000000000001,
+            "sceneChildren": 8,
+            "listeners": 1
+          },
+          "studioNormal": {
+            "rotor": -0.06666000000000002,
+            "sceneChildren": 8,
+            "listeners": 1
+          },
+          "studioDisposed": {
+            "rotor": null,
+            "sceneChildren": 0,
+            "listeners": 0
+          },
+          "studioReopened": {
+            "rotor": -0.007700000000000001,
+            "sceneChildren": 8,
+            "listeners": 1
+          }
+        },
+        {
+          "initial": "reduce",
+          "ready": {
+            "reduced": true,
+            "player": {
+              "x": -4.2,
+              "z": 7.05,
+              "heading": 1.5707963267948966,
+              "posture": "idle"
+            },
+            "rotor": 0,
+            "water": 0,
+            "bird": [
+              39,
+              12,
+              0
+            ],
+            "head": [
+              0,
+              0,
+              0,
+              "XYZ"
+            ],
+            "tail": [
+              0,
+              0,
+              0,
+              "XYZ"
+            ],
+            "expression": "smile",
+            "listeners": 1
+          },
+          "normal": {
+            "reduced": false,
+            "player": {
+              "x": -4.2,
+              "z": 7.05,
+              "heading": 1.5707963267948966,
+              "posture": "idle"
+            },
+            "rotor": -0.07282,
+            "water": 0.33100000000000007,
+            "bird": [
+              38.98953191477757,
+              12.046323416728624,
+              0.6950378077243514
+            ],
+            "head": [
+              0,
+              0.004118637990401571,
+              0.003685619768171612,
+              "XYZ"
+            ],
+            "tail": [
+              0.0042733012636908575,
+              0.011908776735755385,
+              0,
+              "XYZ"
+            ],
+            "expression": "smile",
+            "listeners": 1
+          },
+          "quiet": {
+            "reduced": true,
+            "player": {
+              "x": -4.2,
+              "z": 7.05,
+              "heading": 1.5707963267948966,
+              "posture": "idle"
+            },
+            "rotor": -0.07854,
+            "water": 0.3570000000000001,
+            "bird": [
+              38.987822881787416,
+              12.049959194255475,
+              0.7496219711489963
+            ],
+            "head": [
+              0,
+              0,
+              0,
+              "XYZ"
+            ],
+            "tail": [
+              0,
+              0,
+              0,
+              "XYZ"
+            ],
+            "expression": "smile",
+            "listeners": 1
+          },
+          "quietLater": {
+            "reduced": true,
+            "player": {
+              "x": -4.2,
+              "z": 7.05,
+              "heading": 1.5707963267948966,
+              "posture": "idle"
+            },
+            "rotor": -0.07854,
+            "water": 0.3570000000000001,
+            "bird": [
+              38.987822881787416,
+              12.049959194255475,
+              0.7496219711489963
+            ],
+            "head": [
+              0,
+              0,
+              0,
+              "XYZ"
+            ],
+            "tail": [
+              0,
+              0,
+              0,
+              "XYZ"
+            ],
+            "expression": "smile",
+            "listeners": 1
+          },
+          "walking": {
+            "reduced": true,
+            "player": {
+              "x": -3.848350863054279,
+              "z": 7.05,
+              "heading": 1.5707963267948966,
+              "posture": "idle"
+            },
+            "rotor": -0.07854,
+            "water": 0.3570000000000001,
+            "bird": [
+              38.987822881787416,
+              12.049959194255475,
+              0.7496219711489963
+            ],
+            "head": [
+              0,
+              0,
+              0,
+              "XYZ"
+            ],
+            "tail": [
+              0,
+              0,
+              0,
+              "XYZ"
+            ],
+            "expression": "smile",
+            "listeners": 1
+          },
+          "gamePreserved": {
+            "focus": true,
+            "moves": "0",
+            "pairs": "0"
+          },
+          "settingsTab": {
+            "reset": true,
+            "focus": "<button type=\"button\" class=\"text-button settings-reset\" data-reset-world=\"\">回到小岛起点 ↗</button>"
+          },
+          "disposed": {
+            "reduced": true,
+            "memory": {
+              "geometries": 0,
+              "textures": 0
+            },
+            "listeners": 0
+          },
+          "retry": {
+            "reduced": false,
+            "player": {
+              "x": -4.2,
+              "z": 7.05,
+              "heading": 1.5707963267948966,
+              "posture": "idle"
+            },
+            "rotor": -0.007700000000000001,
+            "water": 0.035,
+            "bird": [
+              38.99988295130855,
+              12.004899980391857,
+              0.07349992646939707
+            ],
+            "head": [
+              0,
+              0.0004374776696127702,
+              0.00039370478183137285,
+              "XYZ"
+            ],
+            "tail": [
+              0.0004618858752084021,
+              0.0013118971533982952,
+              0,
+              "XYZ"
+            ],
+            "expression": "smile",
+            "listeners": 1
+          },
+          "studioQuiet": {
+            "rotor": -0.007700000000000001,
+            "sceneChildren": 8,
+            "listeners": 1
+          },
+          "studioNormal": {
+            "rotor": -0.06534,
+            "sceneChildren": 8,
+            "listeners": 1
+          },
+          "studioDisposed": {
+            "rotor": null,
+            "sceneChildren": 0,
+            "listeners": 0
+          },
+          "studioReopened": {
+            "rotor": -0.007700000000000001,
+            "sceneChildren": 8,
+            "listeners": 1
+          }
+        }
+      ],
+      "errors": []
+    }
+  },
+  "constructionFailureInjection": {
+    "chromium": {
+      "engine": "chromium",
+      "errors": [],
+      "worldFailureListeners": 0,
+      "worldRetryListeners": 1,
+      "studioFailureListeners": 0,
+      "studioRetryListeners": 1
+    },
+    "firefox": {
+      "engine": "firefox",
+      "errors": [],
+      "worldFailureListeners": 0,
+      "worldRetryListeners": 1,
+      "studioFailureListeners": 0,
+      "studioRetryListeners": 1
+    },
+    "webkit": {
+      "engine": "webkit",
+      "errors": [],
+      "worldFailureListeners": 0,
+      "worldRetryListeners": 1,
+      "studioFailureListeners": 0,
+      "studioRetryListeners": 1
+    }
+  },
+  "settingsLayouts": {
+    "ch36": {
+      "engine": "chromium",
+      "version": "156.0.8078.80",
+      "layouts": [
+        {
+          "theme": "ocean",
+          "width": 240,
+          "height": 400,
+          "focused": 19,
+          "pageWidth": 240,
+          "viewport": 240,
+          "scrollWidth": 204,
+          "clientWidth": 204,
+          "noteContainsMotion": true,
+          "noteVisible": true,
+          "noteFont": "13px"
+        },
+        {
+          "theme": "ocean",
+          "width": 320,
+          "height": 568,
+          "focused": 19,
+          "pageWidth": 320,
+          "viewport": 320,
+          "scrollWidth": 284,
+          "clientWidth": 284,
+          "noteContainsMotion": true,
+          "noteVisible": true,
+          "noteFont": "13px"
+        },
+        {
+          "theme": "ocean",
+          "width": 390,
+          "height": 844,
+          "focused": 19,
+          "pageWidth": 390,
+          "viewport": 390,
+          "scrollWidth": 354,
+          "clientWidth": 354,
+          "noteContainsMotion": true,
+          "noteVisible": true,
+          "noteFont": "13px"
+        },
+        {
+          "theme": "ocean",
+          "width": 844,
+          "height": 390,
+          "focused": 19,
+          "pageWidth": 844,
+          "viewport": 844,
+          "scrollWidth": 498,
+          "clientWidth": 498,
+          "noteContainsMotion": true,
+          "noteVisible": true,
+          "noteFont": "13px"
+        },
+        {
+          "theme": "slate",
+          "width": 240,
+          "height": 400,
+          "focused": 19,
+          "pageWidth": 240,
+          "viewport": 240,
+          "scrollWidth": 204,
+          "clientWidth": 204,
+          "noteContainsMotion": true,
+          "noteVisible": true,
+          "noteFont": "13px"
+        },
+        {
+          "theme": "slate",
+          "width": 320,
+          "height": 568,
+          "focused": 19,
+          "pageWidth": 320,
+          "viewport": 320,
+          "scrollWidth": 284,
+          "clientWidth": 284,
+          "noteContainsMotion": true,
+          "noteVisible": true,
+          "noteFont": "13px"
+        },
+        {
+          "theme": "slate",
+          "width": 390,
+          "height": 844,
+          "focused": 19,
+          "pageWidth": 390,
+          "viewport": 390,
+          "scrollWidth": 354,
+          "clientWidth": 354,
+          "noteContainsMotion": true,
+          "noteVisible": true,
+          "noteFont": "13px"
+        },
+        {
+          "theme": "slate",
+          "width": 844,
+          "height": 390,
+          "focused": 19,
+          "pageWidth": 844,
+          "viewport": 844,
+          "scrollWidth": 498,
+          "clientWidth": 498,
+          "noteContainsMotion": true,
+          "noteVisible": true,
+          "noteFont": "13px"
+        },
+        {
+          "theme": "glacier",
+          "width": 240,
+          "height": 400,
+          "focused": 19,
+          "pageWidth": 240,
+          "viewport": 240,
+          "scrollWidth": 204,
+          "clientWidth": 204,
+          "noteContainsMotion": true,
+          "noteVisible": true,
+          "noteFont": "13px"
+        },
+        {
+          "theme": "glacier",
+          "width": 320,
+          "height": 568,
+          "focused": 19,
+          "pageWidth": 320,
+          "viewport": 320,
+          "scrollWidth": 284,
+          "clientWidth": 284,
+          "noteContainsMotion": true,
+          "noteVisible": true,
+          "noteFont": "13px"
+        },
+        {
+          "theme": "glacier",
+          "width": 390,
+          "height": 844,
+          "focused": 19,
+          "pageWidth": 390,
+          "viewport": 390,
+          "scrollWidth": 354,
+          "clientWidth": 354,
+          "noteContainsMotion": true,
+          "noteVisible": true,
+          "noteFont": "13px"
+        },
+        {
+          "theme": "glacier",
+          "width": 844,
+          "height": 390,
+          "focused": 19,
+          "pageWidth": 844,
+          "viewport": 844,
+          "scrollWidth": 498,
+          "clientWidth": 498,
+          "noteContainsMotion": true,
+          "noteVisible": true,
+          "noteFont": "13px"
+        }
+      ],
+      "errors": []
+    },
+    "ff36": {
+      "engine": "firefox",
+      "version": "158.0",
+      "layouts": [
+        {
+          "theme": "ocean",
+          "width": 240,
+          "height": 400,
+          "focused": 19,
+          "pageWidth": 240,
+          "viewport": 240,
+          "scrollWidth": 204,
+          "clientWidth": 204,
+          "noteContainsMotion": true,
+          "noteVisible": true,
+          "noteFont": "13px"
+        },
+        {
+          "theme": "ocean",
+          "width": 320,
+          "height": 568,
+          "focused": 19,
+          "pageWidth": 320,
+          "viewport": 320,
+          "scrollWidth": 284,
+          "clientWidth": 284,
+          "noteContainsMotion": true,
+          "noteVisible": true,
+          "noteFont": "13px"
+        },
+        {
+          "theme": "ocean",
+          "width": 390,
+          "height": 844,
+          "focused": 19,
+          "pageWidth": 390,
+          "viewport": 390,
+          "scrollWidth": 354,
+          "clientWidth": 354,
+          "noteContainsMotion": true,
+          "noteVisible": true,
+          "noteFont": "13px"
+        },
+        {
+          "theme": "ocean",
+          "width": 844,
+          "height": 390,
+          "focused": 19,
+          "pageWidth": 844,
+          "viewport": 844,
+          "scrollWidth": 498,
+          "clientWidth": 498,
+          "noteContainsMotion": true,
+          "noteVisible": true,
+          "noteFont": "13px"
+        },
+        {
+          "theme": "slate",
+          "width": 240,
+          "height": 400,
+          "focused": 19,
+          "pageWidth": 240,
+          "viewport": 240,
+          "scrollWidth": 204,
+          "clientWidth": 204,
+          "noteContainsMotion": true,
+          "noteVisible": true,
+          "noteFont": "13px"
+        },
+        {
+          "theme": "slate",
+          "width": 320,
+          "height": 568,
+          "focused": 19,
+          "pageWidth": 320,
+          "viewport": 320,
+          "scrollWidth": 284,
+          "clientWidth": 284,
+          "noteContainsMotion": true,
+          "noteVisible": true,
+          "noteFont": "13px"
+        },
+        {
+          "theme": "slate",
+          "width": 390,
+          "height": 844,
+          "focused": 19,
+          "pageWidth": 390,
+          "viewport": 390,
+          "scrollWidth": 354,
+          "clientWidth": 354,
+          "noteContainsMotion": true,
+          "noteVisible": true,
+          "noteFont": "13px"
+        },
+        {
+          "theme": "slate",
+          "width": 844,
+          "height": 390,
+          "focused": 19,
+          "pageWidth": 844,
+          "viewport": 844,
+          "scrollWidth": 498,
+          "clientWidth": 498,
+          "noteContainsMotion": true,
+          "noteVisible": true,
+          "noteFont": "13px"
+        },
+        {
+          "theme": "glacier",
+          "width": 240,
+          "height": 400,
+          "focused": 19,
+          "pageWidth": 240,
+          "viewport": 240,
+          "scrollWidth": 204,
+          "clientWidth": 204,
+          "noteContainsMotion": true,
+          "noteVisible": true,
+          "noteFont": "13px"
+        },
+        {
+          "theme": "glacier",
+          "width": 320,
+          "height": 568,
+          "focused": 19,
+          "pageWidth": 320,
+          "viewport": 320,
+          "scrollWidth": 284,
+          "clientWidth": 284,
+          "noteContainsMotion": true,
+          "noteVisible": true,
+          "noteFont": "13px"
+        },
+        {
+          "theme": "glacier",
+          "width": 390,
+          "height": 844,
+          "focused": 19,
+          "pageWidth": 390,
+          "viewport": 390,
+          "scrollWidth": 354,
+          "clientWidth": 354,
+          "noteContainsMotion": true,
+          "noteVisible": true,
+          "noteFont": "13px"
+        },
+        {
+          "theme": "glacier",
+          "width": 844,
+          "height": 390,
+          "focused": 19,
+          "pageWidth": 844,
+          "viewport": 844,
+          "scrollWidth": 498,
+          "clientWidth": 498,
+          "noteContainsMotion": true,
+          "noteVisible": true,
+          "noteFont": "13px"
+        }
+      ],
+      "errors": []
+    },
+    "wk36": {
+      "engine": "webkit",
+      "version": "27.2",
+      "layouts": [
+        {
+          "theme": "ocean",
+          "width": 240,
+          "height": 400,
+          "focused": 19,
+          "pageWidth": 240,
+          "viewport": 240,
+          "scrollWidth": 204,
+          "clientWidth": 204,
+          "noteContainsMotion": true,
+          "noteVisible": true,
+          "noteFont": "13px"
+        },
+        {
+          "theme": "ocean",
+          "width": 320,
+          "height": 568,
+          "focused": 19,
+          "pageWidth": 320,
+          "viewport": 320,
+          "scrollWidth": 284,
+          "clientWidth": 284,
+          "noteContainsMotion": true,
+          "noteVisible": true,
+          "noteFont": "13px"
+        },
+        {
+          "theme": "ocean",
+          "width": 390,
+          "height": 844,
+          "focused": 19,
+          "pageWidth": 390,
+          "viewport": 390,
+          "scrollWidth": 354,
+          "clientWidth": 354,
+          "noteContainsMotion": true,
+          "noteVisible": true,
+          "noteFont": "13px"
+        },
+        {
+          "theme": "ocean",
+          "width": 844,
+          "height": 390,
+          "focused": 19,
+          "pageWidth": 844,
+          "viewport": 844,
+          "scrollWidth": 498,
+          "clientWidth": 498,
+          "noteContainsMotion": true,
+          "noteVisible": true,
+          "noteFont": "13px"
+        },
+        {
+          "theme": "slate",
+          "width": 240,
+          "height": 400,
+          "focused": 19,
+          "pageWidth": 240,
+          "viewport": 240,
+          "scrollWidth": 204,
+          "clientWidth": 204,
+          "noteContainsMotion": true,
+          "noteVisible": true,
+          "noteFont": "13px"
+        },
+        {
+          "theme": "slate",
+          "width": 320,
+          "height": 568,
+          "focused": 19,
+          "pageWidth": 320,
+          "viewport": 320,
+          "scrollWidth": 284,
+          "clientWidth": 284,
+          "noteContainsMotion": true,
+          "noteVisible": true,
+          "noteFont": "13px"
+        },
+        {
+          "theme": "slate",
+          "width": 390,
+          "height": 844,
+          "focused": 19,
+          "pageWidth": 390,
+          "viewport": 390,
+          "scrollWidth": 354,
+          "clientWidth": 354,
+          "noteContainsMotion": true,
+          "noteVisible": true,
+          "noteFont": "13px"
+        },
+        {
+          "theme": "slate",
+          "width": 844,
+          "height": 390,
+          "focused": 19,
+          "pageWidth": 844,
+          "viewport": 844,
+          "scrollWidth": 498,
+          "clientWidth": 498,
+          "noteContainsMotion": true,
+          "noteVisible": true,
+          "noteFont": "13px"
+        },
+        {
+          "theme": "glacier",
+          "width": 240,
+          "height": 400,
+          "focused": 19,
+          "pageWidth": 240,
+          "viewport": 240,
+          "scrollWidth": 204,
+          "clientWidth": 204,
+          "noteContainsMotion": true,
+          "noteVisible": true,
+          "noteFont": "13px"
+        },
+        {
+          "theme": "glacier",
+          "width": 320,
+          "height": 568,
+          "focused": 19,
+          "pageWidth": 320,
+          "viewport": 320,
+          "scrollWidth": 284,
+          "clientWidth": 284,
+          "noteContainsMotion": true,
+          "noteVisible": true,
+          "noteFont": "13px"
+        },
+        {
+          "theme": "glacier",
+          "width": 390,
+          "height": 844,
+          "focused": 19,
+          "pageWidth": 390,
+          "viewport": 390,
+          "scrollWidth": 354,
+          "clientWidth": 354,
+          "noteContainsMotion": true,
+          "noteVisible": true,
+          "noteFont": "13px"
+        },
+        {
+          "theme": "glacier",
+          "width": 844,
+          "height": 390,
+          "focused": 19,
+          "pageWidth": 844,
+          "viewport": 844,
+          "scrollWidth": 498,
+          "clientWidth": 498,
+          "noteContainsMotion": true,
+          "noteVisible": true,
+          "noteFont": "13px"
+        }
+      ],
+      "errors": []
+    },
+    "ff36big": {
+      "engine": "firefox",
+      "version": "158.0",
+      "layouts": [
+        {
+          "theme": "ocean",
+          "width": 240,
+          "height": 400,
+          "focused": 19,
+          "pageWidth": 240,
+          "viewport": 240,
+          "scrollWidth": 176,
+          "clientWidth": 176,
+          "noteContainsMotion": true,
+          "noteVisible": true,
+          "noteFont": "26px"
+        },
+        {
+          "theme": "ocean",
+          "width": 320,
+          "height": 568,
+          "focused": 19,
+          "pageWidth": 320,
+          "viewport": 320,
+          "scrollWidth": 256,
+          "clientWidth": 256,
+          "noteContainsMotion": true,
+          "noteVisible": true,
+          "noteFont": "26px"
+        },
+        {
+          "theme": "ocean",
+          "width": 390,
+          "height": 844,
+          "focused": 19,
+          "pageWidth": 390,
+          "viewport": 390,
+          "scrollWidth": 326,
+          "clientWidth": 326,
+          "noteContainsMotion": true,
+          "noteVisible": true,
+          "noteFont": "26px"
+        },
+        {
+          "theme": "ocean",
+          "width": 844,
+          "height": 390,
+          "focused": 19,
+          "pageWidth": 844,
+          "viewport": 844,
+          "scrollWidth": 498,
+          "clientWidth": 498,
+          "noteContainsMotion": true,
+          "noteVisible": true,
+          "noteFont": "26px"
+        },
+        {
+          "theme": "slate",
+          "width": 240,
+          "height": 400,
+          "focused": 19,
+          "pageWidth": 240,
+          "viewport": 240,
+          "scrollWidth": 176,
+          "clientWidth": 176,
+          "noteContainsMotion": true,
+          "noteVisible": true,
+          "noteFont": "26px"
+        },
+        {
+          "theme": "slate",
+          "width": 320,
+          "height": 568,
+          "focused": 19,
+          "pageWidth": 320,
+          "viewport": 320,
+          "scrollWidth": 256,
+          "clientWidth": 256,
+          "noteContainsMotion": true,
+          "noteVisible": true,
+          "noteFont": "26px"
+        },
+        {
+          "theme": "slate",
+          "width": 390,
+          "height": 844,
+          "focused": 19,
+          "pageWidth": 390,
+          "viewport": 390,
+          "scrollWidth": 326,
+          "clientWidth": 326,
+          "noteContainsMotion": true,
+          "noteVisible": true,
+          "noteFont": "26px"
+        },
+        {
+          "theme": "slate",
+          "width": 844,
+          "height": 390,
+          "focused": 19,
+          "pageWidth": 844,
+          "viewport": 844,
+          "scrollWidth": 498,
+          "clientWidth": 498,
+          "noteContainsMotion": true,
+          "noteVisible": true,
+          "noteFont": "26px"
+        },
+        {
+          "theme": "glacier",
+          "width": 240,
+          "height": 400,
+          "focused": 19,
+          "pageWidth": 240,
+          "viewport": 240,
+          "scrollWidth": 176,
+          "clientWidth": 176,
+          "noteContainsMotion": true,
+          "noteVisible": true,
+          "noteFont": "26px"
+        },
+        {
+          "theme": "glacier",
+          "width": 320,
+          "height": 568,
+          "focused": 19,
+          "pageWidth": 320,
+          "viewport": 320,
+          "scrollWidth": 256,
+          "clientWidth": 256,
+          "noteContainsMotion": true,
+          "noteVisible": true,
+          "noteFont": "26px"
+        },
+        {
+          "theme": "glacier",
+          "width": 390,
+          "height": 844,
+          "focused": 19,
+          "pageWidth": 390,
+          "viewport": 390,
+          "scrollWidth": 326,
+          "clientWidth": 326,
+          "noteContainsMotion": true,
+          "noteVisible": true,
+          "noteFont": "26px"
+        },
+        {
+          "theme": "glacier",
+          "width": 844,
+          "height": 390,
+          "focused": 19,
+          "pageWidth": 844,
+          "viewport": 844,
+          "scrollWidth": 498,
+          "clientWidth": 498,
+          "noteContainsMotion": true,
+          "noteVisible": true,
+          "noteFont": "26px"
+        }
+      ],
+      "errors": []
+    }
+  },
+  "localUninstrumentedPage": {
+    "engine": "chromium",
+    "version": "156.0.8078.80",
+    "url": "http://127.0.0.1:8766",
+    "ready": {
+      "release": "0.35.0",
+      "entry": "ready",
+      "runtime": "ready",
+      "allWorldEnabled": true,
+      "loadingInert": true,
+      "startup": {
+        "schemaVersion": 1,
+        "page": "island",
+        "transfer": {
+          "phase": "ready",
+          "startedMs": 17,
+          "finishedMs": 65,
+          "durationMs": 48,
+          "bytes": 1329397,
+          "claimed": true
+        },
+        "entry": {
+          "phase": "ready",
+          "reason": null,
+          "startedMs": 17,
+          "moduleMs": 48,
+          "controllerMs": 17,
+          "elapsedMs": 65
+        },
+        "navigation": {
+          "responseEndMs": 4,
+          "domInteractiveMs": 16,
+          "domContentLoadedMs": 19
+        },
+        "scene": {
+          "phase": "ready",
+          "attempts": 1,
+          "timeoutMs": 20000,
+          "lastFailure": null,
+          "history": [
+            {
+              "attempt": 1,
+              "phase": "ready",
+              "reason": null,
+              "elapsedMs": 855,
+              "assets": {
+                "complete": 23,
+                "total": 23,
+                "failed": 0
+              },
+              "steps": [
+                {
+                  "step": "module",
+                  "startMs": 0,
+                  "durationMs": 39
+                },
+                {
+                  "step": "transfer",
+                  "startMs": 39,
+                  "durationMs": 1
+                },
+                {
+                  "step": "context",
+                  "startMs": 39,
+                  "durationMs": 10
+                },
+                {
+                  "step": "assets",
+                  "startMs": 49,
+                  "durationMs": 132
+                },
+                {
+                  "step": "building",
+                  "startMs": 181,
+                  "durationMs": 316
+                },
+                {
+                  "step": "shaders",
+                  "startMs": 496,
+                  "durationMs": 280
+                },
+                {
+                  "step": "first-frame",
+                  "startMs": 776,
+                  "durationMs": 79
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "qaHookShipped": false
+    },
+    "game": {
+      "pairs": "4",
+      "moves": "4"
+    },
+    "quality": {
+      "requested": "standard",
+      "effective": "standard",
+      "description": "quality-status",
+      "busy": "false",
+      "status": "已切换为标准画质。"
+    },
+    "motion": [
+      {
+        "preference": "reduce",
+        "release": "0.35.0",
+        "reduced": true
+      },
+      {
+        "preference": "no-preference",
+        "release": "0.35.0",
+        "reduced": false
+      }
+    ],
+    "reading": {
+      "title": "小岛、作品与灵感 · BLUE ISLE",
+      "headings": 1
+    },
+    "errors": []
+  },
+  "deadlinesMs": {
+    "asset": 7000,
+    "entry": 12000,
+    "scene": 20000,
+    "qualityPreparation": 20000,
+    "photo": 5000
+  },
+  "prepublicationFindings": [
+    {
+      "finding": "Old0.34 reads the preference once; browser media changed to reduce while diagnostics stayed false and windmill kept rotating.",
+      "evidence": "outputs/motion-baseline-ch36-0.35.0.json",
+      "resolvedBy": "Scene-local live query, current preference getters and independent decorative time."
+    },
+    {
+      "finding": "Firefox32px at240×400 produced201.2px-tall first-person view button; its center was outside the viewport.",
+      "evidence": "outputs/motion-layout-clipping-ff36big-0.35.0.cli.log",
+      "image": "output/playwright/settings-motion-layout-failure-36.png",
+      "resolvedBy": "rem-based auto-fit view columns and modal focus/resize scrolling."
+    },
+    {
+      "finding": "Fixed100ms End-key observation preceded actual scroll completion.",
+      "evidence": "outputs/motion-layout-end-observation-ff36big-0.35.0.cli.log",
+      "resolvedBy": "Wait for native scrollTop/clientHeight to reach scrollHeight, then inspect note visibility. No claim of a proven universal cause."
+    },
+    {
+      "finding": "First external studio test read a rotor after successful disposal cleared its scene.",
+      "evidence": "outputs/motion-live-disposed-fixture-ch36-0.35.0.cli.log",
+      "resolvedBy": "Assert a numeric rotor only while active and inspect zero listener count after disposal."
+    }
+  ],
+  "sourceSemantics": {
+    "characterDesignChanged": false,
+    "assetPackChanged": false,
+    "vendorChanged": false,
+    "visitorFormatChanged": false,
+    "qualityPolicyChanged": false,
+    "systemPreferencePersisted": false,
+    "studioCharacterRemainsQuiet": true,
+    "ongoingFunctionalSeatTransitionMayComplete": true
+  },
+  "rollback": {
+    "release": "0.34.0",
+    "savedVersion": 59,
+    "id": "appgprj_6aec4339cda88191909d701e46aa8039~appgver_5835aee0862481919907a94d666e3539",
+    "commit": "5b9eb626c695810073c884c6ba4bc965fae72a17",
+    "nativeVersionVerified": true,
+    "productionRollbackPerformed": false
+  },
+  "limits": [
+    "Media preference changes use native browser emulation, not operation of a physical OS settings panel.",
+    "Context-loss extension and constructor getContext-null injection cover selected recovery paths, not arbitrary GPU/device failures.",
+    "Focus measurements use programmatic native focus plus selected Tab/Space/Enter/End keyboard flows; not exhaustive Tab cycling or assistive-technology conformance.",
+    "No new complete-route FPS, physical-phone, Safari, thermal or long-run memory acceptance.",
+    "Original-character selection, character-reference commercial rights and final real content remain pending.",
+    "Existing0.21/0.32 unexplained Windows WebKit loading anomalies remain unresolved; these passing flows do not clear them."
+  ],
+  "settingsLayoutSummary": {
+    "layouts": 48,
+    "focusedControls": 912,
+    "firefoxNative32NoteFont": [
+      "26px"
+    ]
+  }
+}

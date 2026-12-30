@@ -1,0 +1,109 @@
+{
+  "release": "0.7.0",
+  "goalStatus": "active",
+  "testedAt": "2026-11-07",
+  "environment": "Windows Chrome with isolated contexts; dedicated browser without --disable-back-forward-cache for native BFCache verification. Viewports are emulated, not physical phones.",
+  "automated": {
+    "tests": 47,
+    "passed": 47,
+    "addedAreas": [
+      "shared scene ownership",
+      "cancellation and late results",
+      "deadline settles all callers",
+      "stale failure isolation",
+      "retry after rejected startup"
+    ]
+  },
+  "browserVerified": {
+    "drawingStage3DRequests": 0,
+    "realContextLossRetries": {
+      "island": 3,
+      "studio": 3,
+      "allOldContextsLost": true,
+      "windowKeydownCountsIsland": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "windowResizeCountsIsland": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "windowResizeCountsStudio": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "nativeBFCache": {
+      "island": {
+        "sameDocument": true,
+        "pageshowPersisted": [
+          false,
+          true
+        ],
+        "pagehidePersisted": [
+          true
+        ],
+        "savedAboutProgressRetained": true
+      },
+      "studio": {
+        "sameDocument": true,
+        "pageshowPersisted": [
+          false,
+          true
+        ],
+        "pagehidePersisted": [
+          true
+        ],
+        "buildingRetained": "grove"
+      }
+    },
+    "failurePaths": [
+      "app module failure and full reload recovery",
+      "studio controller failure with usable plan/sketch selection",
+      "studio renderer failure with sketch and retry",
+      "7-second texture request timeout with procedural fallback",
+      "12-second entry deadline rejects late startup",
+      "20-second scene deadline and successful retry",
+      "cancelled studio import cannot allocate a GPU context"
+    ],
+    "modelFraming": {
+      "buildings": 6,
+      "viewsEach": 4,
+      "maximumProjectedExtent": 0.874,
+      "clipped": 0
+    },
+    "modelKeyboard": {
+      "arrowRotation": true,
+      "plusZoom": 1.174,
+      "homeResetZoom": 1
+    },
+    "mobileHorizontalOverflow": false,
+    "uncaughtPageErrors": 0,
+    "finalFreshContext": "Final recovery-v1 graph: island shared puzzle and observatory preview ready, no uncaught errors",
+    "noJavaScript": "Seven original drawing links available; lighthouse SVG opened"
+  },
+  "nativePublicationEvidence": "outside checkout: outputs/release-0.7.0.json",
+  "rollbackDrillEvidence": "outside checkout: outputs/rollback-0.7.0.json; only succeeded native results prove execution",
+  "remaining": [
+    "full visual and motion acceptance",
+    "real phones and Safari/Firefox",
+    "native zoom and assistive technology",
+    "remaining game/editor accessibility",
+    "character commercial rights",
+    "final client content and acceptance"
+  ],
+  "deliveryChecks": {
+    "staticFiles": 118,
+    "conservativeScenePayloadMiB": 3.52,
+    "budgetMiB": 5,
+    "generatedContent": "matches source",
+    "syntaxAndLinks": "passed",
+    "rollbackDataModels": "visitor-data, journey-model, game-records, adventure-data and route-puzzle match 0.6.0 after cache-query normalization"
+  }
+}

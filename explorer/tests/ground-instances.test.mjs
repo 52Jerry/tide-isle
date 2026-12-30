@@ -1,0 +1,14 @@
+import test from 'node:test';import assert from 'node:assert/strict';
+import * as THREE from '../dist/vendor/three.module.js';
+import {addGroundDetails} from '../dist/ground-details.js';import {groundHeight,addTerrain} from '../dist/natural-world.js';import {random} from '../dist/natural-materials.js';
+import {releaseSceneResources} from '../dist/scene-resources.js';import {createSceneQuality} from '../dist/scene-quality.js';
+
+test('terrain contact shading survives quality changes while seeded fallen leaves retain their layout',()=>{
+ const scene=new THREE.Scene(),roots=[],reference=new THREE.Object3D(),matrix=new THREE.Matrix4(),terrain=addTerrain({scene,material:()=>new THREE.MeshStandardMaterial(),C:{ground:1,edge:2}});
+ for(const [x,z,scale,name]of[[-10.7,-1.9,1.3,'branching-tree'],[7,4.5,1,'architecture-garden'],[11,2,.8,'branching-tree']]){const root=new THREE.Group();root.position.set(x,0,z);root.scale.setScalar(scale);root.name=name;root.userData.cameraObstacle=true;scene.add(root);roots.push(root)}
+ try{addGroundDetails(scene);const leaves=scene.getObjectByName('scattered-fallen-leaves'),shade=terrain.geometry.attributes.color;assert.ok(shade);assert.equal(scene.getObjectByName('soft-ground-contacts'),undefined);assert.equal(leaves.count,14);
+  const compare=mesh=>{for(let i=0;i<16;i++)assert.ok(Math.abs(matrix.elements[i]-reference.matrix.elements[i])<1e-6,mesh.name)};
+  const rand=random(2871),color=new THREE.Color();let index=0;for(const root of roots)if(root.name==='branching-tree')for(let i=0;i<7;i++){const a=rand()*Math.PI*2,r=.25+rand()*.95,x=root.position.x+Math.cos(a)*r,z=root.position.z+Math.sin(a)*r;reference.position.set(x,groundHeight(x,z)+.025,z);reference.rotation.set(-Math.PI/2,0,rand()*Math.PI*2);reference.scale.set(.035+rand()*.035,.055+rand()*.045,1);reference.updateMatrix();leaves.getMatrixAt(index,matrix);compare(leaves);const expected=[.65+rand()*.35,.67+rand()*.25,.5+rand()*.25];leaves.getColorAt(index++,color);expected.forEach((value,k)=>assert.ok(Math.abs(color.toArray()[k]-value)<1e-7));}
+  const saved={devicePixelRatio:globalThis.devicePixelRatio,innerWidth:globalThis.innerWidth,innerHeight:globalThis.innerHeight,matchMedia:globalThis.matchMedia};Object.assign(globalThis,{devicePixelRatio:1,innerWidth:1280,innerHeight:800,matchMedia:()=>({matches:false})});try{const quality=createSceneQuality({scene,renderer:{shadowMap:{},setPixelRatio(){},getPixelRatio(){return 1},setSize(){}},sun:{shadow:{mapSize:{x:1536,set(x){this.x=x}}}},canvas:{dataset:{}}});quality.set('lite');assert.equal(leaves.count,4);assert.equal(terrain.geometry.attributes.color,shade);assert.equal(terrain.material.vertexColors,true);quality.set('standard');assert.equal(leaves.count,14);assert.equal(terrain.geometry.attributes.color,shade);assert.equal(terrain.material.vertexColors,true);}finally{Object.assign(globalThis,saved)}
+ }finally{releaseSceneResources([scene])}
+});

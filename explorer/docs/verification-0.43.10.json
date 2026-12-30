@@ -1,0 +1,54 @@
+{
+  "release": "0.43.10",
+  "baseline": "0.43.9 / dce7661724c4fe70ace79f4223701a04e72aa36c",
+  "scope": "Original-island branch taper and crown ambient shading; desktop first.",
+  "changes": [
+    "Taper existing shared branch geometry toward the tips while retaining base radius, axes, root positions, and instance transforms",
+    "Apply mild crown-height and cluster-interior shading to existing leaf instance colours; RGB channels retain the original hue",
+    "No additional mesh, material, texture or per-frame shading calculation"
+  ],
+  "verification": {
+    "unitTestsPassed": 278,
+    "officialBuild": "passed",
+    "syntaxLinksAndBudget": "passed; 155 static files; 4.61 MiB / 5 MiB",
+    "actualPlantLocations": 58,
+    "geometryChecks": {
+      "all58Placements": true,
+      "leafAndBranchLayoutPreserved": true,
+      "taperInsidePriorShaft": true,
+      "leafCountPreserved": true,
+      "finiteShadePreservesHue": true
+    },
+    "webglComparison": {
+      "sameLeafCount": true,
+      "sameLeafTransforms": true,
+      "sameLeafGeometry": true,
+      "sameMaterial": true,
+      "finiteColours": true,
+      "huePreserved": true,
+      "noAddedDraws": true
+    },
+    "webglComparisonViews": "Two angles in standard and lite quality under the same HDR lighting",
+    "wholeSceneViews": {
+      "allFourteenViews": true,
+      "requestedViews": true,
+      "qualityShadows": true,
+      "noPageErrors": true
+    },
+    "branchTriangleIncreasePerNineLimbTree": 180,
+    "evidence": [
+      "Task outputs/foliage4310-geometry.json",
+      "Task outputs/foliage4310-compare.json",
+      "Task outputs/foliage4310-views.json",
+      "Task output/playwright/foliage4310-comparison.png",
+      "Task output/playwright/foliage4310-world-views.png"
+    ]
+  },
+  "releaseEvidence": "Task outputs/release-0.43.10.json",
+  "limits": [
+    "Finite visual checks do not establish all-camera artistic acceptance or performance.",
+    "Physical mobile-device acceptance deferred per user preference.",
+    "New pet/account integration remains deferred; full original active goal remains incomplete."
+  ],
+  "overallGoalComplete": false
+}

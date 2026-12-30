@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "files": [
+    "architecture.html",
+    "assets/scene-pack.bin",
+    "assets/scene-pack.json",
+    "credits.html",
+    "design/landmark-map.svg",
+    "design/pet-island-current-plan.svg",
+    "explore.html",
+    "generated-content.json",
+    "index.html",
+    "pet-world-recovery.js",
+    "privacy.html",
+    "projects/blue-isle.html",
+    "read.html",
+    "robots.txt",
+    "runtime/app.js",
+    "runtime/architecture-renderer.js",
+    "runtime/architecture-studio.js",
+    "runtime/chunk-YFAPM7KZ.js",
+    "runtime/manifest.json",
+    "runtime/world.js",
+    "site-data.js",
+    "site-entry.js",
+    "site.css",
+    "sitemap.xml",
+    "vendor/three.core.js",
+    "vendor/three.module.js"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "release": "0.43.0",
+  "date": "2026-11-17",
+  "scope": "First playable pet-island phase, not completion of the full account, personal social hall and multiplayer objective.",
+  "implementation": {
+    "plan": "docs/pet-island-plan.md",
+    "layout": "dist/design/pet-island-plan.svg",
+    "independentModelReview": "dist/pet-studio.html",
+    "mainEntry": "dist/index.html",
+    "previousPortfolioIsland": "dist/explore.html",
+    "animals": ["cat", "dog"],
+    "coats": ["frost", "silver", "slate"],
+    "interactions": ["ground navigation", "keyboard and touch movement", "call", "pet", "sit", "throw-chase-carry-return"],
+    "persistence": "Current-browser localStorage, with validated JSON backup and restore. Interface states this scope."
+  },
+  "verification": {
+    "unitTests": 247,
+    "newRegressionCoverage": ["invalid/future archive rejection", "exactly-once fetch reward and cancellation", "cottage and shore navigation", "world-space paw contact", "actual rendered paw transforms", "finite animal geometry and outward tail normals"],
+    "additionalRouteProbe": {"validDestinations": 56, "unreachedDestinations": 0},
+    "functionalBrowsers": ["Chromium 157", "Firefox", "Windows Playwright WebKit 27.2"],
+    "allBrowserJourney": ["create dog and cat", "sit", "pet", "call", "complete fetch", "pause and resume", "rename cottage", "download backup", "reject invalid import", "restore backup", "reload persistence", "keyboard", "390 px responsive layout and accessible direction-button activation"],
+    "finalLayout": {"engines": ["Chromium", "Windows WebKit"], "widths": [320, 390, 1440], "horizontalOverflow": false, "mobileControlOverlap": false},
+    "resilience": ["write failure retains live counters and allows backup", "WebGL-unavailable archive creation", "native context-loss fallback and reload recovery", "previous portfolio entry", "old puzzle and draft URLs"],
+    "independentViewer": {"variants": 6, "testedActions": ["walk and turn", "sit"], "testedAngles": ["front", "side", "back"]},
+    "shortPresentationSamples": {
+      "viewport": "1280x800",
+      "secondsEach": 5,
+      "otherOwnedBrowserScenes": "navigated to about:blank before each sample",
+      "chromium": {"meanFrameMs": 6.9434, "p95FrameMs": 7.1},
+      "windowsWebKit": {"meanFrameMs": 23.8857, "p95FrameMs": 30},
+      "limitation": "Short headless idle-scene samples on one Windows host. WebKit remains below the prior desktop45 target; these do not establish sustained game-play, real Safari, phone or thermal performance."
+    }
+  },
+  "evidenceOutsideSource": [
+    "outputs/pet-island-43-pet43.json",
+    "outputs/pet-island-43-petwk43.json",
+    "outputs/pet-island-43-petff43.json",
+    "outputs/pet-resilience-43-pet43.json",
+    "outputs/pet-final-layout-43-pet43.json",
+    "outputs/pet-final-layout-43-petwk43.json",
+    "outputs/pet-performance-43-pet43.json",
+    "outputs/pet-performance-43-petwk43.json",
+    "outputs/pet-studio-43-pet43.json",
+    "outputs/pet-legacy-links-43-pet43.json"
+  ],
+  "remaining": [
+    "Overall animal appearance and motion refinement from visual feedback",
+    "Real phone, Safari and sustained performance validation",
+    "Sites sign-in and server-owned records in D1",
+    "Confirmed migration of browser-local guest archives to a user account",
+    "Per-user social halls, invitation and visitor permissions",
+    "Friends, actual cross-user visits and synchronized multiplayer behavior"
+  ]
+}

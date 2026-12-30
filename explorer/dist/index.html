@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#d9edf1">
+  <title>宠物小岛 · 潮汐岛</title>
+  <meta name="description" content="创建一只属于你的小动物，在海风里的小岛散步、玩球，慢慢建立彼此的默契。">
+  <meta property="og:title" content="宠物小岛 · 潮汐岛">
+  <meta property="og:description" content="和小动物一起，把日子过成一座小岛。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://blue-isle-playtest-h7v9m2.xiaoluno.chatgpt.site/">
+  <link rel="canonical" href="https://blue-isle-playtest-h7v9m2.xiaoluno.chatgpt.site/">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <script>
+    const previousIslandQuery = new URLSearchParams(location.search);
+    if (previousIslandQuery.has('puzzle') || previousIslandQuery.has('content') || previousIslandQuery.has('hall') || previousIslandQuery.get('from') === 'hall') {
+      location.replace('./explore.html' + location.search + location.hash);
+    } else {
+      // Match the module URLs used by the island so their fetches can start together.
+      for (const url of [
+        './pet-life.mjs',
+        './pet-world.js?v=pet-display-quality',
+        './vendor/three.module.js',
+        './vendor/three.core.js',
+        './pet-coast.js?v=pet-cold-modules',
+        './pet-path.js?v=pet-cold-modules',
+        './distant-coast.js',
+        './shore-profile.mjs',
+      ]) {
+        const hint = document.createElement('link');
+        hint.rel = 'modulepreload';
+        hint.href = url;
+        if (url !== './pet-life.mjs') hint.fetchPriority = 'low';
+        document.head.append(hint);
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="./pet-island.css?v=local-backup-files">
+  <noscript><style>.pet-loading { display: none; }</style></noscript>
+  <script type="module" src="./pet-island.js?v=local-backup-files"></script>
+</head>
+<body>
+  <a class="skip-link" href="#pet-actions">跳到宠物互动</a>
+  <canvas id="pet-scene" tabindex="-1" aria-label="三维宠物小岛" aria-describedby="pet-controls-help"></canvas>
+  <div id="pet-loading" class="pet-loading">
+    <img src="./assets/pet-island-loading.webp" width="800" height="450" alt="" decoding="async" fetchpriority="low">
+    <p id="pet-load-status" role="status" tabindex="-1">正在加载三维小岛</p>
+  </div>
+  <div id="fetch-ball-marker" class="fetch-ball-marker" aria-hidden="true" hidden><span class="fetch-round-ball"></span></div>
+  <header class="island-header">
+    <a class="island-brand" href="./" aria-label="潮汐岛 宠物小岛首页"><svg class="brand-paw" width="36" height="36" viewBox="0 0 36 36" fill="currentColor" aria-hidden="true"><ellipse cx="7" cy="13" rx="4" ry="5" transform="rotate(-25 7 13)"/><ellipse cx="14" cy="7" rx="4" ry="5"/><ellipse cx="23" cy="8" rx="4" ry="5" transform="rotate(12 23 8)"/><ellipse cx="30" cy="15" rx="4" ry="5" transform="rotate(25 30 15)"/><path d="M8 27C8 21 14 16 18 16S29 23 28 28C27 34 21 30 18 30S8 34 8 27Z"/></svg><span><b>潮汐岛</b><small>和小动物一起生活的小岛</small></span></a>
+    <nav aria-label="小岛菜单">
+      <button type="button" data-open="home-dialog"><span aria-hidden="true">⌂</span> 我的小屋</button>
+      <button type="button" data-open="pet-dialog" id="edit-pet" hidden>编辑宠物</button>
+      <button type="button" data-open="help-dialog" class="help-button" aria-label="查看玩法说明">玩法</button>
+    </nav>
+  </header>
+  <main class="island-overlay">
+    <section class="island-intro journey-card" aria-labelledby="island-title">
+      <h1 id="island-title">宠物小岛</h1>
+      <p id="journey-step" aria-live="polite" tabindex="-1">可以先选一只小动物，给它起个名字。</p>
+      <div id="pet-cloud-entry" class="pet-cloud-entry" hidden>
+        <p id="pet-cloud-entry-summary">账号里有 <strong id="pet-cloud-entry-name"></strong></p>
+        <p id="pet-cloud-entry-status" role="status"></p>
+        <button type="button" id="pet-cloud-entry-restore" aria-describedby="pet-cloud-entry-summary pet-cloud-entry-status">恢复云端宠物</button>
+      </div>
+      <button type="button" id="journey-next" class="solid-button" data-stage="create" aria-describedby="journey-step">创建宠物</button>
+      <a id="pet-journey-login" class="journey-account" target="_top" hidden>登录后存到账号</a>
+      <button type="button" id="pet-journey-save" class="journey-account" hidden>保存到账号</button>
+      <nav class="island-destinations" aria-label="小岛去处">
+        <a id="pet-hall-entry" href="/hall">好友大厅</a>
+        <a href="./explore.html">作品与灵感</a>
+      </nav>
+    </section>
+    <section class="pet-profile" aria-label="我的小动物" hidden>
+      <span class="profile-symbol" id="pet-symbol" aria-hidden="true">猫</span>
+      <div><p id="pet-kind">好奇的小猫</p><h2 id="pet-name">雪团</h2><p id="pet-mood">正在听海风</p></div>
+    </section>
+  </main>
+  <div id="pet-reaction" class="pet-reaction" aria-hidden="true" hidden>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path class="pet-reaction-heart" d="M12 20C8 17.3 4 14.2 4 10.4a4.4 4.4 0 0 1 8-2.5 4.4 4.4 0 0 1 8 2.5c0 3.8-4 6.9-8 9.6Z"/>
+      <path class="pet-reaction-call" d="M5 13c0-1.1.9-2 2-2m-2 6a6 6 0 0 1 6-6m-6 10a10 10 0 0 1 10-10"/>
+      <circle class="pet-reaction-call" cx="6" cy="7" r="1" fill="currentColor"/>
+    </svg>
+    <span class="fetch-round-ball pet-reaction-ball"></span>
+  </div>
+  <section id="fetch-round" class="fetch-round" aria-label="玩球进度" tabindex="-1" hidden>
+    <span class="fetch-round-ball" aria-hidden="true"></span>
+    <p id="fetch-round-status" role="status"></p>
+    <button type="button" id="resume-fetch" class="solid-button" hidden>继续玩球</button>
+    <button type="button" id="cancel-fetch">结束这轮</button>
+  </section>
+  <section id="fetch-aim" class="fetch-round" aria-label="选择小球落点" hidden>
+    <p id="fetch-aim-status" role="status">点一块空地，选小球停下的位置。</p>
+    <button type="button" id="cancel-aim" aria-keyshortcuts="Escape">取消选点</button>
+  </section>
+  <div class="world-feedback" id="world-feedback" role="status" aria-live="polite"></div>
+  <div class="island-bottom">
+    <div class="controls-caption" id="pet-controls-help" hidden>
+      <p id="controls-move" hidden><b>散步</b><span>点草地，或按方向键 / WASD</span></p>
+      <p id="controls-look"><b>镜头</b><span>左右拖动旋转，近看可上下拖动</span></p>
+      <p id="controls-resume" hidden><b>继续</b><span>按 P 恢复操作</span></p>
+    </div>
+    <div class="pet-actions" id="pet-actions" role="group" aria-label="宠物互动">
+      <button type="button" data-action="call" disabled><span aria-hidden="true">⌁</span><b>过来呀</b></button>
+      <button type="button" data-action="pet" disabled><span aria-hidden="true">♡</span><b>摸摸头</b></button>
+      <button type="button" data-action="fetch" id="fetch-button" disabled><span aria-hidden="true">◉</span><b>玩球</b></button>
+      <button type="button" data-action="aim" id="aim-fetch" aria-controls="fetch-aim" aria-pressed="false" disabled><span aria-hidden="true">⊙</span><b>选落点</b></button>
+      <button type="button" data-action="sit" id="sit-button" aria-pressed="false" disabled><span aria-hidden="true">☾</span><b>歇一会儿</b></button>
+    </div>
+    <div class="view-controls" role="group" aria-label="观察视角">
+      <button type="button" data-view="island" aria-pressed="false" disabled>小岛</button><button type="button" data-view="follow" aria-pressed="true" disabled>跟随</button><button type="button" data-view="close" aria-pressed="false" disabled>近看</button>
+      <button type="button" id="pause-pet" aria-pressed="false" aria-label="暂停小岛" disabled>Ⅱ</button>
+    </div>
+  </div>
+  <div class="pet-dpad" role="group" aria-label="触屏移动小动物"><button type="button" data-direction="up" aria-label="向远处走" disabled>↑</button><button type="button" data-direction="left" aria-label="向左走" disabled>←</button><button type="button" data-direction="down" aria-label="向近处走" disabled>↓</button><button type="button" data-direction="right" aria-label="向右走" disabled>→</button></div>
+  <dialog id="pet-dialog" aria-labelledby="create-title">
+    <form id="pet-form">
+      <button type="button" data-close class="dialog-close" aria-label="关闭创建小动物">×</button>
+      <h2 id="create-title">认识你的小伙伴</h2><p class="dialog-description">给它一个名字，选一身毛色。</p>
+      <label for="pet-name-input">它叫什么？</label><input id="pet-name-input" name="name" maxlength="40" required autocomplete="off" autofocus>
+      <fieldset><legend>选择小动物</legend><div class="choice-row"><label><input type="radio" name="species" value="cat" checked><span>小猫<span class="choice-detail">轻巧，好奇</span></span></label><label><input type="radio" name="species" value="dog"><span>小狗<span class="choice-detail">亲近，活泼</span></span></label></div></fieldset>
+      <fieldset><legend>选择毛色</legend><div class="choice-row coats"><label><input type="radio" name="coat" value="frost" checked><span><i class="coat-frost"></i>冷白</span></label><label><input type="radio" name="coat" value="silver"><span><i class="coat-silver"></i>银灰</span></label><label><input type="radio" name="coat" value="slate"><span><i class="coat-slate"></i>岩蓝</span></label></div></fieldset>
+      <fieldset><legend>它的性格</legend><div class="choice-row"><label><input type="radio" name="personality" value="curious" checked><span>好奇<span class="choice-detail">步子轻快</span></span></label><label><input type="radio" name="personality" value="calm"><span>慢悠悠<span class="choice-detail">喜欢慢慢走</span></span></label></div></fieldset>
+      <p id="pet-form-error" role="alert" class="form-error"></p><button type="submit" class="solid-button wide-button">带它上岛</button>
+    </form>
+  </dialog>
+  <dialog id="home-dialog" aria-labelledby="home-title">
+    <button type="button" data-close class="dialog-close" aria-label="关闭我的小屋">×</button>
+    <p class="overline">属于你们的一角</p><h2 id="home-title">海风小屋</h2><p class="dialog-description">每一次陪伴，都在这里留下一点记录。</p>
+    <p id="storage-message" class="storage-message" role="status">此浏览器还没有宠物档案。</p>
+    <section class="pet-cloud" id="pet-cloud" aria-labelledby="pet-cloud-title">
+      <h3 id="pet-cloud-title" tabindex="-1">账号存档</h3>
+      <p id="pet-cloud-status" role="status">正在检查账号档案…</p>
+      <div id="pet-hall-handoff" class="pet-hall-handoff" aria-label="为大厅准备宠物" hidden>
+        <p id="pet-hall-handoff-hint"></p>
+        <div class="pet-cloud-controls">
+          <button type="button" id="pet-hall-create" hidden>创建宠物</button>
+        </div>
+      </div>
+      <div class="pet-cloud-controls">
+        <a id="pet-sign-in" href="/signin-with-chatgpt?return_to=%2Fpet-island%3Fpet-account%3D1" target="_top" hidden>登录或注册</a>
+        <button type="button" id="pet-cloud-save" hidden>保存到账号</button>
+        <button type="button" id="pet-cloud-restore" hidden>恢复云端宠物</button>
+        <button type="button" id="pet-cloud-draft" hidden>继续标签页草稿</button>
+        <button type="button" id="pet-cloud-guest" hidden>切回访客档案</button>
+        <button type="button" id="pet-cloud-refresh" hidden>检查云端</button>
+        <a id="pet-cloud-hall" href="/hall" hidden>我的大厅</a>
+        <a id="pet-sign-out" href="/signout-with-chatgpt?return_to=%2Fpet-island" target="_top" hidden>退出账号</a>
+      </div>
+      <section id="pet-cloud-conflict" class="pet-cloud-conflict" aria-labelledby="pet-cloud-conflict-title" hidden>
+        <h4 id="pet-cloud-conflict-title" tabindex="-1">档案对比</h4>
+        <table id="pet-cloud-compare" class="pet-archive-compare" aria-labelledby="pet-cloud-conflict-title">
+          <thead>
+            <tr><th scope="col">项目</th><th scope="col">当前档案</th><th scope="col">云端档案</th></tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+        <p id="pet-cloud-conflict-hint">可先点下方的「下载备份文件」保留当前档案。更新云端后，其他设备会读取新版本。</p>
+        <div class="pet-cloud-controls">
+          <button type="button" id="pet-cloud-use">使用云端档案</button>
+          <button type="button" id="pet-cloud-overwrite">用当前档案更新云端</button>
+        </div>
+        <div id="pet-cloud-restore-review" hidden>
+          <p id="pet-cloud-restore-warning">恢复云端会替换本机修改。要保留副本，请下载当前档案并确认文件已保存。</p>
+          <div class="pet-cloud-controls">
+            <button type="button" id="pet-cloud-keep-local" aria-describedby="pet-cloud-restore-warning">保留当前档案</button>
+            <div id="pet-cloud-review-backup"></div>
+            <button type="button" id="pet-cloud-discard-local" aria-describedby="pet-cloud-restore-warning">放弃本机修改，恢复云端</button>
+          </div>
+        </div>
+      </section>
+    </section>
+    <section class="pet-backup" aria-labelledby="pet-backup-title">
+      <h3 id="pet-backup-title">本地备份文件</h3>
+      <div class="backup-actions" id="pet-archive-actions">
+        <div id="pet-backup-downloads">
+          <button type="button" id="export-pet" aria-describedby="storage-message" disabled>下载备份文件</button>
+          <button type="button" id="confirm-pet-backup" aria-describedby="storage-message" hidden>已保存备份</button>
+        </div>
+        <button type="button" id="import-pet">导入备份文件</button><input type="file" accept="application/json,.json" id="pet-backup-file" hidden>
+        <a id="open-browser-guest" href="/pet-island" target="_blank" rel="noopener" hidden>在新标签页打开浏览器档案</a>
+      </div>
+      <p id="pet-import-status" class="storage-message" role="status"></p>
+    </section>
+    <details class="pet-cloud" id="guest-archive-conflict" hidden>
+      <summary id="guest-archive-title">对比两份访客档案</summary>
+      <p>上方的下载按钮会保存此标签页的档案。浏览器中的档案会在新标签页打开。</p>
+      <table class="pet-archive-compare" id="guest-archive-compare" aria-labelledby="guest-archive-title">
+        <thead><tr><th scope="col">项目</th><th scope="col">此标签页</th><th scope="col">浏览器档案</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </details>
+    <section class="pet-cloud" id="pet-import-check" aria-labelledby="pet-import-title" hidden>
+      <h3 id="pet-import-title" tabindex="-1">核对要导入的备份</h3>
+      <table class="pet-archive-compare" id="pet-import-compare" aria-labelledby="pet-import-title">
+        <thead><tr><th scope="col">项目</th><th scope="col">当前档案</th><th scope="col">备份档案</th></tr></thead>
+        <tbody></tbody>
+      </table>
+      <p id="pet-import-hint">确认后会替换当前档案。你可以先在上方下载当前档案。</p>
+      <div class="pet-cloud-controls">
+        <button type="button" id="pet-import-cancel">保留当前档案</button>
+        <button type="button" id="pet-import-confirm" aria-describedby="pet-import-hint">导入并替换</button>
+      </div>
+    </section>
+    <div class="home-statistics"><div><b id="home-pets">0</b><span>次摸摸头</span></div><div><b id="home-calls">0</b><span>次呼唤</span></div><div><b id="home-fetches">0</b><span>轮取球</span></div></div>
+    <form id="home-form"><label for="home-name-input">小屋的名字</label><div class="input-row"><input id="home-name-input" maxlength="60" required><button type="submit">保存</button></div></form>
+  </dialog>
+  <dialog id="help-dialog" aria-labelledby="help-title">
+    <button type="button" data-close class="dialog-close" aria-label="关闭玩法说明">×</button>
+    <p class="overline">一段轻松的陪伴</p><h2 id="help-title">从一只小动物开始。</h2>
+    <label class="pet-quality-setting" for="pet-display-quality">画质
+      <select id="pet-display-quality">
+        <option value="auto">自动</option>
+        <option value="smooth">流畅</option>
+      </select>
+    </label>
+    <ol class="help-list"><li><b>创建宠物</b><p>选择猫或狗、毛色和性格。</p></li><li><b>摸摸头或呼唤</b><p>点小动物可以抚摸，点草地可以散步。方向键和 WASD 按当前画面的方向移动。</p></li><li><b>玩球并保存</b><p>点「玩球」，或先用「选落点」选一块空地。等它把球带回来，再点「保存这一程」。点地上的球可以再玩一轮。</p></li><li><b>观察小岛</b><p>在任一视角中拖动画面可以转动镜头。按 P 暂停，Esc 关闭窗口。</p></li></ol>
+    <div class="help-links"><a href="./design/pet-island-current-plan.svg" target="_blank" rel="noopener">查看岛屿平面图 ↗</a><a href="./pet-studio.html">单独看看小动物与动作 ↗</a><a href="./read.html">作品与项目说明 ↗</a><a href="./privacy.html">本机数据说明 ↗</a></div>
+  </dialog>
+  <section id="pet-fallback" class="pet-fallback" hidden aria-labelledby="fallback-title"><h2 id="fallback-title">三维小岛暂时无法显示</h2><p>你可以继续创建宠物，或在我的小屋查看和备份档案。</p><button type="button" id="retry-pet" class="solid-button">重试进入小岛</button></section>
+  <noscript><section class="pet-fallback"><h2>宠物小岛需要启用 JavaScript</h2><p>你可以先浏览作品，或查看小岛平面布局。</p><a href="./read.html">阅读作品与介绍</a><a href="./design/pet-island-current-plan.svg">查看小岛平面图</a></section></noscript>
+</body>
+</html>

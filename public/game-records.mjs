@@ -1,0 +1,2 @@
+export function normalizeGameRecords(value){const result={};for(const [key,max]of [['hunt',43200],['memory',99999],['route',3]])if(Number.isFinite(value?.[key])&&value[key]>0&&value[key]<=max&&(key==='hunt'||Number.isInteger(value[key])))result[key]=value[key];return result;}
+export function bestRecords(...values){const result={};for(const value of values)for(const [key,score]of Object.entries(normalizeGameRecords(value)))result[key]=result[key]===undefined?score:key==='route'?Math.max(result[key],score):Math.min(result[key],score);return result;}

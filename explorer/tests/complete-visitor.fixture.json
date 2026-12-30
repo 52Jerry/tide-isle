@@ -1,0 +1,73 @@
+{
+  "format": "blue-isle-visitor-save",
+  "schemaVersion": 2,
+  "exportedAt": "2026-11-17T11:55:31.725Z",
+  "progress": {
+    "done": [
+      "about",
+      "work",
+      "note",
+      "rest",
+      "photo"
+    ],
+    "notes": [
+      {
+        "id": "blank",
+        "title": "每天留十分钟的空白",
+        "text": "看看窗外，散一会儿步。不安排任务，让思绪慢慢落下来。"
+      }
+    ],
+    "active": false
+  },
+  "journey": {
+    "schemaVersion": 1,
+    "contentVersion": 1,
+    "chapter": "coast-stamps",
+    "active": true,
+    "flags": [
+      "game:hunt",
+      "game:memory",
+      "game:route",
+      "about",
+      "work",
+      "note",
+      "rest",
+      "photo"
+    ],
+    "stamps": [
+      "about",
+      "work",
+      "garden",
+      "lighthouse",
+      "grove",
+      "observatory"
+    ],
+    "notes": [
+      {
+        "id": "blank",
+        "title": "每天留十分钟的空白",
+        "text": "看看窗外，散一会儿步。不安排任务，让思绪慢慢落下来。"
+      }
+    ],
+    "records": {
+      "hunt": 217.26450000001287,
+      "memory": 6,
+      "route": 3
+    },
+    "replay": null
+  },
+  "records": {
+    "hunt": 217.26450000001287,
+    "memory": 6,
+    "route": 3
+  },
+  "visited": [
+    "about",
+    "work",
+    "garden",
+    "lighthouse",
+    "grove",
+    "observatory"
+  ],
+  "quality": "lite"
+}

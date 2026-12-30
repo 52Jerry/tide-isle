@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>小动物独立预览 · 潮汐岛</title>
+  <link rel="icon" href="./favicon.svg"><link rel="stylesheet" href="./publication.css?v=assets-v4312">
+  <style>
+    .pet-stage { width:100%; height: min(60vh, 540px); border-radius:22px; background:#dfe9e5; display:block; }
+    .pet-studio-controls { display:flex; flex-wrap:wrap; gap:12px; align-items:center; margin:18px 0; }
+    .pet-studio-controls button, .pet-studio-controls select { padding:10px 15px; border:1px solid #b4c8c2; border-radius:12px; background:#f4f8f1; color:#284c59; font:inherit; cursor:pointer; }
+    .pet-studio-controls button[aria-pressed=true] { background:#466e7b; color:white; }
+    #studio-message { color:#466e7b; line-height:1.8; }
+  </style>
+  <script type="module" src="./pet-studio.js?v=pet-cold-modules"></script>
+</head>
+<body>
+  <header><a class="publication-brand" href="./"><b>潮汐岛</b><small>小动物独立预览</small></a><nav aria-label="预览导航"><a href="./">回到宠物小岛</a><a href="./design/pet-island-current-plan.svg">查看平面布局</a></nav></header>
+  <main><p class="eyebrow">从模型到小岛</p><h1>先认识这个小家伙。</h1><p class="lead">单独观察动物的正面、侧面和背面，再看看走路、停步和坐下。</p>
+    <div class="pet-studio-controls"><label for="studio-species">动物</label><select id="studio-species"><option value="cat">小猫</option><option value="dog">小狗</option></select><label for="studio-coat">毛色</label><select id="studio-coat"><option value="frost">冷白</option><option value="silver">银灰</option><option value="slate">岩蓝</option></select></div>
+    <canvas id="pet-studio-canvas" class="pet-stage" aria-label="独立动物模型"></canvas>
+    <div class="pet-studio-controls" role="group" aria-label="模型观察角度"><button data-angle="0" aria-pressed="true">正面</button><button data-angle="1.5707963268" aria-pressed="false">侧面</button><button data-angle="3.1415926536" aria-pressed="false">背面</button></div>
+    <div class="pet-studio-controls" role="group" aria-label="动物动作"><button data-pose="idle" aria-pressed="true">站立</button><button data-pose="walk" aria-pressed="false">走路与转身</button><button data-pose="sit" aria-pressed="false">坐下</button><button data-pose="pet" aria-pressed="false">摸摸头</button></div>
+    <p id="studio-message" role="status">模型准备中…</p>
+  </main>
+</body>
+</html>

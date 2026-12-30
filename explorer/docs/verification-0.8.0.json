@@ -1,0 +1,105 @@
+{
+  "release": "0.8.0",
+  "goalStatus": "active",
+  "testedAt": "2026-11-07",
+  "environment": "Windows Chrome; isolated contexts and emulated viewports. Short performance samples use one owned 3D page, not a dedicated benchmark host or physical phone.",
+  "automated": {
+    "tests": 53,
+    "passed": 53,
+    "addedAreas": [
+      "actual ankle matrices during lower/rise",
+      "knee clearance under seated lap fabric",
+      "cloth bind-pose restoration",
+      "greeting without planted foot rotation",
+      "reduced-motion endpoints",
+      "clear portrait camera around a wall",
+      "interior camera respects front-face-only room walls"
+    ]
+  },
+  "browserVerified": {
+    "benchApproachDirections": 4,
+    "benchResult": {
+      "x": 18.32,
+      "z": 2.8,
+      "phase": "seated"
+    },
+    "seatingContacts": {
+      "sampledFrames": 260,
+      "contacts": 126,
+      "maximumHorizontalError": 5.228217503372434e-08,
+      "maximumVerticalError": 0.00010010636352109081
+    },
+    "greeting": {
+      "sampledFrames": 70,
+      "maximumHorizontalFootDisplacement": 0
+    },
+    "mobileSizes": [
+      [
+        390,
+        844
+      ],
+      [
+        320,
+        568
+      ],
+      [
+        844,
+        390
+      ]
+    ],
+    "interactionDock": {
+      "overlapWithCameraToolbar": false,
+      "overlapWithDirections": false,
+      "horizontalOverflow": false,
+      "smallestButtonHeight": 44
+    },
+    "settingsReset": {
+      "x": -4.2,
+      "z": 7.05,
+      "focus": "scene"
+    },
+    "normalAndReducedMotion": [
+      "seated and standing flow",
+      "postcard download",
+      "walking after standing",
+      "WebGL interruption and recovery"
+    ],
+    "lighthouseStudioFraming": 0.871,
+    "uncaughtPageErrors": 0
+  },
+  "developmentFrameSamples": {
+    "viewport": [
+      1280,
+      800
+    ],
+    "framesPerMode": 129,
+    "standard": {
+      "medianMs": 20.8,
+      "p95Ms": 27.9
+    },
+    "lite": {
+      "medianMs": 13.9,
+      "p95Ms": 20.9
+    },
+    "notEvidenceOf": [
+      "long-run stable FPS",
+      "physical phone performance"
+    ]
+  },
+  "deliveryChecks": {
+    "staticFiles": 121,
+    "conservativeScenePayloadMiB": 3.53,
+    "budgetMiB": 5,
+    "generatedContent": "matches source",
+    "syntaxAndLinks": "passed"
+  },
+  "nativePublicationEvidence": "outside checkout: outputs/release-0.8.0.json",
+  "remaining": [
+    "scene material and vegetation consistency",
+    "longer routes and complete motion views",
+    "real target devices and Safari/Firefox",
+    "native zoom and assistive technology",
+    "remaining game/editor accessibility",
+    "character commercial rights"
+  ]
+}

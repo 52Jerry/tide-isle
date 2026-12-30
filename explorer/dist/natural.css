@@ -1,0 +1,7 @@
+#world::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,#eff4e9f0 0%,#eff4e9d1 19%,#eff4e930 32%,transparent 43%)}
+body[data-camera-view="first"] #world::after,body[data-camera-view="third"] #world::after{display:none}
+.keyboard-hint,.coordinates,.footer-note{color:#355b6b}.keyboard-hint small{color:#466575}
+.discovery,.reset-button,#camera-toolbar,.topbar nav{background:#f8fbf2e8;box-shadow:0 4px 24px #152b3312}
+@media(max-width:700px){#world::after{background:linear-gradient(180deg,#eef5e8e8,#eef5e880 27%,transparent 52%)}.footer-note{background:#f8fbf2d9;border-radius:5px;padding:1px 6px}}
+
+body[data-camera-view="first"] .brand,body[data-camera-view="third"] .brand{background:#f8fbf2e8;border:1px solid #ffffffa0;border-radius:12px;padding:7px 11px;box-shadow:0 3px 16px #122f4418;backdrop-filter:blur(10px)}

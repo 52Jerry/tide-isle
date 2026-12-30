@@ -1,0 +1,22 @@
+{
+  "name": "tide-isle-explorer",
+  "version": "0.43.12",
+  "private": true,
+  "type": "module",
+  "description": "Pet island with animal creation, natural movement and companion mini-games",
+  "scripts": {
+    "dev": "python -m http.server 8766 --bind 127.0.0.1 --directory dist",
+    "test": "node --test tests/*.test.mjs",
+    "check": "node scripts/check-site.mjs",
+    "content:build": "node scripts/generate-content.mjs",
+    "content:import": "node scripts/import-content.mjs",
+    "content:check": "node scripts/generate-content.mjs --check",
+    "build": "node scripts/generate-content.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

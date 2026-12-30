@@ -1,0 +1,28 @@
+{
+  "release": "0.43.2",
+  "baseline": "0.43.1 / a75905a63d2630ff105c81ad398f454fa9b6b69d",
+  "scope": "Original character stop/restart/reversal continuity and outsole support sampling",
+  "changes": [
+    "Rephase walking around the actual supporting foot; an interrupted lifted foot retains its height and completes a smooth descent",
+    "Scale short initial steps to the available swing distance rather than raising them to a full-stride height",
+    "Share the visible outsole Bezier outline with its support sampler, including asymmetric heel coverage",
+    "Retain existing original character, static hosting, browser saves, game rules, and previous shadow/slow-turn fixes"
+  ],
+  "verification": {
+    "unitTestsPassed": 256,
+    "newRegressionTests": ["252 actual-control stop/restart sequences at 30/60/144 Hz, forward and reverse", "actual ankle matrices and body-height continuity at 60/144 Hz", "all visible outsole vertices at a curved inner-road edge"],
+    "controlProbe": "Task outputs/resume-baseline.json and resume-final.json; 112/252 cases above 2 scene-units/s before, zero after; worst planned downward velocity 10.4457 to 1.2165 scene-units/s",
+    "renderedComparison": "Task outputs/resume-browser-0432.json; identical original character and 144 Hz input; worst actual ankle downward velocity 10.4457 to 1.2078 scene-units/s; continuous support below 1e-5 scene units",
+    "visibleSoleGeometry": "Task outputs/shoe-geometry-0.43.2.json proves positions, normals and UV buffers byte-identical to 0.43.1",
+    "officialBuild": "passed",
+    "syntaxLinksAndBudget": "passed",
+    "staticFiles": 148,
+    "scenePayloadMiB": 4.58,
+    "budgetMiB": 5,
+    "localIntegration": "Task outputs/release-0432-local-browser.json; 12 checks passed"
+  },
+  "tradeoffs": "New support sampling uses 51 outline/interior points instead of 29 approximate points when a contact is recomputed. Existing idle and planted-contact caching remains. This is not an FPS improvement claim.",
+  "releaseEvidence": "Task outputs/release-0.43.2.json records the exact source, archive, native saved version, deployment and public verification",
+  "limits": "Finite samples do not prove every pose, terrain vertex, browser or actual device. Scene units are not a calibrated physical measurement. Whole naturalness, accessibility and commercial acceptance remain incomplete.",
+  "overallGoalComplete": false
+}

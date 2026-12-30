@@ -1,0 +1,739 @@
+{
+  "release": "0.23.0",
+  "goalStatus": "active",
+  "testedAt": "2026-11-08",
+  "timezone": "Asia/Shanghai",
+  "automated": {
+    "tests": 145,
+    "passed": 145,
+    "added": 10,
+    "buildArtifacts": 20,
+    "staticFiles": 123,
+    "sceneMiB": 4.41,
+    "sceneBudgetMiB": 5
+  },
+  "changes": [
+    "Actual ankle reach determines support height;torso anticipates landing ground and moves in world height.",
+    "Shoe footprint support plane with bounded30-degree tilt;planted terrain samples cached.",
+    "Swing yaw transfers continuously;landing retains swing endpoint.",
+    "Continuous cross-path shoulders replace hard terrain cutoffs.",
+    "Walk height interpolates the exact renderedFloat32 terrain triangles.",
+    "Fixed seat contacts hand height to the walking planner;world no longer resets it at exit.",
+    "Lowering waits for actual settled feet/hip through isSettled."
+  ],
+  "terrain": {
+    "vertices": 9177,
+    "triangles": 17920,
+    "triangleCountIncreased": false,
+    "rayChecks": 283,
+    "maxHeightErrorBelow": 0.000001,
+    "insideQueriesUseMeshNotSourceFallback": true,
+    "cachedCpuBytes": 291060
+  },
+  "character": {
+    "fullTriangles": 190644,
+    "meshCount": 115,
+    "designAndPalettePreserved": true,
+    "newImageAssets": false
+  },
+  "motion": {
+    "paths": 6,
+    "frames": 4806,
+    "plantedContacts": 5572,
+    "dt": 0.016666666666666666,
+    "candidate": [
+      {
+        "name": "forward",
+        "frames": 601,
+        "plantedSamples": 696,
+        "maxAnkleTargetError": 8.95090418262362e-16,
+        "maxPlantedSlide": 1.790180836524724e-15,
+        "minSoleClearance": 0.0028047939506303243,
+        "maxClosestSoleGap": 0.003374489086633181,
+        "minHip": 0.6780956026182139,
+        "maxHip": 1.0195880551691603,
+        "maxYawStep": 0,
+        "maxWorldHipStep": 0.016666666666666607,
+        "maxWorldHeadStep": 0.01660023951456724,
+        "minAirSoleClearance": 0.0029999990761278017
+      },
+      {
+        "name": "backward",
+        "frames": 601,
+        "plantedSamples": 696,
+        "maxAnkleTargetError": 9.159339953157541e-16,
+        "maxPlantedSlide": 9.945640348601413e-16,
+        "minSoleClearance": -0.003020091874866293,
+        "maxClosestSoleGap": 0.0029999990761280793,
+        "minHip": 0.8927436652858949,
+        "maxHip": 1.0198,
+        "maxYawStep": 0,
+        "maxWorldHipStep": 0.016666666666666607,
+        "maxWorldHeadStep": 0.016956408002263057,
+        "minAirSoleClearance": 0.002999999076127746
+      },
+      {
+        "name": "grass-circle",
+        "frames": 601,
+        "plantedSamples": 700,
+        "maxAnkleTargetError": 2.5219419200973697e-15,
+        "maxPlantedSlide": 3.978256139440565e-15,
+        "minSoleClearance": 0.0019176191620480232,
+        "maxClosestSoleGap": 0.0032325063170778323,
+        "minHip": 0.7855553052164911,
+        "maxHip": 1.005482648335816,
+        "maxYawStep": 0.04975892956147687,
+        "maxWorldHipStep": 0.01666666666666683,
+        "maxWorldHeadStep": 0.017277594868855495,
+        "minAirSoleClearance": 0.002895180897916849
+      },
+      {
+        "name": "stationary-turn",
+        "frames": 601,
+        "plantedSamples": 644,
+        "maxAnkleTargetError": 2.0137621733714643e-15,
+        "maxPlantedSlide": 3.972054645195637e-15,
+        "minSoleClearance": 0.0005098514782653218,
+        "maxClosestSoleGap": 0.00346938491488491,
+        "minHip": 0.9747601051572357,
+        "maxHip": 1.02,
+        "maxYawStep": 0.10670583242897534,
+        "maxWorldHipStep": 0.016666666666666607,
+        "maxWorldHeadStep": 0.01674828168037701,
+        "minAirSoleClearance": 0.004269665900413777
+      },
+      {
+        "name": "path-edge",
+        "frames": 601,
+        "plantedSamples": 718,
+        "maxAnkleTargetError": 1.9984014443252818e-15,
+        "maxPlantedSlide": 1.9984014443252818e-15,
+        "minSoleClearance": 0.00004316824919159412,
+        "maxClosestSoleGap": 0.0031228202553206796,
+        "minHip": 0.7779659095062421,
+        "maxHip": 1.02,
+        "maxYawStep": 0,
+        "maxWorldHipStep": 0.01666666666666683,
+        "maxWorldHeadStep": 0.017113238146257093,
+        "minAirSoleClearance": 0.003122820255320513
+      },
+      {
+        "name": "vehicle-start-stop-reverse-turn",
+        "frames": 1801,
+        "plantedSamples": 2118,
+        "maxAnkleTargetError": 2.5146000066436358e-15,
+        "maxPlantedSlide": 3.6771686055379495e-15,
+        "minSoleClearance": -0.004139946561537489,
+        "maxClosestSoleGap": 0.0050568082374784495,
+        "minHip": 0.7112373087846386,
+        "maxHip": 1.02,
+        "maxYawStep": 0.1278665033431459,
+        "maxWorldHipStep": 0.024402059432018897,
+        "maxWorldHeadStep": 0.024178795357949312,
+        "minAirSoleClearance": 0.0006860835470298143
+      }
+    ],
+    "baseline": [
+      {
+        "name": "forward",
+        "frames": 601,
+        "plantedSamples": 696,
+        "maxAnkleTargetError": 0.09356886335248206,
+        "maxPlantedSlide": 0.013609513639751429,
+        "minSoleClearance": -0.09536193574324192,
+        "maxClosestSoleGap": 0.002999999076128246,
+        "minHip": 0.88,
+        "maxHip": 1.035,
+        "maxYawStep": 0,
+        "maxWorldHipStep": 0.1646012767409064,
+        "maxWorldHeadStep": 0.07155049741221298
+      },
+      {
+        "name": "backward",
+        "frames": 601,
+        "plantedSamples": 696,
+        "maxAnkleTargetError": 8.95090418262362e-16,
+        "maxPlantedSlide": 9.155133597044475e-16,
+        "minSoleClearance": -0.05379443070753148,
+        "maxClosestSoleGap": 0.002999999076128246,
+        "minHip": 0.8940007624274671,
+        "maxHip": 1.035,
+        "maxYawStep": 0,
+        "maxWorldHipStep": 0.13835703085822582,
+        "maxWorldHeadStep": 0.0565956903819651
+      },
+      {
+        "name": "grass-circle",
+        "frames": 601,
+        "plantedSamples": 700,
+        "maxAnkleTargetError": 0.04815669986572812,
+        "maxPlantedSlide": 0.016492869249444028,
+        "minSoleClearance": -0.05127801686602562,
+        "maxClosestSoleGap": 0,
+        "minHip": 0.88,
+        "maxHip": 1.035,
+        "maxYawStep": 0.3066666666666677,
+        "maxWorldHipStep": 0.1576085144776036,
+        "maxWorldHeadStep": 0.0666994385583286
+      },
+      {
+        "name": "stationary-turn",
+        "frames": 601,
+        "plantedSamples": 644,
+        "maxAnkleTargetError": 0.04134070922188342,
+        "maxPlantedSlide": 0.04134070922188331,
+        "minSoleClearance": -0.05003505936657837,
+        "maxClosestSoleGap": 0.028941983383121705,
+        "minHip": 0.9678438459045203,
+        "maxHip": 1.035,
+        "maxYawStep": 0.9800000000000004,
+        "maxWorldHipStep": 0.0578906883000021,
+        "maxWorldHeadStep": 0.023015596312364384
+      },
+      {
+        "name": "path-edge",
+        "frames": 601,
+        "plantedSamples": 718,
+        "maxAnkleTargetError": 0.059976262629814335,
+        "maxPlantedSlide": 0.014101269128619552,
+        "minSoleClearance": -0.05522326976676367,
+        "maxClosestSoleGap": 0.0029999990761281903,
+        "minHip": 0.88,
+        "maxHip": 1.035,
+        "maxYawStep": 0,
+        "maxWorldHipStep": 0.16058808169094596,
+        "maxWorldHeadStep": 0.06815129438879364
+      },
+      {
+        "name": "vehicle-start-stop-reverse-turn",
+        "frames": 1801,
+        "plantedSamples": 2118,
+        "maxAnkleTargetError": 0.2401301148068679,
+        "maxPlantedSlide": 0.17798001886544962,
+        "minSoleClearance": -0.20154031692268803,
+        "maxClosestSoleGap": 0.04640001208773947,
+        "minHip": 0.88,
+        "maxHip": 1.035,
+        "maxYawStep": 0.735000000000003,
+        "maxWorldHipStep": 0.18458294762701044,
+        "maxWorldHeadStep": 0.2474373263552101
+      }
+    ],
+    "method": "ActualThree bone matrices and sampled sole vertices;five10s trajectories plus30s actual vehicle control sequence,using each version's walk height. Invalid early mixed-direction exploratory input excluded.",
+    "limits": "Finite paths and sampled sole points,not every terrain point,vertex or input mode. Final ordinary-walk calculations unchanged by later seat-only integration patches.",
+    "evidence": [
+      "Task outputs/motion-final-0.23.0.json",
+      "Task outputs/motion-valid-baseline-temporal-0.23.0.json"
+    ]
+  },
+  "visual": {
+    "files": 40,
+    "size": [
+      640,
+      800
+    ],
+    "poses": [
+      "flat-walk",
+      "slope-walk",
+      "turn",
+      "vehicle-edge",
+      "sit"
+    ],
+    "views": [
+      "quarter",
+      "side",
+      "back",
+      "feet"
+    ],
+    "scope": "Independent model scenes reconstruct local ground from each version's walk height. Selected close views manually reviewed;not exact same-frame main-world pixel comparison or full art acceptance.",
+    "evidence": "Task outputs/motion-views-rendered-final-0.23.0.json",
+    "images": "Task output/playwright/motion23-final-*.png"
+  },
+  "seatRegression": {
+    "initialFirefoxNormalHeadStep": 0.07269220237741747,
+    "coldTraceHeadStep": 0.0726436032407145,
+    "cause": "World exit resetMotion cleared the model's fixed-contact height handoff. Removed duplicate reset;model owns handoff. Added readiness feedback beforelowering.",
+    "fixedTraceHeadStep": 0.024825051924043606,
+    "browserGateUnchanged": true,
+    "normalHeadStepGate": 0.045,
+    "normalHeadStepMaximum": 0.03230971447083553,
+    "reducedMode": "Existing instant sit/stand endpoints retained;not subject to animated head-step gate.",
+    "failureEvidence": [
+      "Task outputs/seat-grounding-final-firefox-0.23.0.json",
+      "Task outputs/seat-grounding-coldtrace-firefox-0.23.0.json"
+    ],
+    "fixedTraceEvidence": "Task outputs/seat-grounding-fixedtrace-firefox-0.23.0.json"
+  },
+  "browser": {
+    "engines": [
+      {
+        "engine": "chromium",
+        "version": "156.0.8078.80",
+        "cases": [
+          {
+            "config": {
+              "width": 1280,
+              "reduced": false
+            },
+            "contacts": {
+              "maximumHeadStep": 0.02749849956113337,
+              "samples": 264,
+              "horizontal": 1.2242768576697927e-8,
+              "vertical": 0.00010000584409552982
+            },
+            "capture": {
+              "size": 1769124,
+              "type": "image/png"
+            },
+            "walkingDistance": 0.9419607900000031,
+            "old": {
+              "lost": true,
+              "memory": {
+                "geometries": 0,
+                "textures": 0
+              }
+            },
+            "assets": {
+              "transport": "scene-pack-v1",
+              "packRequests": 1,
+              "complete": 23,
+              "total": 23,
+              "failed": 0,
+              "prefetch": {
+                "phase": "ready",
+                "startedMs": 6792,
+                "finishedMs": 6807,
+                "durationMs": 15,
+                "bytes": 1329397,
+                "claimed": true
+              }
+            },
+            "errors": []
+          },
+          {
+            "config": {
+              "width": 320,
+              "reduced": false
+            },
+            "contacts": {
+              "maximumHeadStep": 0.02202038368252257,
+              "samples": 550,
+              "horizontal": 6.165096877452925e-8,
+              "vertical": 0.00010014777672018305
+            },
+            "capture": {
+              "size": 272907,
+              "type": "image/png"
+            },
+            "walkingDistance": 0.921165524999985,
+            "old": {
+              "lost": true,
+              "memory": {
+                "geometries": 0,
+                "textures": 0
+              }
+            },
+            "assets": {
+              "transport": "scene-pack-v1",
+              "packRequests": 1,
+              "complete": 23,
+              "total": 23,
+              "failed": 0,
+              "prefetch": {
+                "phase": "ready",
+                "startedMs": 6407,
+                "finishedMs": 6420,
+                "durationMs": 13,
+                "bytes": 1329397,
+                "claimed": true
+              }
+            },
+            "errors": []
+          },
+          {
+            "config": {
+              "width": 320,
+              "reduced": true
+            },
+            "contacts": {
+              "maximumHeadStep": 0.35999999999999943,
+              "samples": 152,
+              "horizontal": 0,
+              "vertical": 0
+            },
+            "capture": {
+              "size": 272994,
+              "type": "image/png"
+            },
+            "walkingDistance": 0.933403859999963,
+            "old": {
+              "lost": true,
+              "memory": {
+                "geometries": 0,
+                "textures": 0
+              }
+            },
+            "assets": {
+              "transport": "scene-pack-v1",
+              "packRequests": 1,
+              "complete": 23,
+              "total": 23,
+              "failed": 0,
+              "prefetch": {
+                "phase": "ready",
+                "startedMs": 2742,
+                "finishedMs": 2758,
+                "durationMs": 16,
+                "bytes": 1329397,
+                "claimed": true
+              }
+            },
+            "errors": []
+          }
+        ]
+      },
+      {
+        "engine": "firefox",
+        "version": "158.0",
+        "cases": [
+          {
+            "config": {
+              "width": 1280,
+              "reduced": false
+            },
+            "contacts": {
+              "maximumHeadStep": 0.028116650290250345,
+              "samples": 194,
+              "horizontal": 1.1218343587415802e-8,
+              "vertical": 0.0001000049070890574
+            },
+            "capture": {
+              "size": 1411531,
+              "type": "image/png"
+            },
+            "walkingDistance": 0.9422717183999865,
+            "old": {
+              "lost": true,
+              "memory": {
+                "geometries": 0,
+                "textures": 0
+              }
+            },
+            "assets": {
+              "transport": "scene-pack-v1",
+              "packRequests": 1,
+              "complete": 23,
+              "total": 23,
+              "failed": 0,
+              "prefetch": {
+                "phase": "ready",
+                "startedMs": 16207,
+                "finishedMs": 16215,
+                "durationMs": 8,
+                "bytes": 1329397,
+                "claimed": true
+              }
+            },
+            "errors": []
+          },
+          {
+            "config": {
+              "width": 320,
+              "reduced": false
+            },
+            "contacts": {
+              "maximumHeadStep": 0.014114609823918212,
+              "samples": 324,
+              "horizontal": 6.145602071683243e-8,
+              "vertical": 0.00010014684634918058
+            },
+            "capture": {
+              "size": 233235,
+              "type": "image/png"
+            },
+            "walkingDistance": 0.9349455156058255,
+            "old": {
+              "lost": true,
+              "memory": {
+                "geometries": 0,
+                "textures": 0
+              }
+            },
+            "assets": {
+              "transport": "scene-pack-v1",
+              "packRequests": 1,
+              "complete": 23,
+              "total": 23,
+              "failed": 0,
+              "prefetch": {
+                "phase": "ready",
+                "startedMs": 10274,
+                "finishedMs": 10284,
+                "durationMs": 10,
+                "bytes": 1329397,
+                "claimed": true
+              }
+            },
+            "errors": []
+          },
+          {
+            "config": {
+              "width": 320,
+              "reduced": true
+            },
+            "contacts": {
+              "maximumHeadStep": 0.35999999999999943,
+              "samples": 82,
+              "horizontal": 0,
+              "vertical": 0
+            },
+            "capture": {
+              "size": 233037,
+              "type": "image/png"
+            },
+            "walkingDistance": 0.9383217479999892,
+            "old": {
+              "lost": true,
+              "memory": {
+                "geometries": 0,
+                "textures": 0
+              }
+            },
+            "assets": {
+              "transport": "scene-pack-v1",
+              "packRequests": 1,
+              "complete": 23,
+              "total": 23,
+              "failed": 0,
+              "prefetch": {
+                "phase": "ready",
+                "startedMs": 6789,
+                "finishedMs": 6800,
+                "durationMs": 11,
+                "bytes": 1329397,
+                "claimed": true
+              }
+            },
+            "errors": []
+          }
+        ]
+      },
+      {
+        "engine": "webkit",
+        "version": "27.2",
+        "cases": [
+          {
+            "config": {
+              "width": 1280,
+              "reduced": false
+            },
+            "contacts": {
+              "maximumHeadStep": 0.03230971447083553,
+              "samples": 136,
+              "horizontal": 0,
+              "vertical": 0.00009999999999998899
+            },
+            "capture": {
+              "size": 1317215,
+              "type": "image/png"
+            },
+            "walkingDistance": 0.9557549999999928,
+            "old": {
+              "lost": true,
+              "memory": {
+                "geometries": 0,
+                "textures": 0
+              }
+            },
+            "assets": {
+              "transport": "scene-pack-v1",
+              "packRequests": 1,
+              "complete": 23,
+              "total": 23,
+              "failed": 0,
+              "prefetch": {
+                "phase": "ready",
+                "startedMs": 10532,
+                "finishedMs": 10541,
+                "durationMs": 9,
+                "bytes": 1329397,
+                "claimed": true
+              }
+            },
+            "errors": []
+          },
+          {
+            "config": {
+              "width": 320,
+              "reduced": false
+            },
+            "contacts": {
+              "maximumHeadStep": 0.030774833553498304,
+              "samples": 166,
+              "horizontal": 1.9105282689224623e-8,
+              "vertical": 0.00010001422958538786
+            },
+            "capture": {
+              "size": 210922,
+              "type": "image/png"
+            },
+            "walkingDistance": 0.9506340000000044,
+            "old": {
+              "lost": true,
+              "memory": {
+                "geometries": 0,
+                "textures": 0
+              }
+            },
+            "assets": {
+              "transport": "scene-pack-v1",
+              "packRequests": 1,
+              "complete": 23,
+              "total": 23,
+              "failed": 0,
+              "prefetch": {
+                "phase": "ready",
+                "startedMs": 9542,
+                "finishedMs": 9564,
+                "durationMs": 22,
+                "bytes": 1329397,
+                "claimed": true
+              }
+            },
+            "errors": []
+          },
+          {
+            "config": {
+              "width": 320,
+              "reduced": true
+            },
+            "contacts": {
+              "maximumHeadStep": 0.35999999999999943,
+              "samples": 78,
+              "horizontal": 0,
+              "vertical": 0
+            },
+            "capture": {
+              "size": 210865,
+              "type": "image/png"
+            },
+            "walkingDistance": 0.9602865000000058,
+            "old": {
+              "lost": true,
+              "memory": {
+                "geometries": 0,
+                "textures": 0
+              }
+            },
+            "assets": {
+              "transport": "scene-pack-v1",
+              "packRequests": 1,
+              "complete": 23,
+              "total": 23,
+              "failed": 0,
+              "prefetch": {
+                "phase": "ready",
+                "startedMs": 5785,
+                "finishedMs": 5794,
+                "durationMs": 9,
+                "bytes": 1329397,
+                "claimed": true
+              }
+            },
+            "errors": []
+          }
+        ]
+      }
+    ],
+    "coverage": [
+      "Desktop1280 normal",
+      "320x568 normal",
+      "320x568 reduced motion",
+      "Real seat/rise interaction and postcard",
+      "Walk after rising",
+      "ActualWebGLloss,oldgeometry0/textures0,retry23complete0failed"
+    ],
+    "firefoxVerifiedInNewProcess": true,
+    "physicalPhonesTested": false,
+    "trueSafariTested": false,
+    "evidence": [
+      "Task outputs/seat-grounding-verified-chromium-0.23.0.json",
+      "Task outputs/seat-grounding-verified-firefox-0.23.0.json",
+      "Task outputs/seat-grounding-verified-webkit-0.23.0.json"
+    ]
+  },
+  "nativeRoute": {
+    "seconds": 90.043,
+    "reached": [
+      "grove",
+      "about",
+      "observatory",
+      "work",
+      "lighthouse",
+      "garden",
+      "coast-approach"
+    ],
+    "p95Ms": [
+      21,
+      20.89999999999418,
+      20.89999999999418,
+      20.80000000000291,
+      20.90000000000873
+    ],
+    "quality": {
+      "requested": "auto",
+      "effective": "lite",
+      "framesSampled": 120,
+      "activeFrames": 6288,
+      "activeSeconds": 90.95,
+      "longFrames50ms": 2,
+      "longFrames100ms": 0,
+      "maxFrameMs": 83.3,
+      "frameMedianMs": 14,
+      "frameP95Ms": 20.9,
+      "adaptation": {
+        "reason": "frame-budget",
+        "sampleKind": "representative",
+        "sampleFrames": 56,
+        "sampleSeconds": 1.28,
+        "missedBudgetFraction": 0.446,
+        "changedAtSeconds": 1.78
+      }
+    },
+    "shaderLinks": {
+      "all": 105,
+      "afterReady": 0
+    },
+    "programQueries": {
+      "all": 105,
+      "afterReady": 0,
+      "msAfterReady": 0
+    },
+    "errors": [],
+    "scope": "Completed with rendered terrain height before final seat-only integration patch;walking path unchanged. Syntax checks may have overlapped initial startup;not an isolated A/B speed benchmark.",
+    "evidence": "Task outputs/route-native-final-0.23.0.json"
+  },
+  "rollback": {
+    "versionId": "appgprj_6aec4339cda88191909d701e46aa8039~appgver_ec1391eacca4819182e6671217e837d3",
+    "versionNumber": 46,
+    "commit": "39278e95953410b72e1473ae01933a83c74b9aa7",
+    "archive": {
+      "archive_format": "tar",
+      "sediment_file_id": "file_00000000a12081f49c1b64fee4956bc1",
+      "content_hash": "sha256:5a08e11925bf48e0a11828a554e12443fd44465c07a1c242ade49d9ceaf5c99b",
+      "size_bytes": 4874240,
+      "file_count": 122
+    },
+    "readBackVerified": true,
+    "rollbackExecutedThisTurn": false,
+    "noSaveFormatChange": true
+  },
+  "remaining": [
+    "Fullart/motion/control-mode acceptance and actual target devices.",
+    "Stable45desktop/30targetphone and cold-driver/long-duration resources.",
+    "Fullaccessibility and allgame states.",
+    "Characterreference commercialrights and final content.",
+    "Earlier0.21WebKitwhole-packmissing startup timeout remains unexplained."
+  ],
+  "publication": "Exact source/archive/saved version/terminal deployment,public checks and independent customer package recorded in Task outputs/release-0.23.0.json after publication."
+}

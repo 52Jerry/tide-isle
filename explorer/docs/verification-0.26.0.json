@@ -1,0 +1,447 @@
+{
+  "release": "0.26.0",
+  "goalStatus": "active",
+  "testedAt": "2026-11-08",
+  "timezone": "Asia/Shanghai",
+  "sourceBase": "e9436e45c88121ec7e0dce54ec59070ee80fec4a",
+  "automated": {
+    "tests": 156,
+    "passed": 156,
+    "added": 8,
+    "buildArtifacts": 20,
+    "staticFiles": 126,
+    "sceneMiB": 4.44,
+    "budgetMiB": 5
+  },
+  "changes": [
+    "Visible shader preparation announcements with1s heartbeat and3.5s receiver leases.",
+    "An already-ready idle island cooperatively pauses drawing while a foreign same-partition preparation is active.",
+    "Input,pointer gestures,movement,seat transitions,hunt,greeting,dirty frames and captures take priority;2s interaction grace.",
+    "Blur/focus clearing now clears camera pointers and gestures as well as movement input.",
+    "Announcements settle in async finally on completion,abort/error;observers close on scene disposal."
+  ],
+  "startupProfiles": [
+    {
+      "engine": "chromium",
+      "version": "156.0.8078.80",
+      "scope": "Two fresh contexts per engine,each with two sequentially opened visible updated pages.Manual standard quality,no menu pausing of the first page during second startup.Browser process reused.",
+      "runs": [
+        {
+          "pages": [
+            {
+              "index": 0,
+              "runtime": "ready",
+              "quality": "standard",
+              "elapsedMs": 1505,
+              "assets": {
+                "complete": 23,
+                "total": 23,
+                "failed": 0
+              }
+            },
+            {
+              "index": 1,
+              "runtime": "ready",
+              "quality": "standard",
+              "elapsedMs": 2257,
+              "assets": {
+                "complete": 23,
+                "total": 23,
+                "failed": 0
+              }
+            }
+          ],
+          "firstPagePreparation": {
+            "durationMs": 560.2,
+            "programs": 94,
+            "parallelCompilation": true,
+            "reflectedPrograms": 94,
+            "reflectionMs": 24.4
+          },
+          "cooperation": {
+            "supported": true,
+            "foreignPreparations": 0,
+            "yielding": false,
+            "skippedRenderCallbacks": 0
+          }
+        },
+        {
+          "pages": [
+            {
+              "index": 0,
+              "runtime": "ready",
+              "quality": "standard",
+              "elapsedMs": 1498,
+              "assets": {
+                "complete": 23,
+                "total": 23,
+                "failed": 0
+              }
+            },
+            {
+              "index": 1,
+              "runtime": "ready",
+              "quality": "standard",
+              "elapsedMs": 1525,
+              "assets": {
+                "complete": 23,
+                "total": 23,
+                "failed": 0
+              }
+            }
+          ],
+          "firstPagePreparation": {
+            "durationMs": 537.6,
+            "programs": 94,
+            "parallelCompilation": true,
+            "reflectedPrograms": 94,
+            "reflectionMs": 23.3
+          },
+          "cooperation": {
+            "supported": true,
+            "foreignPreparations": 0,
+            "yielding": false,
+            "skippedRenderCallbacks": 0
+          }
+        }
+      ]
+    },
+    {
+      "engine": "webkit",
+      "version": "27.2",
+      "scope": "Two fresh contexts per engine,each with two sequentially opened visible updated pages.Manual standard quality,no menu pausing of the first page during second startup.Browser process reused.",
+      "runs": [
+        {
+          "pages": [
+            {
+              "index": 0,
+              "runtime": "ready",
+              "quality": "standard",
+              "elapsedMs": 5402,
+              "assets": {
+                "complete": 23,
+                "total": 23,
+                "failed": 0
+              }
+            },
+            {
+              "index": 1,
+              "runtime": "ready",
+              "quality": "standard",
+              "elapsedMs": 5771,
+              "assets": {
+                "complete": 23,
+                "total": 23,
+                "failed": 0
+              }
+            }
+          ],
+          "firstPagePreparation": {
+            "durationMs": 1712,
+            "programs": 94,
+            "parallelCompilation": true,
+            "reflectedPrograms": 94,
+            "reflectionMs": 16
+          },
+          "cooperation": {
+            "supported": true,
+            "foreignPreparations": 0,
+            "yielding": false,
+            "skippedRenderCallbacks": 65
+          }
+        },
+        {
+          "pages": [
+            {
+              "index": 0,
+              "runtime": "ready",
+              "quality": "standard",
+              "elapsedMs": 5470,
+              "assets": {
+                "complete": 23,
+                "total": 23,
+                "failed": 0
+              }
+            },
+            {
+              "index": 1,
+              "runtime": "ready",
+              "quality": "standard",
+              "elapsedMs": 5820,
+              "assets": {
+                "complete": 23,
+                "total": 23,
+                "failed": 0
+              }
+            }
+          ],
+          "firstPagePreparation": {
+            "durationMs": 1739,
+            "programs": 94,
+            "parallelCompilation": true,
+            "reflectedPrograms": 94,
+            "reflectionMs": 21
+          },
+          "cooperation": {
+            "supported": true,
+            "foreignPreparations": 0,
+            "yielding": false,
+            "skippedRenderCallbacks": 69
+          }
+        }
+      ]
+    },
+    {
+      "engine": "firefox",
+      "version": "158.0",
+      "scope": "Two fresh contexts per engine,each with two sequentially opened visible updated pages.Manual standard quality,no menu pausing of the first page during second startup.Browser process reused.",
+      "runs": [
+        {
+          "pages": [
+            {
+              "index": 0,
+              "runtime": "ready",
+              "quality": "standard",
+              "elapsedMs": 12242,
+              "assets": {
+                "complete": 23,
+                "total": 23,
+                "failed": 0
+              }
+            },
+            {
+              "index": 1,
+              "runtime": "ready",
+              "quality": "standard",
+              "elapsedMs": 16345,
+              "assets": {
+                "complete": 23,
+                "total": 23,
+                "failed": 0
+              }
+            }
+          ],
+          "firstPagePreparation": {
+            "durationMs": 10936,
+            "programs": 94,
+            "parallelCompilation": false,
+            "reflectedPrograms": 94,
+            "reflectionMs": 40
+          },
+          "cooperation": {
+            "supported": true,
+            "foreignPreparations": 0,
+            "yielding": false,
+            "skippedRenderCallbacks": 1865
+          }
+        },
+        {
+          "pages": [
+            {
+              "index": 0,
+              "runtime": "ready",
+              "quality": "standard",
+              "elapsedMs": 11538,
+              "assets": {
+                "complete": 23,
+                "total": 23,
+                "failed": 0
+              }
+            },
+            {
+              "index": 1,
+              "runtime": "ready",
+              "quality": "standard",
+              "elapsedMs": 13597,
+              "assets": {
+                "complete": 23,
+                "total": 23,
+                "failed": 0
+              }
+            }
+          ],
+          "firstPagePreparation": {
+            "durationMs": 10338,
+            "programs": 94,
+            "parallelCompilation": false,
+            "reflectedPrograms": 94,
+            "reflectionMs": 39
+          },
+          "cooperation": {
+            "supported": true,
+            "foreignPreparations": 0,
+            "yielding": false,
+            "skippedRenderCallbacks": 1490
+          }
+        }
+      ]
+    }
+  ],
+  "controls": [
+    {
+      "engine": "chromium",
+      "version": "156.0.8078.80",
+      "walkDistance": 0.9450000000000003,
+      "greeting": true,
+      "drag": true,
+      "blur": true,
+      "capture": {
+        "type": "image/png",
+        "bytes": 2135365
+      },
+      "expired": {
+        "supported": true,
+        "foreignPreparations": 0,
+        "yielding": false,
+        "skippedRenderCallbacks": 223
+      },
+      "disposed": {
+        "memory": {
+          "geometries": 0,
+          "textures": 0
+        },
+        "cooperation": {
+          "supported": true,
+          "foreignPreparations": 0,
+          "yielding": false,
+          "skippedRenderCallbacks": 223
+        }
+      },
+      "rebuiltAssets": 23,
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "version": "27.2",
+      "walkDistance": 0.5310000000000001,
+      "greeting": true,
+      "drag": true,
+      "blur": true,
+      "capture": {
+        "type": "image/png",
+        "bytes": 1711837
+      },
+      "expired": {
+        "supported": true,
+        "foreignPreparations": 0,
+        "yielding": false,
+        "skippedRenderCallbacks": 65
+      },
+      "disposed": {
+        "memory": {
+          "geometries": 0,
+          "textures": 0
+        },
+        "cooperation": {
+          "supported": true,
+          "foreignPreparations": 0,
+          "yielding": false,
+          "skippedRenderCallbacks": 65
+        }
+      },
+      "rebuiltAssets": 23,
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "version": "158.0",
+      "walkDistance": 0.8650000000000002,
+      "greeting": true,
+      "drag": true,
+      "blur": true,
+      "capture": {
+        "type": "image/png",
+        "bytes": 1782370
+      },
+      "expired": {
+        "supported": true,
+        "foreignPreparations": 0,
+        "yielding": false,
+        "skippedRenderCallbacks": 103
+      },
+      "disposed": {
+        "memory": {
+          "geometries": 0,
+          "textures": 0
+        },
+        "cooperation": {
+          "supported": true,
+          "foreignPreparations": 0,
+          "yielding": false,
+          "skippedRenderCallbacks": 103
+        }
+      },
+      "rebuiltAssets": 23,
+      "errors": []
+    }
+  ],
+  "controlScope": "Real browser input and native BroadcastChannel with a controlled peer announcement.Blur event is synthesized;not an OS focus or physical-device proof.",
+  "fallback": {
+    "release": "0.26.0",
+    "cooperation": {
+      "supported": false,
+      "foreignPreparations": 0,
+      "yielding": false,
+      "skippedRenderCallbacks": 0
+    },
+    "assets": {
+      "transport": "scene-pack-v1",
+      "packRequests": 1,
+      "complete": 23,
+      "total": 23,
+      "failed": 0,
+      "prefetch": {
+        "phase": "ready",
+        "startedMs": 26,
+        "finishedMs": 110,
+        "durationMs": 84,
+        "bytes": 1329397,
+        "claimed": true
+      }
+    },
+    "preparation": {
+      "durationMs": 341.7,
+      "programs": 47,
+      "parallelCompilation": true,
+      "reflectedPrograms": 47,
+      "reflectionMs": 10.8
+    },
+    "errors": []
+  },
+  "research": {
+    "baseline": "outputs/shader-profile-baseline-0.25.0.json",
+    "rejected": [
+      "outputs/shader-batches-standard-rejected-0.26.0.json",
+      "outputs/idle-frame-cap-rejected-0.26.0.json"
+    ],
+    "qaExperiment": "outputs/cooperative-experiment-0.26.0.json",
+    "scope": "Batching and general30FPS caps were QA experiments,not shipped.The unchanged validation/reflection path is retained."
+  },
+  "timeoutsUnchanged": {
+    "assetMs": 7000,
+    "entryMs": 12000,
+    "sceneMs": 20000
+  },
+  "rollback": {
+    "id": "appgprj_6aec4339cda88191909d701e46aa8039~appgver_f637f008e57481918213f73ac1973a5e",
+    "project_id": "appgprj_6aec4339cda88191909d701e46aa8039",
+    "version_number": 49,
+    "source": {
+      "commit_sha": "e9436e45c88121ec7e0dce54ec59070ee80fec4a"
+    },
+    "archive_storage": {
+      "archive_format": "tar",
+      "sediment_file_id": "file_00000000a21481f49b53c16f07d5a0a4",
+      "content_hash": "sha256:e6b7eac335e108ff3b9cd5b33fa141bc8640ded5a2dcb7b424fb1dd78a0e53d7",
+      "size_bytes": 4904960,
+      "file_count": 126
+    }
+  },
+  "remaining": [
+    "All targets'45/30FPS,cold driver,thermal and long-duration performance;first single-scene standard preparation still costly.",
+    "Concurrent fresh preparations,simultaneously active games,old pages and unavailable/different-partition channels are not guaranteed by idle cooperation.",
+    "Physical Safari/phones,real screen readers,voice/switch control and full theme/text-zoom acceptance.",
+    "Full visual/motion/art acceptance and character reference commercial rights.",
+    "True simultaneous visitor write/restore transaction isolation and final client content."
+  ]
+}

@@ -1,0 +1,587 @@
+{
+  "release": "0.15.0",
+  "goalStatus": "active",
+  "testedAt": "2026-11-07",
+  "automated": {
+    "tests": 92,
+    "passed": 92,
+    "buildArtifacts": 17,
+    "staticFiles": 138,
+    "sceneMiB": 4.36,
+    "sceneBudgetMiB": 5
+  },
+  "changes": [
+    "Garden137 parts preserved in12 renderables (10 instanced groups plus floor/sign)",
+    "Ground contact shadow planes instanced; per-instance label occlusion bounds",
+    "Quality shadow changes invalidate current unique materials",
+    "Immutable frame snapshot; cancellable PNG worker,3s fallback and actual5s capture deadline"
+  ],
+  "visual": {
+    "viewport": [
+      1280,
+      800
+    ],
+    "referenceScope": "0.14 archived geometry with QA-only same capture encoder and corrected shadow-material invalidation. Not a claim of literal unmodified0.14 lite pixel equality.",
+    "views": [
+      {
+        "quality": "standard",
+        "view": "garden",
+        "before": {
+          "calls": 512,
+          "triangles": 933804
+        },
+        "after": {
+          "calls": 364,
+          "triangles": 933836
+        }
+      },
+      {
+        "quality": "standard",
+        "view": "ground",
+        "before": {
+          "calls": 132,
+          "triangles": 550316
+        },
+        "after": {
+          "calls": 125,
+          "triangles": 550380
+        }
+      },
+      {
+        "quality": "lite",
+        "view": "garden",
+        "before": {
+          "calls": 515,
+          "triangles": 631696
+        },
+        "after": {
+          "calls": 367,
+          "triangles": 631728
+        }
+      },
+      {
+        "quality": "lite",
+        "view": "ground",
+        "before": {
+          "calls": 132,
+          "triangles": 389482
+        },
+        "after": {
+          "calls": 125,
+          "triangles": 389546
+        }
+      }
+    ],
+    "pixelDifferences": [
+      {
+        "quality": "standard",
+        "view": "garden",
+        "size": [
+          1280,
+          800
+        ],
+        "meanError": 2.7669270833333335e-05,
+        "maxError": 6,
+        "differentPixels": 46,
+        "pixelsOver3": 2,
+        "pixelsOver12": 0,
+        "totalPixels": 1024000
+      },
+      {
+        "quality": "standard",
+        "view": "ground",
+        "size": [
+          1280,
+          800
+        ],
+        "meanError": 0,
+        "maxError": 0,
+        "differentPixels": 0,
+        "pixelsOver3": 0,
+        "pixelsOver12": 0,
+        "totalPixels": 1024000
+      },
+      {
+        "quality": "lite",
+        "view": "garden",
+        "size": [
+          1280,
+          800
+        ],
+        "meanError": 2.734375e-05,
+        "maxError": 6,
+        "differentPixels": 45,
+        "pixelsOver3": 2,
+        "pixelsOver12": 0,
+        "totalPixels": 1024000
+      },
+      {
+        "quality": "lite",
+        "view": "ground",
+        "size": [
+          1280,
+          800
+        ],
+        "meanError": 0,
+        "maxError": 0,
+        "differentPixels": 0,
+        "pixelsOver3": 0,
+        "pixelsOver12": 0,
+        "totalPixels": 1024000
+      }
+    ],
+    "scope": "Four frozen views, not all-angle art acceptance."
+  },
+  "route": {
+    "scope": "Independent90s physical-keyboard runs, same7 goals,one replan each. Fixed QA driver requiring a clear next segment before skipping a waypoint; earlier stalled runs excluded.",
+    "before": {
+      "elapsedSeconds": 90.113,
+      "reached": [
+        "grove",
+        "about",
+        "observatory",
+        "work",
+        "lighthouse",
+        "garden",
+        "coast-approach"
+      ],
+      "quality": {
+        "requested": "auto",
+        "effective": "lite",
+        "framesSampled": 120,
+        "activeFrames": 4811,
+        "activeSeconds": 90.57,
+        "longFrames50ms": 12,
+        "longFrames100ms": 2,
+        "maxFrameMs": 110.8,
+        "frameMedianMs": 20.8,
+        "frameP95Ms": 20.9
+      }
+    },
+    "after": {
+      "elapsedSeconds": 90.061,
+      "reached": [
+        "grove",
+        "about",
+        "observatory",
+        "work",
+        "lighthouse",
+        "garden",
+        "coast-approach"
+      ],
+      "quality": {
+        "requested": "auto",
+        "effective": "lite",
+        "framesSampled": 120,
+        "activeFrames": 5009,
+        "activeSeconds": 90.49,
+        "longFrames50ms": 6,
+        "longFrames100ms": 2,
+        "maxFrameMs": 125,
+        "frameMedianMs": 13.9,
+        "frameP95Ms": 27.8
+      },
+      "shaderLinks": {
+        "all": 107,
+        "afterReady": 0
+      },
+      "blockP95": [
+        34.79999999999973,
+        27.799999999995634,
+        27.700000000004366,
+        27.799999999995634,
+        27.80000000000291
+      ]
+    },
+    "limitation": "P95 above stable45FPS budget; steering and adaptive quality differ, no isolated causal FPS claim. Render code matches benchmark; capture elapsed guard added later."
+  },
+  "photos": {
+    "chromium": {
+      "engine": "chromium",
+      "version": "156.0.8078.80",
+      "photos": [
+        {
+          "file": "output/playwright/chromium-photo-1-15.png",
+          "ms": 500,
+          "filename": "岛主的小岛_明信片.png",
+          "workers": {
+            "created": 1,
+            "terminated": 1,
+            "encoded": 1,
+            "started": 0,
+            "active": 0
+          }
+        },
+        {
+          "file": "output/playwright/chromium-photo-2-15.png",
+          "ms": 506,
+          "filename": "岛主的小岛_明信片.png",
+          "workers": {
+            "created": 2,
+            "terminated": 2,
+            "encoded": 2,
+            "started": 0,
+            "active": 0
+          }
+        },
+        {
+          "file": "output/playwright/chromium-photo-3-15.png",
+          "ms": 543,
+          "filename": "岛主的小岛_明信片.png",
+          "workers": {
+            "created": 3,
+            "terminated": 3,
+            "encoded": 3,
+            "started": 0,
+            "active": 0
+          }
+        }
+      ],
+      "coalesced": {
+        "workers": 1,
+        "sameBlob": true,
+        "size": 1590897
+      },
+      "noWorker": {
+        "size": 1590699,
+        "type": "image/png"
+      },
+      "slowFallback": {
+        "status": "rejected",
+        "error": "Capture timeout",
+        "ms": 5277.5999999940395
+      },
+      "workerFailure": {
+        "size": 1591242,
+        "type": "image/png"
+      },
+      "cancel": {
+        "ms": 194,
+        "status": "rejected",
+        "error": "Scene disposed",
+        "workers": {
+          "created": 6,
+          "terminated": 6,
+          "encoded": 4,
+          "started": 1,
+          "active": 0
+        }
+      },
+      "recovered": true,
+      "afterRetry": {
+        "size": 1583007,
+        "type": "image/png"
+      },
+      "finalWorkers": {
+        "created": 7,
+        "terminated": 7,
+        "encoded": 5,
+        "started": 1,
+        "active": 0
+      },
+      "errors": []
+    },
+    "firefox": {
+      "engine": "firefox",
+      "version": "158.0",
+      "photos": [
+        {
+          "ms": 506
+        },
+        {
+          "ms": 309
+        },
+        {
+          "ms": 357
+        }
+      ],
+      "coalesced": {
+        "workers": 1,
+        "sameBlob": true,
+        "size": 1263373
+      },
+      "noWorker": {
+        "size": 1263640,
+        "type": "image/png"
+      },
+      "workerFailure": {
+        "size": 1263727,
+        "type": "image/png"
+      },
+      "cancel": {
+        "ms": 42,
+        "status": "rejected",
+        "error": "Scene disposed",
+        "workers": {
+          "created": 6,
+          "terminated": 6,
+          "encoded": 4,
+          "started": 1,
+          "active": 0
+        }
+      },
+      "recovered": true,
+      "afterRetry": {
+        "size": 1258011,
+        "type": "image/png"
+      },
+      "finalWorkers": {
+        "created": 7,
+        "terminated": 7,
+        "encoded": 5,
+        "started": 1,
+        "active": 0
+      },
+      "errors": []
+    },
+    "webkit": {
+      "engine": "webkit",
+      "version": "27.2",
+      "photos": [
+        {
+          "file": "output/playwright/webkit-photo-1-15.png",
+          "ms": 3325,
+          "filename": "岛主的小岛_明信片.png",
+          "workers": {
+            "created": 1,
+            "terminated": 1,
+            "encoded": 0,
+            "started": 0,
+            "active": 0
+          }
+        },
+        {
+          "file": "output/playwright/webkit-photo-2-15.png",
+          "ms": 3274,
+          "filename": "岛主的小岛_明信片.png",
+          "workers": {
+            "created": 2,
+            "terminated": 2,
+            "encoded": 0,
+            "started": 0,
+            "active": 0
+          }
+        },
+        {
+          "file": "output/playwright/webkit-photo-3-15.png",
+          "ms": 3227,
+          "filename": "岛主的小岛_明信片.png",
+          "workers": {
+            "created": 3,
+            "terminated": 3,
+            "encoded": 0,
+            "started": 0,
+            "active": 0
+          }
+        }
+      ],
+      "coalesced": {
+        "workers": 1,
+        "sameBlob": true,
+        "size": 1166247
+      },
+      "noWorker": {
+        "size": 1171296,
+        "type": "image/png"
+      },
+      "workerFailure": {
+        "size": 1171410,
+        "type": "image/png"
+      },
+      "cancel": {
+        "ms": 33,
+        "status": "rejected",
+        "error": "Scene disposed",
+        "workers": {
+          "created": 6,
+          "terminated": 6,
+          "encoded": 0,
+          "started": 1,
+          "active": 0
+        }
+      },
+      "recovered": true,
+      "afterRetry": {
+        "size": 1134018,
+        "type": "image/png"
+      },
+      "finalWorkers": {
+        "created": 7,
+        "terminated": 7,
+        "encoded": 0,
+        "started": 1,
+        "active": 0
+      },
+      "errors": []
+    },
+    "scope": "Actual passport photo button3 downloads per engine; coalesced API requests,noWorker,error fallback,context loss while encoder pending,retry and worker termination. Chrome only: injected5100ms fallback rejected after real deadline.",
+    "webkitLimitation": "Windows WebKit27.2 encoder did not return;3.2–3.3s downloads used3s fallback. Not iPhone Safari."
+  },
+  "churn": {
+    "cycles": 24,
+    "oldContextsAllLost": true,
+    "oldGeometriesAllZero": true,
+    "oldTextures": [
+      3,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "newMemory": {
+      "geometries": 390,
+      "textures": 103
+    },
+    "heapBytes": [
+      14982796,
+      15808664,
+      16014860,
+      16516156,
+      17012340,
+      17452536,
+      17849728,
+      18284272,
+      16386632,
+      16160604,
+      16370884,
+      16324244,
+      16691976,
+      16629724,
+      16839784,
+      16768588,
+      16871384,
+      16778284,
+      16938724,
+      16838916,
+      16798552,
+      17061476,
+      17012244,
+      17132412
+    ],
+    "worldModuleRequests": 1,
+    "errors": [],
+    "scope": "Chrome headless,24 real losses/rebuilds/lite/photos,forced GC,old renderer globals cleared,CDP async stacks disabled. Warm-up rise then fall and tail variation; not proof of leak-free long run or full VRAM accounting."
+  },
+  "startup": {
+    "initialDiagnosticFailures": "Firefox and Windows WebKit initial photo diagnostics exceeded production startup deadline; initial Firefox full-WebGL profiler retained separately. Do not count these as passes.",
+    "independentRestartComparison": {
+      "firefoxVersion": "158.0",
+      "backend": "ANGLE Intel HD Graphics Direct3D11",
+      "old14Ms": 11755,
+      "new15Ms": 12665,
+      "oldLinks": 101,
+      "newLinks": 107
+    },
+    "limitation": "Independent restarts passed photo lifecycles; original slow-start cause not fully isolated.20s product deadline retained."
+  },
+  "handoff": {
+    "archive": "outputs/client-starter-0.15.0-final.zip",
+    "proof": "Independent generation,tests,syntax/links/budget and identity scan in handoff-verification.json",
+    "diagramBranding": "Seven SVGs retain prototype art; final client replacement still required."
+  },
+  "limits": [
+    "Stable desktop45FPS/mobile30FPS not demonstrated.",
+    "No physical phone,Safari,long-run thermals,full VRAM or full accessibility acceptance.",
+    "Full art/motion acceptance,real final content and character commercial rights remain open."
+  ],
+  "productionEvidence": "Task outputs/release-0.15.0.json will store exact pushed source,saved version,native deployment and live photo check.",
+  "recoverySmoke": {
+    "chromium": {
+      "engine": "chromium",
+      "version": "156.0.8078.80",
+      "moduleFailure": true,
+      "retry": true,
+      "contextRecovery": true,
+      "loaded": {
+        "styles": 1,
+        "entry": "ready",
+        "runtime": "ready",
+        "world": [
+          "world.js?v=batch-v15&attempt=1",
+          "world.js?v=batch-v15&attempt=2"
+        ]
+      },
+      "unexpectedErrors": [],
+      "entryFailure": true,
+      "entryRecovery": true,
+      "planSkipsRenderer": true,
+      "studioPreparation": {
+        "ms": "821.1",
+        "programs": "23"
+      },
+      "studioRebuilds": 3,
+      "studioModuleRequests": 1
+    },
+    "firefox": {
+      "engine": "firefox",
+      "version": "158.0",
+      "moduleFailure": true,
+      "retry": true,
+      "contextRecovery": true,
+      "loaded": {
+        "styles": 1,
+        "entry": "ready",
+        "runtime": "ready",
+        "world": [
+          "world.js?v=batch-v15&attempt=1",
+          "world.js?v=batch-v15&attempt=2"
+        ]
+      },
+      "unexpectedErrors": [],
+      "entryFailure": true,
+      "entryRecovery": true,
+      "planSkipsRenderer": true,
+      "studioPreparation": {
+        "ms": "2796",
+        "programs": "23"
+      },
+      "studioRebuilds": 3,
+      "studioModuleRequests": 1
+    },
+    "webkit": {
+      "engine": "webkit",
+      "version": "27.2",
+      "moduleFailure": true,
+      "retry": true,
+      "contextRecovery": true,
+      "loaded": {
+        "styles": 1,
+        "entry": "ready",
+        "runtime": "ready",
+        "world": [
+          "world.js?v=batch-v15&attempt=2"
+        ]
+      },
+      "unexpectedErrors": [],
+      "entryFailure": true,
+      "entryRecovery": true,
+      "planSkipsRenderer": true,
+      "studioPreparation": {
+        "ms": "288",
+        "programs": "23"
+      },
+      "studioRebuilds": 3,
+      "studioModuleRequests": 1
+    },
+    "scope": "Module abort/retry,real context loss/retry,controller failure/full refresh,plan defers renderer,all6 model selections and3 studio open/close cycles;one successful studio-module request. Not full device matrix."
+  }
+}

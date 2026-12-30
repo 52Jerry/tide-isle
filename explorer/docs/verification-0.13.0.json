@@ -1,0 +1,223 @@
+{
+  "release": "0.13.0",
+  "goalStatus": "active",
+  "testedAt": "2026-11-07",
+  "automated": {
+    "tests": 81,
+    "passed": 81,
+    "addedAreas": [
+      "No-KHR incremental program checks and deduplication",
+      "No-KHR abort between native waits; no flush after disposal; link failure",
+      "Delayed timeout task cannot admit late scene",
+      "Cooperative elapsed deadline aborts signal and permits retry"
+    ],
+    "regressionProof": "Two elapsed-deadline tests failed on old scene-session logic before the fix; both pass afterward.",
+    "staticFiles": 135,
+    "sceneBudgetMiB": 4.35,
+    "sceneBudgetLimitMiB": 5,
+    "contentBuildArtifacts": 16
+  },
+  "environment": {
+    "os": "Windows",
+    "viewport": [
+      1280,
+      800
+    ],
+    "interactionViewport": [
+      390,
+      844
+    ],
+    "notPhysicalPhone": true,
+    "notDedicatedBenchmarkHost": true,
+    "performanceRuns": "One isolated 3D page in Firefox. Both runs wrap native WebGL methods for timing; cache and driver state not controlled."
+  },
+  "firefoxStartup": {
+    "browser": "158.0",
+    "baseline": {
+      "release": "0.12.0",
+      "startupMs": 8757,
+      "shaderSource": {
+        "count": 202,
+        "totalMs": 6497,
+        "maxMs": 6482
+      },
+      "heartbeat": {
+        "maxMs": 6507,
+        "count": 17
+      }
+    },
+    "final": {
+      "startupMs": 9609,
+      "preparation": {
+        "durationMs": 8358,
+        "programs": 88,
+        "parallelCompilation": false
+      },
+      "shaderSource": {
+        "count": 202,
+        "totalMs": 8,
+        "maxMs": 1
+      },
+      "linkChecks": {
+        "count": 238,
+        "totalMs": 7438,
+        "maxMs": 203
+      },
+      "heartbeat": {
+        "maxMs": 538,
+        "count": 95
+      },
+      "errors": []
+    },
+    "interpretation": "The multi-second shaderSource wait disappeared in the sample, replaced by distributed native link waits. Total startup remains slow and increased in this comparison; no startup speedup or cross-device response ceiling claimed.",
+    "raw": [
+      "outputs/firefox-native-baseline-0.13.0.json",
+      "outputs/firefox-elapsed-final-0.13.0.json"
+    ]
+  },
+  "fallbackInteraction": {
+    "engine": "firefox",
+    "version": "158.0",
+    "mainWasPreparing": {
+      "phase": "loading",
+      "label": "正在准备光影",
+      "checks": 3
+    },
+    "readNavigationMs": 434,
+    "readReady": true,
+    "studioWasPreparing": {
+      "phase": "loading",
+      "checks": 3
+    },
+    "cancelMs": 418,
+    "readsAfterLoss": 0,
+    "canViewPlan": true,
+    "recovered": true,
+    "errors": []
+  },
+  "fallbackDeadline": {
+    "engine": "firefox",
+    "version": "158.0",
+    "injection": "800ms busy wait before each main preparation LINK_STATUS, simulating slow native work",
+    "timeoutWaitMs": 18713,
+    "cancelled": {
+      "checks": 22,
+      "readsAfterLoss": 0,
+      "message": "可以重新载入，或先阅读介绍与作品。你的本机进度会保留。"
+    },
+    "readsAfterSettle": 0,
+    "recovered": true,
+    "errors": []
+  },
+  "deadlineScope": "Main Firefox, 800ms artificial busy wait per LINK_STATUS strictly during shader preparation. Real 20-second product deadline, late native query cancellation and retry. Earlier broad injection included first-frame diagnostics and is not used as a passing deadline measurement.",
+  "recovery": {
+    "chromium": {
+      "engine": "chromium",
+      "version": "156.0.8078.80",
+      "moduleFailure": true,
+      "retry": true,
+      "contextRecovery": true,
+      "loaded": {
+        "styles": 1,
+        "entry": "ready",
+        "runtime": "ready",
+        "world": [
+          "world.js?v=queue-v13&attempt=1",
+          "world.js?v=queue-v13&attempt=2"
+        ]
+      },
+      "unexpectedErrors": [],
+      "entryFailure": true,
+      "entryRecovery": true,
+      "planSkipsRenderer": true,
+      "studioPreparation": {
+        "ms": "229.1",
+        "programs": "23"
+      },
+      "studioRebuilds": 3,
+      "studioModuleRequests": 1
+    },
+    "firefox": {
+      "engine": "firefox",
+      "version": "158.0",
+      "moduleFailure": true,
+      "retry": true,
+      "contextRecovery": true,
+      "loaded": {
+        "styles": 1,
+        "entry": "ready",
+        "runtime": "ready",
+        "world": [
+          "world.js?v=deadline-v13&attempt=1",
+          "world.js?v=deadline-v13&attempt=2"
+        ]
+      },
+      "unexpectedErrors": [],
+      "entryFailure": true,
+      "entryRecovery": true,
+      "planSkipsRenderer": true,
+      "studioPreparation": {
+        "ms": "2710",
+        "programs": "23"
+      },
+      "studioRebuilds": 3,
+      "studioModuleRequests": 1
+    },
+    "webkit": {
+      "engine": "webkit",
+      "version": "27.2",
+      "moduleFailure": true,
+      "retry": true,
+      "contextRecovery": true,
+      "loaded": {
+        "styles": 1,
+        "entry": "ready",
+        "runtime": "ready",
+        "world": [
+          "world.js?v=queue-v13&attempt=2"
+        ]
+      },
+      "unexpectedErrors": [],
+      "entryFailure": true,
+      "entryRecovery": true,
+      "planSkipsRenderer": true,
+      "studioPreparation": {
+        "ms": "234",
+        "programs": "23"
+      },
+      "studioRebuilds": 3,
+      "studioModuleRequests": 1
+    },
+    "scope": [
+      "World import failure then retry",
+      "Real WebGL context loss then retry",
+      "Diagnostic JSON download",
+      "App entry failure then reload recovery",
+      "Architecture plan does not load renderer; six selections; three model opens with one successful renderer module request"
+    ],
+    "cacheKeyScope": "Chrome/WebKit ran after elapsed-guard code changes; final source then changed only release cache URLs from queue-v13 to deadline-v13. Firefox normal startup, interactions and recovery use final cache URLs.",
+    "notCovered": "No new route/FPS, full games/storage/accessibility, bfcache/listener or physical-device matrix in this release. Earlier evidence remains scoped to its version."
+  },
+  "implementation": {
+    "noKHR": "Validate newly created native handles between object compiles; yield after each wait; preserve shadow profiles, link failures and cancellation.",
+    "deadline": "performance.now elapsed time checked during loading and before accepting result, plus existing timeout task. World/studio shader checkpoints call session isCurrent; ready scenes do not expire by startup limit.",
+    "fixedTimeoutsMs": {
+      "entry": 12000,
+      "asset": 7000,
+      "scene": 20000
+    }
+  },
+  "handoff": {
+    "directory": "outputs/client-starter-0.13.0-final",
+    "archive": "outputs/client-starter-0.13.0-final.zip",
+    "proof": "Independent generated bundle, tests and checks in handoff-verification.json; original Site identity removed."
+  },
+  "remaining": [
+    "Total Firefox startup about 9.6 seconds on measured backend; native calls still block about 0.2 seconds and heartbeat about 0.54 seconds.",
+    "Native calls cannot be interrupted mid-call. Failure UI may appear after deadline if the thread is blocked.",
+    "Desktop stable 45 FPS, target phone 30 FPS, long-run thermals and full memory/VRAM acceptance not proven.",
+    "Full visual/motion and assistive technology review, real content and character commercial rights remain outstanding.",
+    "Windows WebKit is not actual Safari/iPhone acceptance."
+  ],
+  "productionEvidence": "Task outputs/release-0.13.0.json stores the native saved version and successful deployment after exact source push."
+}

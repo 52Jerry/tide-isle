@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#d9edf1">
+  <title>宠物小岛来访 · 潮汐岛</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./pet-island.css?v=pet-cloud">
+  <link rel="stylesheet" href="./pet-visit.css?v=pet-visit-hall-entry">
+  <script type="module" src="./pet-visit.js?v=pet-display-quality"></script>
+</head>
+<body class="pet-visit" data-pet-visit="checking">
+  <canvas id="pet-visit-scene" tabindex="-1" aria-label="来访宠物的三维小岛" aria-hidden="true" hidden></canvas>
+  <header class="pet-visit-nav">
+    <a id="pet-visit-back" href="/hall">回到我的大厅</a>
+    <a href="/pet-island?pet-account=1">我的账号宠物</a>
+  </header>
+  <main class="pet-visit-card">
+    <h1 id="pet-visit-name">宠物小岛来访</h1>
+    <p id="pet-visit-kind" hidden></p>
+    <p id="pet-visit-status" role="status" tabindex="-1">正在查看大厅宠物…</p>
+    <div class="pet-visit-actions">
+      <button id="pet-visit-pet" class="solid-button" type="button" hidden>摸摸头</button>
+      <button id="pet-visit-view" type="button" aria-pressed="false" hidden>看整座岛</button>
+      <button id="pet-visit-retry" type="button" hidden>重新读取</button>
+      <a id="pet-visit-sign-in" class="solid-button" target="_top" hidden>登录并继续</a>
+      <a id="pet-visit-hall-entry" hidden>打开这座大厅</a>
+    </div>
+  </main>
+  <noscript><p>开启 JavaScript 后可以查看三维宠物。<a href="/hall">返回大厅</a></p></noscript>
+</body>
+</html>

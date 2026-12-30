@@ -1,0 +1,1000 @@
+{
+  "release": "0.33.0",
+  "date": "2026-11-08",
+  "overallCommercialAcceptance": "partial",
+  "scope": "Initial automatic quality uses lite only after actual native preparation-lock contention on non-KHR backends. Manual choices and uncontented/parallel automatic preparation retained. No world or art changes.",
+  "checks": {
+    "release": "0.33.0",
+    "checks": {
+      "unit": {
+        "exit": 0,
+        "summary": "8833\n  type: 'test'\n  ...\n# Subtest: a file backup can include pending score and replay/notes while the database remains unchanged\nok 205 - a file backup can include pending score and replay/notes while the database remains unchanged\n  ---\n  duration_ms: 1.212\n  type: 'test'\n  ...\n# Subtest: a backup ignores old pending actions if another page restores between preparation and download\nok 206 - a backup ignores old pending actions if another page restores between preparation and download\n  ---\n  duration_ms: 0.8914\n  type: 'test'\n  ...\n1..206\n# tests 206\n# suites 0\n# pass 206\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 4676.2706\n",
+        "passed": 206,
+        "failed": 0
+      },
+      "static": {
+        "exit": 0,
+        "summary": "Generated content matches source configuration.\nStatic files: 132; conservative scene payload: 4.49 MiB / 5 MiB budget\nSyntax, local links and delivery budget passed.\n"
+      }
+    },
+    "assetPackSha256": "19c14b672e7b697c096144aec2bcaff4ba70ada2dc3689bf180f49c7111b91f4",
+    "vendorUnchanged": true,
+    "qaHooksShipped": [],
+    "browserEvidence": [
+      "automatic-ready-ch34-0.33.0.json",
+      "automatic-ready-ff34-0.33.0.json",
+      "automatic-ready-wk34-0.33.0.json",
+      "contention-native-ch34-0.33.0.json",
+      "contention-native-ff34-0.33.0.json",
+      "contention-native-wk34-0.33.0.json",
+      "context-and-studio-ch34-0.33.0.json",
+      "native-preparation-ff34-0.33.0.json",
+      "quality-capture-final-ch34-0.33.0.json",
+      "quality-capture-final-ff34-0.33.0.json",
+      "quality-capture-final-wk34-0.33.0.json",
+      "startup-contention-ch34-0.33.0.json",
+      "startup-contention-ff34-0.33.0.json",
+      "startup-contention-wk34-0.33.0.json"
+    ]
+  },
+  "deadlinesMs": {
+    "asset": 7000,
+    "entry": 12000,
+    "scene": 20000,
+    "qualityPreparation": 20000,
+    "photo": 5000
+  },
+  "nativeConcurrentStartup": {
+    "chromium": {
+      "version": "156.0.8078.80",
+      "injectedRuntime": false,
+      "runs": [
+        {
+          "preference": "auto",
+          "pages": [
+            {
+              "runtime": "ready",
+              "quality": "standard",
+              "sceneMs": 4780,
+              "release": "0.33.0"
+            },
+            {
+              "runtime": "ready",
+              "quality": "standard",
+              "sceneMs": 4173,
+              "release": "0.33.0"
+            }
+          ],
+          "errors": []
+        },
+        {
+          "preference": "standard",
+          "pages": [
+            {
+              "runtime": "ready",
+              "quality": "standard",
+              "sceneMs": 2081,
+              "release": "0.33.0"
+            },
+            {
+              "runtime": "ready",
+              "quality": "standard",
+              "sceneMs": 2119,
+              "release": "0.33.0"
+            }
+          ],
+          "errors": []
+        }
+      ]
+    },
+    "firefox": {
+      "version": "158.0",
+      "injectedRuntime": false,
+      "runs": [
+        {
+          "preference": "auto",
+          "pages": [
+            {
+              "runtime": "ready",
+              "quality": "lite",
+              "sceneMs": 17382,
+              "release": "0.33.0"
+            },
+            {
+              "runtime": "ready",
+              "quality": "standard",
+              "sceneMs": 13213,
+              "release": "0.33.0"
+            }
+          ],
+          "errors": []
+        },
+        {
+          "preference": "standard",
+          "pages": [
+            {
+              "runtime": "ready",
+              "quality": "standard",
+              "sceneMs": 14128,
+              "release": "0.33.0"
+            },
+            {
+              "runtime": "ready",
+              "quality": "standard",
+              "sceneMs": 8774,
+              "release": "0.33.0"
+            }
+          ],
+          "errors": []
+        }
+      ]
+    },
+    "webkit": {
+      "version": "27.2",
+      "injectedRuntime": false,
+      "runs": [
+        {
+          "preference": "auto",
+          "pages": [
+            {
+              "runtime": "ready",
+              "quality": "standard",
+              "sceneMs": 9252,
+              "release": "0.33.0"
+            },
+            {
+              "runtime": "ready",
+              "quality": "standard",
+              "sceneMs": 8487,
+              "release": "0.33.0"
+            }
+          ],
+          "errors": []
+        },
+        {
+          "preference": "standard",
+          "pages": [
+            {
+              "runtime": "ready",
+              "quality": "standard",
+              "sceneMs": 5320,
+              "release": "0.33.0"
+            },
+            {
+              "runtime": "ready",
+              "quality": "standard",
+              "sceneMs": 5693,
+              "release": "0.33.0"
+            }
+          ],
+          "errors": []
+        }
+      ]
+    }
+  },
+  "automaticWarmProfiles": {
+    "chromium": {
+      "programs": 94,
+      "reflectedPrograms": 94,
+      "additionalProgramLogs": 0,
+      "controlledScheduling": true,
+      "fpsEvidence": false
+    },
+    "firefox": {
+      "programs": 94,
+      "reflectedPrograms": 94,
+      "additionalProgramLogs": 0,
+      "controlledScheduling": true,
+      "fpsEvidence": false
+    },
+    "webkit": {
+      "programs": 94,
+      "reflectedPrograms": 94,
+      "additionalProgramLogs": 0,
+      "controlledScheduling": true,
+      "fpsEvidence": false
+    }
+  },
+  "startupContentionAndManualOverride": {
+    "chromium": {
+      "initial": {
+        "coordination": {
+          "mode": "parallel",
+          "contended": false,
+          "waitMs": 0
+        },
+        "programs": 94,
+        "reflectedPrograms": 94,
+        "quality": "standard",
+        "requested": "auto",
+        "reason": "sampling"
+      },
+      "manual": "standard",
+      "automaticPrepared": [
+        "standard",
+        "lite"
+      ],
+      "disposed": {
+        "geometries": 0,
+        "textures": 0
+      },
+      "errors": []
+    },
+    "firefox": {
+      "initial": {
+        "coordination": {
+          "mode": "exclusive",
+          "contended": true,
+          "waitMs": 167
+        },
+        "programs": 47,
+        "reflectedPrograms": 47,
+        "quality": "lite",
+        "requested": "auto",
+        "reason": "startup-contention"
+      },
+      "manual": "standard",
+      "automaticPrepared": [
+        "lite",
+        "standard"
+      ],
+      "disposed": {
+        "geometries": 0,
+        "textures": 0
+      },
+      "errors": []
+    },
+    "webkit": {
+      "initial": {
+        "coordination": {
+          "mode": "parallel",
+          "contended": false,
+          "waitMs": 0
+        },
+        "programs": 94,
+        "reflectedPrograms": 94,
+        "quality": "standard",
+        "requested": "auto",
+        "reason": "sampling"
+      },
+      "manual": "standard",
+      "automaticPrepared": [
+        "standard",
+        "lite"
+      ],
+      "disposed": {
+        "geometries": 0,
+        "textures": 0
+      },
+      "errors": []
+    }
+  },
+  "captureDuringPreparation": {
+    "chromium": {
+      "errors": [],
+      "capture": {
+        "okay": true,
+        "elapsedMs": 324,
+        "type": "image/png",
+        "bytes": 1693852,
+        "width": 1280,
+        "height": 800,
+        "nonempty": 1024000
+      },
+      "final": {
+        "release": "0.33.0",
+        "assets": {
+          "transport": "scene-pack-v1",
+          "packRequests": 1,
+          "complete": 23,
+          "total": 23,
+          "failed": 0,
+          "prefetch": {
+            "phase": "ready",
+            "startedMs": 25,
+            "finishedMs": 93,
+            "durationMs": 68,
+            "bytes": 1329397,
+            "claimed": true
+          }
+        },
+        "preparation": {
+          "durationMs": 324.1,
+          "programs": 47,
+          "parallelCompilation": true,
+          "reflectedPrograms": 47,
+          "reflectionMs": 13.1,
+          "workMs": 323.4,
+          "coordination": {
+            "mode": "parallel",
+            "contended": false,
+            "waitMs": 0
+          }
+        },
+        "qualityPreparation": {
+          "preparedProfiles": [
+            "lite",
+            "standard"
+          ],
+          "lastPreparation": {
+            "mode": "standard",
+            "durationMs": 271.5,
+            "programs": 94,
+            "parallelCompilation": true,
+            "reflectedPrograms": 94,
+            "reflectionMs": 10.9,
+            "workMs": 261.2,
+            "coordination": {
+              "mode": "parallel",
+              "contended": false,
+              "waitMs": 0
+            }
+          }
+        },
+        "cooperation": {
+          "supported": true,
+          "foreignPreparations": 0,
+          "yielding": false,
+          "skippedRenderCallbacks": 0
+        },
+        "player": {
+          "x": -4.2,
+          "z": 7.05,
+          "heading": 1.5707963267948966,
+          "posture": "idle"
+        },
+        "reducedMotion": false,
+        "quality": {
+          "requested": "standard",
+          "effective": "standard",
+          "transition": {
+            "phase": "ready",
+            "target": "standard",
+            "error": null
+          },
+          "framesSampled": 0,
+          "activeFrames": 0,
+          "activeSeconds": 0,
+          "longFrames50ms": 0,
+          "longFrames100ms": 0,
+          "maxFrameMs": 0,
+          "frameMedianMs": null,
+          "frameP95Ms": null,
+          "adaptation": {
+            "reason": "manual",
+            "sampleFrames": 0,
+            "sampleSeconds": 0,
+            "missedBudgetFraction": 0,
+            "changedAtSeconds": null
+          },
+          "resolution": {
+            "enabled": false,
+            "scale": 1,
+            "minimumScale": 0.8,
+            "targetFps": 45,
+            "reason": "fixed",
+            "trial": false,
+            "blocked": false,
+            "history": []
+          }
+        },
+        "render": {
+          "calls": 256,
+          "triangles": 792655
+        },
+        "memory": {
+          "geometries": 320,
+          "textures": 64
+        },
+        "viewport": {
+          "width": 1280,
+          "height": 800,
+          "pixelRatio": 1
+        },
+        "camera": "portrait",
+        "cameraState": {
+          "mode": "portrait",
+          "zoom": 1,
+          "center": {
+            "x": -4.2,
+            "z": 7.05
+          },
+          "rotation": {
+            "yaw": 0,
+            "pitch": -0.035,
+            "azimuth": 0.73,
+            "elevation": 0.32
+          }
+        }
+      },
+      "retainedImages": [
+        {
+          "width": 1,
+          "height": 1
+        },
+        {
+          "width": 1,
+          "height": 1
+        }
+      ]
+    },
+    "firefox": {
+      "errors": [],
+      "capture": {
+        "okay": true,
+        "elapsedMs": 128,
+        "type": "image/png",
+        "bytes": 1354619,
+        "width": 1280,
+        "height": 800,
+        "nonempty": 1024000
+      },
+      "final": {
+        "release": "0.33.0",
+        "assets": {
+          "transport": "scene-pack-v1",
+          "packRequests": 1,
+          "complete": 23,
+          "total": 23,
+          "failed": 0,
+          "prefetch": {
+            "phase": "ready",
+            "startedMs": 96,
+            "finishedMs": 155,
+            "durationMs": 59,
+            "bytes": 1329397,
+            "claimed": true
+          }
+        },
+        "preparation": {
+          "durationMs": 5726,
+          "programs": 47,
+          "parallelCompilation": false,
+          "reflectedPrograms": 47,
+          "reflectionMs": 23,
+          "workMs": 5716,
+          "coordination": {
+            "mode": "exclusive",
+            "contended": false,
+            "waitMs": 10
+          }
+        },
+        "qualityPreparation": {
+          "preparedProfiles": [
+            "lite",
+            "standard"
+          ],
+          "lastPreparation": {
+            "mode": "standard",
+            "durationMs": 7978,
+            "programs": 94,
+            "parallelCompilation": false,
+            "reflectedPrograms": 94,
+            "reflectionMs": 23,
+            "workMs": 7898,
+            "coordination": {
+              "mode": "exclusive",
+              "contended": false,
+              "waitMs": 19
+            }
+          }
+        },
+        "cooperation": {
+          "supported": true,
+          "foreignPreparations": 0,
+          "yielding": false,
+          "skippedRenderCallbacks": 0
+        },
+        "player": {
+          "x": -4.2,
+          "z": 7.05,
+          "heading": 1.5707963267948966,
+          "posture": "idle"
+        },
+        "reducedMotion": false,
+        "quality": {
+          "requested": "standard",
+          "effective": "standard",
+          "transition": {
+            "phase": "ready",
+            "target": "standard",
+            "error": null
+          },
+          "framesSampled": 0,
+          "activeFrames": 0,
+          "activeSeconds": 0,
+          "longFrames50ms": 0,
+          "longFrames100ms": 0,
+          "maxFrameMs": 0,
+          "frameMedianMs": null,
+          "frameP95Ms": null,
+          "adaptation": {
+            "reason": "manual",
+            "sampleFrames": 0,
+            "sampleSeconds": 0,
+            "missedBudgetFraction": 0,
+            "changedAtSeconds": null
+          },
+          "resolution": {
+            "enabled": false,
+            "scale": 1,
+            "minimumScale": 0.8,
+            "targetFps": 45,
+            "reason": "fixed",
+            "trial": false,
+            "blocked": false,
+            "history": []
+          }
+        },
+        "render": {
+          "calls": 256,
+          "triangles": 792655
+        },
+        "memory": {
+          "geometries": 320,
+          "textures": 64
+        },
+        "viewport": {
+          "width": 1280,
+          "height": 800,
+          "pixelRatio": 1
+        },
+        "camera": "portrait",
+        "cameraState": {
+          "mode": "portrait",
+          "zoom": 1,
+          "center": {
+            "x": -4.2,
+            "z": 7.05
+          },
+          "rotation": {
+            "yaw": 0,
+            "pitch": -0.035,
+            "azimuth": 0.73,
+            "elevation": 0.32
+          }
+        }
+      },
+      "retainedImages": [
+        {
+          "width": 1,
+          "height": 1
+        },
+        {
+          "width": 1,
+          "height": 1
+        }
+      ]
+    },
+    "webkit": {
+      "errors": [],
+      "capture": {
+        "okay": true,
+        "elapsedMs": 532,
+        "type": "image/png",
+        "bytes": 1261112,
+        "width": 1280,
+        "height": 800,
+        "nonempty": 1024000
+      },
+      "final": {
+        "release": "0.33.0",
+        "assets": {
+          "transport": "scene-pack-v1",
+          "packRequests": 1,
+          "complete": 23,
+          "total": 23,
+          "failed": 0,
+          "prefetch": {
+            "phase": "ready",
+            "startedMs": 38,
+            "finishedMs": 101,
+            "durationMs": 63,
+            "bytes": 1329397,
+            "claimed": true
+          }
+        },
+        "preparation": {
+          "durationMs": 913,
+          "programs": 47,
+          "parallelCompilation": true,
+          "reflectedPrograms": 47,
+          "reflectionMs": 9,
+          "workMs": 911,
+          "coordination": {
+            "mode": "parallel",
+            "contended": false,
+            "waitMs": 0
+          }
+        },
+        "qualityPreparation": {
+          "preparedProfiles": [
+            "lite",
+            "standard"
+          ],
+          "lastPreparation": {
+            "mode": "standard",
+            "durationMs": 1626,
+            "programs": 94,
+            "parallelCompilation": true,
+            "reflectedPrograms": 94,
+            "reflectionMs": 14,
+            "workMs": 1617,
+            "coordination": {
+              "mode": "parallel",
+              "contended": false,
+              "waitMs": 0
+            }
+          }
+        },
+        "cooperation": {
+          "supported": true,
+          "foreignPreparations": 0,
+          "yielding": false,
+          "skippedRenderCallbacks": 0
+        },
+        "player": {
+          "x": -4.2,
+          "z": 7.05,
+          "heading": 1.5707963267948966,
+          "posture": "idle"
+        },
+        "reducedMotion": false,
+        "quality": {
+          "requested": "standard",
+          "effective": "standard",
+          "transition": {
+            "phase": "ready",
+            "target": "standard",
+            "error": null
+          },
+          "framesSampled": 0,
+          "activeFrames": 0,
+          "activeSeconds": 0,
+          "longFrames50ms": 0,
+          "longFrames100ms": 0,
+          "maxFrameMs": 0,
+          "frameMedianMs": null,
+          "frameP95Ms": null,
+          "adaptation": {
+            "reason": "manual",
+            "sampleFrames": 0,
+            "sampleSeconds": 0,
+            "missedBudgetFraction": 0,
+            "changedAtSeconds": null
+          },
+          "resolution": {
+            "enabled": false,
+            "scale": 1,
+            "minimumScale": 0.8,
+            "targetFps": 45,
+            "reason": "fixed",
+            "trial": false,
+            "blocked": false,
+            "history": []
+          }
+        },
+        "render": {
+          "calls": 256,
+          "triangles": 792655
+        },
+        "memory": {
+          "geometries": 320,
+          "textures": 64
+        },
+        "viewport": {
+          "width": 1280,
+          "height": 800,
+          "pixelRatio": 1
+        },
+        "camera": "portrait",
+        "cameraState": {
+          "mode": "portrait",
+          "zoom": 1,
+          "center": {
+            "x": -4.2,
+            "z": 7.05
+          },
+          "rotation": {
+            "yaw": 0,
+            "pitch": -0.035,
+            "azimuth": 0.73,
+            "elevation": 0.32
+          }
+        }
+      },
+      "retainedImages": [
+        {
+          "width": 1,
+          "height": 1
+        },
+        {
+          "width": 1,
+          "height": 1
+        }
+      ]
+    }
+  },
+  "recovery": {
+    "nativeFirefoxScenarios": [
+      {
+        "scenario": "owner-close-quality",
+        "queued": {
+          "held": 1,
+          "pending": 1
+        },
+        "errors": []
+      },
+      {
+        "scenario": "deadline-cancellation",
+        "queued": {
+          "held": 1,
+          "pending": 1
+        },
+        "errors": []
+      },
+      {
+        "scenario": "queued-page-close",
+        "queued": {
+          "held": 1,
+          "pending": 1
+        },
+        "errors": []
+      }
+    ],
+    "chromiumContextAndStudio": {
+      "engine": "chromium",
+      "errors": [],
+      "before": {
+        "memory": {
+          "geometries": 167,
+          "textures": 63
+        },
+        "preparation": {
+          "durationMs": 791.8,
+          "programs": 47,
+          "parallelCompilation": true,
+          "reflectedPrograms": 47,
+          "reflectionMs": 13.4,
+          "workMs": 790.1,
+          "coordination": {
+            "mode": "parallel",
+            "contended": false,
+            "waitMs": 0
+          }
+        }
+      },
+      "lost": {
+        "oldLost": true,
+        "memory": {
+          "geometries": 0,
+          "textures": 0
+        }
+      },
+      "retry": {
+        "quality": {
+          "requested": "lite",
+          "effective": "lite",
+          "transition": {
+            "phase": "ready",
+            "target": "lite",
+            "error": null
+          },
+          "framesSampled": 1,
+          "activeFrames": 1,
+          "activeSeconds": 0.09,
+          "longFrames50ms": 1,
+          "longFrames100ms": 0,
+          "maxFrameMs": 90.3,
+          "frameMedianMs": 90.3,
+          "frameP95Ms": 90.3,
+          "adaptation": {
+            "reason": "manual",
+            "sampleFrames": 0,
+            "sampleSeconds": 0,
+            "missedBudgetFraction": 0,
+            "changedAtSeconds": null
+          },
+          "resolution": {
+            "enabled": false,
+            "scale": 1,
+            "minimumScale": 0.821,
+            "targetFps": 30,
+            "reason": "fixed",
+            "trial": false,
+            "blocked": false,
+            "history": []
+          }
+        },
+        "assets": {
+          "transport": "scene-pack-v1",
+          "packRequests": 1,
+          "complete": 23,
+          "total": 23,
+          "failed": 0,
+          "prefetch": {
+            "phase": "ready",
+            "startedMs": 1812,
+            "finishedMs": 1827,
+            "durationMs": 15,
+            "bytes": 1329397,
+            "claimed": true
+          }
+        },
+        "allWorldEnabled": true,
+        "loadingInert": true,
+        "startup": {
+          "schemaVersion": 1,
+          "page": "island",
+          "transfer": {
+            "phase": "ready",
+            "startedMs": 1812,
+            "finishedMs": 1827,
+            "durationMs": 15,
+            "bytes": 1329397,
+            "claimed": true
+          },
+          "entry": {
+            "phase": "ready",
+            "reason": null,
+            "startedMs": 25,
+            "moduleMs": 60,
+            "controllerMs": 22,
+            "elapsedMs": 82
+          },
+          "navigation": {
+            "responseEndMs": 5,
+            "domInteractiveMs": 15,
+            "domContentLoadedMs": 27
+          },
+          "scene": {
+            "phase": "ready",
+            "attempts": 2,
+            "timeoutMs": 20000,
+            "lastFailure": {
+              "attempt": 1,
+              "step": "running",
+              "reason": "context-lost",
+              "elapsedMs": 1676
+            },
+            "history": [
+              {
+                "attempt": 1,
+                "phase": "unavailable",
+                "reason": "context-lost",
+                "elapsedMs": 1474,
+                "assets": {
+                  "complete": 23,
+                  "total": 23,
+                  "failed": 0
+                },
+                "steps": [
+                  {
+                    "step": "module",
+                    "startMs": 0,
+                    "durationMs": 39
+                  },
+                  {
+                    "step": "transfer",
+                    "startMs": 39,
+                    "durationMs": 1
+                  },
+                  {
+                    "step": "context",
+                    "startMs": 40,
+                    "durationMs": 22
+                  },
+                  {
+                    "step": "assets",
+                    "startMs": 62,
+                    "durationMs": 193
+                  },
+                  {
+                    "step": "building",
+                    "startMs": 255,
+                    "durationMs": 337
+                  },
+                  {
+                    "step": "shaders",
+                    "startMs": 592,
+                    "durationMs": 792
+                  },
+                  {
+                    "step": "first-frame",
+                    "startMs": 1384,
+                    "durationMs": 91
+                  }
+                ]
+              },
+              {
+                "attempt": 2,
+                "phase": "ready",
+                "reason": null,
+                "elapsedMs": 879,
+                "assets": {
+                  "complete": 23,
+                  "total": 23,
+                  "failed": 0
+                },
+                "steps": [
+                  {
+                    "step": "module",
+                    "startMs": 0,
+                    "durationMs": 1
+                  },
+                  {
+                    "step": "transfer",
+                    "startMs": 1,
+                    "durationMs": 14
+                  },
+                  {
+                    "step": "context",
+                    "startMs": 15,
+                    "durationMs": 7
+                  },
+                  {
+                    "step": "assets",
+                    "startMs": 22,
+                    "durationMs": 119
+                  },
+                  {
+                    "step": "building",
+                    "startMs": 141,
+                    "durationMs": 274
+                  },
+                  {
+                    "step": "shaders",
+                    "startMs": 415,
+                    "durationMs": 371
+                  },
+                  {
+                    "step": "first-frame",
+                    "startMs": 786,
+                    "durationMs": 92
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "studio2d": {
+        "canvasAbsent": true,
+        "drawing": "./design/island-plan.svg"
+      },
+      "studio3d": {
+        "ready": "true",
+        "programs": "22",
+        "preparationMs": "550.6",
+        "fit": "0.873",
+        "backToSketch": true
+      }
+    }
+  },
+  "experimentsNotAdopted": {
+    "shaderReuse": "Actual runtime hook confirmed; creation210→150 but only about1s improvement and14 shaders undeleted after disposal. External ABBA only.",
+    "fillLight": "Actual hook ABBA had no stable sufficient startup improvement. Original lighting retained."
+  },
+  "prepublicationFailures": [
+    "First candidate incorrectly combined Web Locks ifAvailable with signal. Native API returned NotSupportedError and both concurrent pages failed. Corrected before release in accordance with https://www.w3.org/TR/web-locks/#dom-lockmanager-request; unit/native checks cover final parameter combination.",
+    "Old queue fixture observed transient probe rather than settled cancellable queue; final fixture waits for probe then asserts native held1/pending1.",
+    "A successful recovery CLI output was truncated by output budget; rerun with complete stdout/file evidence."
+  ],
+  "limits": [
+    "Single Windows environment, reused browser processes with fresh contexts; not cold hardware or arbitrary page-count bounds.",
+    "No new complete-route FPS, physical-phone, thermal or all-day memory evidence. Existing45/30FPS acceptance remains partial.",
+    "Windows WebKit is not physical Safari or iPhone. Existing0.21/0.32 unexplained WebKit loading failures remain unresolved; passing new probes does not clear them.",
+    "Real assistive-technology and complete accessibility acceptance remain pending.",
+    "Existing character-reference commercial rights and user selection of original concepts remain pending."
+  ],
+  "rollback": {
+    "release": "0.32.0",
+    "savedVersion": 57,
+    "id": "appgprj_6aec4339cda88191909d701e46aa8039~appgver_cb88802e2e508191836f329749d38acc",
+    "commit": "5c895a7428564199eb254f7ad2201b2b4fb85d23",
+    "nativeVersionVerified": true,
+    "productionRollbackPerformed": false
+  },
+  "visitorFormatChanged": false,
+  "assetAndVendorChanged": false
+}

@@ -1,0 +1,49 @@
+{
+  "release": "0.3.0",
+  "goalStatus": "active",
+  "testedAt": "2026-11-07",
+  "environment": "Windows laptop, isolated Chrome; localhost; viewport simulation is not physical phone testing",
+  "baseline": {
+    "sourceCommit": "1507fb4d0ab592a26df158c8ddea4a1846efbb67",
+    "decodedInitialResourceBytes": 8309970,
+    "sceneCallsAtSample": 322,
+    "frameMedianMs": 14.1,
+    "frameP95Ms": 27.8
+  },
+  "after": {
+    "decodedInitialResourceBytes": 3572211,
+    "conservativeScenePayloadMiB": 3.43,
+    "sceneCallsAtSample": 322,
+    "modalAdditionalRenderFramesDuring650ms": 0
+  },
+  "browserVerified": [
+    "WebGL context loss shows recovery UI",
+    "Retry replaces canvas and resumes keyboard walking",
+    "3D module network failure and retry",
+    "No JavaScript index leads to fully readable work content",
+    "Reading-page project cover loads",
+    "Visitor-save download",
+    "Runtime-report download",
+    "All 23 material/lighting requests fail: procedural world still starts",
+    "Actual stalled-module watchdog recovery after 20362 ms; subsequent retry succeeds",
+    "Malformed JSON import rejected; valid save restores deduplicated progress, two discovered places, and lite quality",
+    "Storage access throws SecurityError: reading and world still usable",
+    "Reduced-motion preference enabled with CSS animations disabled",
+    "390x844, 320x568 and 844x390 settings: no horizontal overflow",
+    "Reading page at 390px: no horizontal overflow",
+    "Independent garden architecture model renders",
+    "Full stroll 5/5, star hunt 8/8, memory pairs 4/4 regression",
+    "Fresh browser context with production source: no debug hooks, zero page errors"
+  ],
+  "remainingVerification": [
+    "Physical target devices, sustained memory/heat, cross-browser and screen-reader testing",
+    "Commercial reference rights",
+    "Product/game expansion, configurable customer handoff, visual/content final acceptance",
+    "Controlled version rollback exercise"
+  ],
+  "automated": {
+    "tests": 13,
+    "passed": 13,
+    "syntaxLinksAndBudget": "passed"
+  }
+}

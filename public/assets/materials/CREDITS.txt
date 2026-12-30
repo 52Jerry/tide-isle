@@ -1,0 +1,10 @@
+Material photographs: Poly Haven (https://polyhaven.com), CC0 1.0.
+License: https://polyhaven.com/license
+The following original 1k maps are locally hosted, converted to WebP:
+grass: https://polyhaven.com/a/leafy_grass (Diffuse, Normal GL, Roughness)
+bark: https://polyhaven.com/a/bark_brown_02 (Diffuse, Normal GL, Roughness)
+plaster: https://polyhaven.com/a/painted_plaster_wall (Diffuse, Normal GL, Roughness)
+wood: https://polyhaven.com/a/wood_planks (Diffuse, Normal GL, Roughness)
+paving: https://polyhaven.com/a/pavement_01 (Diffuse, Normal GL, Roughness)
+sand: https://polyhaven.com/a/coast_sand_01 (Diffuse, Normal GL, Roughness)
+stone: https://polyhaven.com/a/rock_face_03 (Diffuse, Normal GL, Roughness)

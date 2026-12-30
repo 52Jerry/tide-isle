@@ -1,0 +1,411 @@
+{
+  "release": "0.25.0",
+  "goalStatus": "active",
+  "testedAt": "2026-11-08",
+  "timezone": "Asia/Shanghai",
+  "sourceBase": "67920ad895509f3270509ae355499f510d962b19",
+  "automated": {
+    "tests": 148,
+    "passed": 148,
+    "added": 3,
+    "buildArtifacts": 20,
+    "staticFiles": 125,
+    "sceneMiB": 4.43,
+    "budgetMiB": 5
+  },
+  "changes": [
+    "Scoped native storage/page-return observation refreshes game records,journey,visited and quality views.",
+    "External restore/clear replaces stale menu cache while unrelated settings preserve unsaved session records and active cards.",
+    "A shared pickup effect geometry is retained outside the scene tree and de-duplicated during disposal.",
+    "Unavailable-scene menu explains that memory and route games remain available."
+  ],
+  "baseline": {
+    "stored": {
+      "hunt": 90,
+      "memory": 9,
+      "route": 1
+    },
+    "visibleBeforeFix": "4 steps even after reopening menu",
+    "evidence": "outputs/record-tabs-baseline-0.24.0.json"
+  },
+  "syncProfiles": [
+    {
+      "engine": "chromium",
+      "version": "156.0.8078.80",
+      "checks": [
+        "older archive replaces visible bests,visited and quality in other tab",
+        "real game completion updates other open menu",
+        "external chapter change preserves active card and dialog",
+        "quota failure keeps session result through external quality/visited changes",
+        "external full clear removes stale achievements and menu cache",
+        "future-version protection remains intact after external replacement and real game",
+        "valid local saving resumes after protected file is explicitly removed",
+        "back navigation shows imported score"
+      ],
+      "returnedFromCache": false,
+      "scope": "Two real pages with UI archive import and actual memory completion",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "version": "27.2",
+      "checks": [
+        "older archive replaces visible bests,visited and quality in other tab",
+        "real game completion updates other open menu",
+        "external chapter change preserves active card and dialog",
+        "quota failure keeps session result through external quality/visited changes",
+        "external full clear removes stale achievements and menu cache",
+        "future-version protection remains intact after external replacement and real game",
+        "valid local saving resumes after protected file is explicitly removed",
+        "back navigation shows imported score"
+      ],
+      "returnedFromCache": false,
+      "scope": "Two real pages with UI archive import and actual memory completion",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "version": "158.0",
+      "checks": [
+        "older archive replaces visible bests,visited and quality in other tab",
+        "real game completion updates other open menu",
+        "external chapter change preserves active card and dialog",
+        "quota failure keeps session result through external quality/visited changes",
+        "external full clear removes stale achievements and menu cache",
+        "future-version protection remains intact after external replacement and real game",
+        "valid local saving resumes after protected file is explicitly removed",
+        "back navigation shows imported score"
+      ],
+      "returnedFromCache": false,
+      "scope": "Data synchronization profile: keep the other document in a menu during scene readiness. The separate two-active-standard-scenes Firefox shader timeout remains an open performance issue.",
+      "errors": []
+    }
+  ],
+  "syncScope": {
+    "nativeCacheHit": false,
+    "persistedEvent": "Unit contract only;all observed back navigations reloaded.",
+    "quota": "Per-page injected Storage.setItem exceptions;not a physical device quota exhaustion test.",
+    "concurrency": "Sequential native cross-page notifications and stale-view replacement;not simultaneous-write or restore transaction isolation.",
+    "visited": "The quota/preference check seeds a visited-key change directly;not a physical walk-to-location claim."
+  },
+  "resources": {
+    "profiles": [
+      {
+        "engine": "chromium",
+        "version": "156.0.8078.80",
+        "cases": [
+          {
+            "mode": "lite",
+            "pickup": false,
+            "before": {
+              "geometries": 321,
+              "textures": 63
+            },
+            "after": {
+              "geometries": 0,
+              "textures": 0
+            }
+          },
+          {
+            "mode": "lite",
+            "pickup": true,
+            "before": {
+              "geometries": 328,
+              "textures": 63
+            },
+            "after": {
+              "geometries": 0,
+              "textures": 0
+            }
+          },
+          {
+            "mode": "standard",
+            "pickup": false,
+            "before": {
+              "geometries": 318,
+              "textures": 63
+            },
+            "after": {
+              "geometries": 0,
+              "textures": 0
+            }
+          },
+          {
+            "mode": "standard",
+            "pickup": true,
+            "before": {
+              "geometries": 325,
+              "textures": 64
+            },
+            "after": {
+              "geometries": 0,
+              "textures": 0
+            }
+          }
+        ]
+      },
+      {
+        "engine": "firefox",
+        "version": "158.0",
+        "cases": [
+          {
+            "mode": "lite",
+            "pickup": false,
+            "before": {
+              "geometries": 321,
+              "textures": 63
+            },
+            "after": {
+              "geometries": 0,
+              "textures": 0
+            }
+          },
+          {
+            "mode": "lite",
+            "pickup": true,
+            "before": {
+              "geometries": 328,
+              "textures": 63
+            },
+            "after": {
+              "geometries": 0,
+              "textures": 0
+            }
+          },
+          {
+            "mode": "standard",
+            "pickup": false,
+            "before": {
+              "geometries": 318,
+              "textures": 63
+            },
+            "after": {
+              "geometries": 0,
+              "textures": 0
+            }
+          },
+          {
+            "mode": "standard",
+            "pickup": true,
+            "before": {
+              "geometries": 325,
+              "textures": 63
+            },
+            "after": {
+              "geometries": 0,
+              "textures": 0
+            }
+          }
+        ]
+      },
+      {
+        "engine": "webkit",
+        "version": "27.2",
+        "cases": [
+          {
+            "mode": "lite",
+            "pickup": false,
+            "before": {
+              "geometries": 320,
+              "textures": 63
+            },
+            "after": {
+              "geometries": 0,
+              "textures": 0
+            }
+          },
+          {
+            "mode": "lite",
+            "pickup": true,
+            "before": {
+              "geometries": 328,
+              "textures": 63
+            },
+            "after": {
+              "geometries": 0,
+              "textures": 0
+            }
+          },
+          {
+            "mode": "standard",
+            "pickup": false,
+            "before": {
+              "geometries": 317,
+              "textures": 63
+            },
+            "after": {
+              "geometries": 0,
+              "textures": 0
+            }
+          },
+          {
+            "mode": "standard",
+            "pickup": true,
+            "before": {
+              "geometries": 325,
+              "textures": 63
+            },
+            "after": {
+              "geometries": 0,
+              "textures": 0
+            }
+          }
+        ]
+      }
+    ],
+    "baseline": "outputs/effect-resources-before-0.25.0.json shows residual one geometry after pickup in both quality modes.",
+    "scope": "Three.js renderer.info bookkeeping;not total GPU memory. Pickup cases wait1.3s;particle expiry is not independently established on every backend. Unit coverage includes detached and active shared geometry."
+  },
+  "endurance": {
+    "engine": "chromium",
+    "version": "156.0.8078.80",
+    "targetSessionSeconds": 300,
+    "cycles": [
+      {
+        "cycle": 1,
+        "atSeconds": 66.65,
+        "memory": {
+          "geometries": 366,
+          "textures": 77
+        },
+        "disposed": {
+          "geometries": 0,
+          "textures": 0
+        },
+        "rebuildMemory": {
+          "geometries": 317,
+          "textures": 63
+        },
+        "assets": 23,
+        "record": 4,
+        "menuPauseTime": "01:02.3"
+      },
+      {
+        "cycle": 2,
+        "atSeconds": 133.19,
+        "memory": {
+          "geometries": 363,
+          "textures": 76
+        },
+        "disposed": {
+          "geometries": 0,
+          "textures": 0
+        },
+        "rebuildMemory": {
+          "geometries": 317,
+          "textures": 63
+        },
+        "assets": 23,
+        "record": 4,
+        "menuPauseTime": "01:02.3"
+      },
+      {
+        "cycle": 3,
+        "atSeconds": 199.84,
+        "memory": {
+          "geometries": 363,
+          "textures": 76
+        },
+        "disposed": {
+          "geometries": 0,
+          "textures": 0
+        },
+        "rebuildMemory": {
+          "geometries": 317,
+          "textures": 63
+        },
+        "assets": 23,
+        "record": 4,
+        "menuPauseTime": "01:02.4"
+      },
+      {
+        "cycle": 4,
+        "atSeconds": 266.288,
+        "memory": {
+          "geometries": 363,
+          "textures": 76
+        },
+        "disposed": {
+          "geometries": 0,
+          "textures": 0
+        },
+        "rebuildMemory": {
+          "geometries": 317,
+          "textures": 63
+        },
+        "assets": 23,
+        "record": 4,
+        "menuPauseTime": "01:02.3"
+      },
+      {
+        "cycle": 5,
+        "atSeconds": 332.725,
+        "memory": {
+          "geometries": 363,
+          "textures": 76
+        },
+        "disposed": {
+          "geometries": 0,
+          "textures": 0
+        },
+        "rebuildMemory": {
+          "geometries": 317,
+          "textures": 63
+        },
+        "assets": 23,
+        "record": 4,
+        "menuPauseTime": "01:02.3"
+      }
+    ],
+    "scope": "Five-minute desktop session with actual key input,menus,diagnostic exports and five real context-loss retries. Resource counts only;not an isolated FPS or physical-device test.",
+    "durationSeconds": 332.725,
+    "errors": []
+  },
+  "knownFailure": {
+    "engine": "Firefox158",
+    "file": "outputs/visitor-sync-firefox-two-visible-scenes-failure-0.25.0.json",
+    "stage": "shaders",
+    "totalMs": 20054,
+    "shaderPhaseMs": 18759,
+    "assetsComplete": 23,
+    "pageVisibility": "both visible",
+    "status": "unresolved;other-page-menu-paused data profile passes but does not remove this failure.",
+    "timeoutsUnchanged": {
+      "assetMs": 7000,
+      "entryMs": 12000,
+      "sceneMs": 20000
+    }
+  },
+  "evidence": [
+    "outputs/visitor-sync-chromium-0.25.0.json",
+    "outputs/visitor-sync-webkit-0.25.0.json",
+    "outputs/visitor-sync-firefox-menu-paused-0.25.0.json",
+    "outputs/effect-resources-chromium-0.25.0.json",
+    "outputs/effect-resources-firefox-0.25.0.json",
+    "outputs/effect-resources-webkit-0.25.0.json",
+    "outputs/endurance-final-0.25.0.json",
+    "outputs/endurance-initial-failure-0.25.0.json"
+  ],
+  "rollback": {
+    "id": "appgprj_6aec4339cda88191909d701e46aa8039~appgver_683126e19308819190287d57ba38f876",
+    "project_id": "appgprj_6aec4339cda88191909d701e46aa8039",
+    "version_number": 48,
+    "source": {
+      "commit_sha": "67920ad895509f3270509ae355499f510d962b19"
+    },
+    "archive_storage": {
+      "archive_format": "tar",
+      "sediment_file_id": "file_00000000271081f4941190c5f3515b5a",
+      "content_hash": "sha256:22032a3138d71074c0b7b4524c553e0b64d9fd269ad236918f88cb5d4f7dde1e",
+      "size_bytes": 4904960,
+      "file_count": 125
+    }
+  },
+  "remaining": [
+    "Firefox dual-active-standard-scene shader startup cost and other cold/long-duration performance;universal45/30FPS not proven.",
+    "Physical target phones/tablets/Safari and real screen-reader/voice/switch acceptance.",
+    "Complete visual/motion/art and all theme/game/text-zoom states.",
+    "Character reference commercial-rights confirmation and real client content.",
+    "True simultaneous localStorage write/restore transaction isolation."
+  ]
+}

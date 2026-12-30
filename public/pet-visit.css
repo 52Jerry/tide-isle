@@ -1,0 +1,52 @@
+.pet-visit {
+  background: linear-gradient(150deg, #deedf5, #c2d6e4);
+}
+#pet-visit-scene {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+  outline-offset: -5px;
+}
+.pet-visit[data-pet-visit="loading"] #pet-visit-scene {
+  visibility: hidden;
+}
+.pet-visit-nav,
+.pet-visit-card {
+  position: relative;
+  margin: 28px 38px;
+}
+.pet-visit-nav {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  pointer-events: none;
+}
+.pet-visit-nav a {
+  padding: 10px 16px;
+  border-radius: 18px;
+  background: #f5f9fceb;
+  pointer-events: auto;
+}
+.pet-visit-card {
+  box-sizing: border-box;
+  width: min(315px, calc(100vw - 36px));
+  padding: 20px;
+  border: 1px solid #fff;
+  border-radius: 22px;
+  background: #f5f9fced;
+  box-shadow: 0 8px 26px #2a4f641b;
+}
+.pet-visit-card h1 { margin: 0 0 8px; font-size: 25px; overflow-wrap: anywhere; }
+.pet-visit-card p { margin: 0 0 11px; font-size: 15px; line-height: 1.55; }
+.pet-visit-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.pet-visit-actions button,
+.pet-visit-actions a { border-radius: 12px; padding: 9px 13px; }
+.pet-visit-actions button:not(.solid-button),
+#pet-visit-hall-entry { background: #e1edf6; }
+@media (max-width: 760px) {
+  .pet-visit-nav, .pet-visit-card { margin: 18px; }
+  .pet-visit-card { padding: 14px; }
+  .pet-visit-card h1 { font-size: 21px; }
+}

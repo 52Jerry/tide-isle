@@ -1,0 +1,98 @@
+/* Text follows the browser's font preference. Scene symbols keep their icon size. */
+.scene-ui,.scene-header,.scene-dock{display:contents}
+body[data-runtime="unavailable"] .scene-dock{display:none}
+.fallback{z-index:6}
+.touch-controls button{font-size:24px;line-height:1}
+.camera-toolbar .zoom-button{font-size:22px;line-height:1}
+dialog .dialog-close{font-size:26px;line-height:1}
+.topbar nav{flex-wrap:wrap}
+.topbar nav button{white-space:normal;overflow-wrap:anywhere;justify-content:center}
+.topbar .brand{min-width:0}.topbar .brand-copy{min-width:0;max-width:none}
+.topbar .brand b{overflow-wrap:anywhere;white-space:normal}
+dialog .dialog-bottom,.memory-status,.memory-footer,.welcome-actions,.result-actions,.route-status{flex-wrap:wrap}
+dialog .game-option>div{min-width:0}
+.settings-views button{overflow-wrap:anywhere}
+.settings-views{grid-template-columns:repeat(auto-fit,minmax(min(100%,7rem),1fr))}
+.memory-card.revealed,.memory-card.matched{font-size:min(2.5rem,48px)}
+.route-tile{display:grid;place-items:center}
+.game-option-icon,.step-icon,.result-star,.hunt-symbol{flex-shrink:0}
+
+/* At larger font settings this breakpoint applies earlier. The rows follow
+   their actual content heights, so a wrapped status never covers the camera. */
+@media(max-width:68.75em){
+ .scene-ui{position:fixed;inset:16px 16px calc(18px + env(safe-area-inset-bottom,0px));z-index:5;display:flex;flex-direction:column;justify-content:space-between;gap:12px;pointer-events:none}
+ .scene-header{display:flex;flex-direction:column;gap:8px;min-height:0;overflow:auto;overscroll-behavior:contain;pointer-events:none}
+ .scene-header :is(.topbar,.hunt-hud,.stroll-card){pointer-events:auto}
+ .scene-header .topbar{position:static;flex-shrink:0;flex-wrap:wrap;gap:8px}
+ .scene-header .view-hint{position:static;flex-shrink:0;max-width:100%;align-self:start;margin:0;font-size:.8125rem}
+ .scene-header .hunt-hud{position:static;transform:none;flex-shrink:0;max-width:100%;flex-wrap:wrap;white-space:normal;margin:0;align-self:center}
+ .scene-header .hunt-hud>div{min-width:0}
+ .scene-header .hunt-hud button{min-height:44px}
+ .scene-header .stroll-card{position:static;flex-shrink:0;max-height:min(42dvh,20rem);width:min(100%,26rem);max-width:100%;align-self:start}
+ .scene-header .stroll-card:not([hidden]){display:flex;flex-direction:column}
+ .scene-header .stroll-card-details{min-height:0;overflow:auto;overscroll-behavior:contain}
+ .scene-header .stroll-card-actions{flex-shrink:0}
+ .scene-header .stroll-card-details .stroll-journal-link:focus-visible{outline-offset:-2px}
+ .scene-header .stroll-card .card-top{flex-wrap:wrap}
+ .scene-header .stroll-card[data-destination]{width:min(100%,22rem)}
+ .stroll-card[data-destination] .stroll-card-details{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);align-items:center;column-gap:10px}
+ .stroll-card[data-destination] .card-top{grid-area:1 / 2;justify-content:end}
+ .stroll-card[data-destination] #stroll-title{grid-area:1 / 1;margin:0}
+ .stroll-card[data-destination] .stroll-journal-link{max-width:100%;text-align:right;overflow-wrap:anywhere}
+ .stroll-card[data-destination] .stroll-direction-row:not([hidden]){display:flex;grid-column:1 / -1;margin:4px 0 0;padding-top:8px}
+ .topbar .brand{max-width:calc(100% - 52px);font-size:.9375rem;padding:7px 8px;gap:5px}
+ .topbar .brand small{font-size:.6875rem;letter-spacing:0;white-space:normal}
+ .topbar .brand-symbol{width:23px;flex-shrink:0}
+ .topbar nav{order:3;flex:1 0 100%;width:100%;margin:0;padding:3px;gap:2px}
+ .topbar nav button{flex:1 1 max-content;padding:8px;font-size:.8125rem;min-height:44px}
+ .topbar nav button>span{display:none}.topbar nav .nav-passport{display:inline-flex}
+ .topbar .games-launch{margin-left:auto;max-width:calc(100% - 52px);white-space:normal;font-size:.8125rem}
+ .topbar .icon-button{margin-left:0}
+ .scene-dock{position:static;flex-shrink:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:'camera camera' 'drive status';align-items:end;gap:8px 12px;pointer-events:none}
+ .scene-dock .camera-toolbar{grid-area:camera;position:static;transform:none;width:100%;max-width:none;min-width:0;min-height:54px;flex-wrap:wrap;gap:4px;padding:5px 6px;border-radius:14px}
+ .scene-dock .camera-toolbar .view-buttons{flex:1;min-width:0;display:flex;gap:2px}
+ .scene-dock .camera-toolbar .view-buttons button{min-width:0;flex:1;white-space:normal;font-size:.875rem;padding:8px 4px;min-height:44px}
+ .scene-dock .camera-toolbar #settings-button{font-size:.875rem;min-height:44px;min-width:44px;padding:8px}
+ .scene-dock .view-zoom{display:none}
+ .scene-dock .touch-controls{grid-area:drive;position:static;display:grid;justify-self:start;width:142px;grid-template-columns:repeat(3,44px);grid-template-rows:repeat(2,44px);gap:5px}
+ .scene-dock .drive-up{grid-column:2;grid-row:1}
+ .scene-dock .drive-left{grid-column:1;grid-row:2}
+ .scene-dock .drive-down{grid-column:2;grid-row:2}
+ .scene-dock .drive-right{grid-column:3;grid-row:2}
+ .scene-dock .touch-controls button{border:1px solid #fff;background:#f7fbffed;border-radius:12px}
+ .scene-dock .touch-controls button.pressed{background:#3c81d5;color:#fff}
+ .scene-dock .bottom-left{grid-area:status;position:static;min-width:0;width:100%;pointer-events:auto}
+ .scene-dock .discovery{width:100%;max-width:none;display:flex;flex-direction:column;align-items:stretch;gap:4px;padding:7px 9px;border-radius:12px;background:#f7fbffed!important}
+ .scene-dock .discovery-icon,.scene-dock .discovery-quote,.scene-dock .discovery-dots,.scene-dock .keyboard-hint{display:none}
+ .scene-dock .discovery small{font-size:.8125rem;line-height:1.5;margin:0;text-align:center}
+ .scene-dock .discovery .reset-button{justify-content:center;white-space:normal;flex-wrap:wrap;min-height:44px;font-size:.8125rem;padding:5px 8px;background:#e8f2fc;border-radius:8px}
+ .scene-dock .discovery .reset-button>span{font-size:18px}
+ .scene-dock .discovery .context-action{font-size:.8125rem;min-width:0;overflow-wrap:anywhere}
+ .bottom-right,.footer-note,#stroll-launch{display:none}
+}
+@media(max-width:22.5em){.scene-ui{left:12px;right:12px}.scene-header .topbar{gap:6px}.scene-dock{column-gap:12px}.scene-dock .discovery{padding:7px 5px}}
+@media(max-width:22.5em) and (max-height:20em){
+ .topbar .brand small{display:none}
+ .scene-dock .discovery .reset-button>span{display:none}
+ .scene-dock{max-height:45dvh;grid-template-rows:max-content max-content;align-content:start;overflow:auto;overscroll-behavior:contain;pointer-events:auto}
+}
+@media(max-height:600px) and (min-width:44em) and (max-width:68.75em) and (orientation:landscape){
+ .scene-ui{top:10px;bottom:12px}.scene-header .topbar{flex-wrap:nowrap}.topbar nav{display:none}
+ .scene-dock{grid-template-columns:142px minmax(0,1fr) minmax(140px,1fr);grid-template-areas:'drive camera status';gap:12px}
+ .scene-dock .camera-toolbar{justify-self:center;width:max-content;max-width:100%}
+ .scene-dock .camera-toolbar .view-buttons button{padding:8px}
+}
+@media(max-height:600px) and (max-width:900px) and (orientation:landscape){
+ .scene-header .topbar{flex-wrap:wrap}
+ .scene-header .topbar nav{display:flex}
+}
+/* Keep the touch layout on hybrid laptops even when the main pointer is a mouse. */
+@media(max-width:68.75em) and (hover:hover) and (pointer:fine) and (not (any-pointer:coarse)){
+ .scene-dock{grid-template-columns:minmax(0,1fr);grid-template-areas:'camera' 'status'}
+ .scene-dock .touch-controls{display:none}
+ .scene-dock .bottom-left{justify-self:end;width:min(100%,14rem)}
+}
+@media(min-width:50em) and (max-width:68.75em) and (hover:hover) and (pointer:fine) and (not (any-pointer:coarse)){
+ .scene-dock{grid-template-columns:minmax(0,1fr) minmax(0,14rem);grid-template-areas:'camera status'}
+ .scene-dock .camera-toolbar{width:100%}
+}

@@ -1,0 +1,82 @@
+{
+  "release": "0.43.11",
+  "baseline": "0.43.10 / 839ce4d4799afc3d33b4631491ce5e6ef9067088",
+  "scope": "Third-person framing while the collision boom contracts at the observed grass-turn position.",
+  "changes": [
+    "Keep nominal FOV separate from collision compensation",
+    "Scale the angular view by intended/actual boom distance, bounded at 95 degrees",
+    "Preserve the zero-time automatic portrait-to-third-person handoff"
+  ],
+  "verification": {
+    "unitTestsPassed": 279,
+    "newRegressionTests": 1,
+    "officialBuild": "passed",
+    "syntaxLinksBudget": "passed; 155 files; 4.61 MiB / 5 MiB",
+    "baselineFrames": [
+      {
+        "hz": 30,
+        "maxY": 1.2671225943824826,
+        "minY": -0.5481324345619827,
+        "minRadius": 3.72597485254124,
+        "maxFov": 50.761306817637085,
+        "clippedFrames": 17
+      },
+      {
+        "hz": 60,
+        "maxY": 1.2656968944787241,
+        "minY": -0.5476623491836485,
+        "minRadius": 3.7294746376939143,
+        "maxFov": 50.76130683815801,
+        "clippedFrames": 34
+      },
+      {
+        "hz": 120,
+        "maxY": 1.2641746535544445,
+        "minY": -0.5471601540113575,
+        "minRadius": 3.733220124030397,
+        "maxFov": 50.76130684963212,
+        "clippedFrames": 67
+      }
+    ],
+    "candidateFrames": [
+      {
+        "hz": 30,
+        "maxY": 0.7454009854853149,
+        "minY": -0.3343077937319471,
+        "minRadius": 3.72597485254124,
+        "maxFov": 77.77085327098202,
+        "clippedFrames": 0
+      },
+      {
+        "hz": 60,
+        "maxY": 0.7452616621467469,
+        "minY": -0.33430779357735413,
+        "minRadius": 3.7294746376939143,
+        "maxFov": 77.71828683511295,
+        "clippedFrames": 0
+      },
+      {
+        "hz": 120,
+        "maxY": 0.7451129045579781,
+        "minY": -0.3343077934909147,
+        "minRadius": 3.733220124030397,
+        "maxFov": 77.66209622017595,
+        "clippedFrames": 0
+      }
+    ],
+    "localActualSlopeChecks": "Task outputs/framing4311-{grass-slope,slope-motion}-local.json",
+    "sourceEvidence": [
+      "Task outputs/framing4311-baseline.json",
+      "Task outputs/framing4311-candidate.json"
+    ],
+    "baselineWholeWalkthrough": "Task outputs/desktop-walkthrough-0.43.10.json; actual six-stop collection, PNG export and refresh. Applies to the preceding release."
+  },
+  "releaseEvidence": "Task outputs/release-0.43.11.json",
+  "limits": [
+    "Vertical centre-line body extrema do not prove every model vertex, pose or HUD-safe area is visible.",
+    "The 95-degree bound cannot guarantee framing in every tightly enclosed space or at all user-selected zoom levels.",
+    "HUD and viewport samples do not measure actual foot-bone slip or sustained frame rate.",
+    "Desktop first; physical mobile acceptance and new pet/account integration remain deferred."
+  ],
+  "overallGoalComplete": false
+}

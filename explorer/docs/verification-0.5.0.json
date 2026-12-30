@@ -1,0 +1,51 @@
+{
+  "release": "0.5.0",
+  "goalStatus": "active",
+  "testedAt": "2026-11-07",
+  "environment": "Windows desktop and isolated Chrome; viewport emulation is not physical phone testing.",
+  "automated": {
+    "tests": 38,
+    "passed": 38,
+    "generatedRouteSeedsChecked": 1000,
+    "areas": [
+      "deterministic route generation and valid solution",
+      "outlet and beacon completion requirements",
+      "legacy progress and v1 archive conversion to v2",
+      "replay preserves earned collections",
+      "concurrent flags/stamps/best-score merging",
+      "quota rollback and future-version preservation",
+      "versioned scores survive changes to older summaries",
+      "existing content/build/reliability regressions"
+    ]
+  },
+  "browserVerified": [
+    "all three chapters completed: 5/5, 6/6, 3/3 and three badges",
+    "remote reading cannot claim a physical stamp",
+    "six stamp positions collected through actual claim UI",
+    "actual arrow-key route from start to cottage, E-key observation and claim",
+    "six-stamp PNG passport generated and visually inspected",
+    "replay retains six collected stamps and shows six replay markers",
+    "old archive import retains notes, first chapter and existing game results",
+    "puzzle link reproduces the same initial board and excludes draft query",
+    "keyboard focus reaches tile 5 and Enter rotates the selected road",
+    "puzzle completed while runtime reports 3D unavailable",
+    "390x844, 320x568 and 844x390: no horizontal overflow; smallest tile 46.5px",
+    "tour and hunt start focus the canvas; immediate arrow-key motion works",
+    "final fresh, non-instrumented 390x844 context: no page errors, no QA hooks, no horizontal overflow",
+    "localStorage access denied: explicit temporary-progress notice and no uncaught errors"
+  ],
+  "remaining": [
+    "full visual/motion consistency review",
+    "target devices and cross-browser/assistive technology testing",
+    "character reference commercial-rights confirmation",
+    "controlled historical-version rollback exercise"
+  ],
+  "deliveryChecks": {
+    "staticFiles": 112,
+    "conservativeScenePayloadMiB": 3.5,
+    "budgetMiB": 5,
+    "generatedContent": "matches source",
+    "syntaxAndLocalLinks": "passed",
+    "nativePublicationEvidence": "outside source checkout: outputs/release-0.5.0.json"
+  }
+}

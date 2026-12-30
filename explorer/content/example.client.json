@@ -1,0 +1,38 @@
+{
+  "format": "blue-isle-site-content",
+  "schemaVersion": 2,
+  "content": {
+    "brand": {
+      "name": "你的品牌",
+      "tagline": "用自己的内容讲述作品",
+      "headline": "让想法，被看见。",
+      "intro": "这是交付模板的占位文案。\n请换成自己的真实介绍与作品。",
+      "theme": "slate"
+    },
+    "meta": {
+      "title": "你的品牌 · 作品与探索",
+      "description": "填写你的网站说明。",
+      "origin": "https://example.com"
+    },
+    "profile": {
+      "name": "你的公开称呼",
+      "bio": "请在内容工作台填写真实介绍。姓名、经历和作品由你决定，模板不会替你编造。"
+    },
+    "contact": {
+      "email": "",
+      "url": ""
+    },
+    "works": [
+      {
+        "id": "sample-project",
+        "title": "请替换为你的真实作品",
+        "summary": "这是一条配置示例。请替换名称、介绍、封面和体验链接后再正式发布。",
+        "type": "配置示例",
+        "cover": "./assets/portfolio/blue-isle-overview.webp",
+        "url": "./architecture.html",
+        "linkLabel": "查看示例设计台 ↗",
+        "caseStudy": null
+      }
+    ]
+  }
+}

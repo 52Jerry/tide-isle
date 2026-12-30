@@ -1,0 +1,47 @@
+.games-launch{background:#2566bd;color:white;padding:11px 17px;border-radius:25px;font-size:0.8125rem;white-space:nowrap;box-shadow:0 4px 18px #2d68a51c}.games-launch:hover{background:#174f9f}.intro-play{display:flex;align-items:center;gap:26px;background:#fff9;border:1px solid white;border-radius:7px;color:#245d9c;padding:12px 16px;font-size:0.8125rem;pointer-events:auto;margin-top:23px}.intro-play:hover{background:white}.intro-rule{margin-top:22px}.intro-signature{margin-top:17px}.hunt-hud{position:fixed;left:50%;top:112px;transform:translateX(-50%);z-index:5;pointer-events:auto;display:flex;gap:17px;align-items:center;background:#fffdf2ed;box-shadow:0 10px 35px #2c609c16;border:1px solid #fff;border-radius:12px;padding:12px 17px;color:#325b85;white-space:nowrap}.hunt-symbol{font-size:2.125rem;line-height:1;color:#c58b29}.hunt-hud strong{font-size:0.8125rem;font-weight:500}.hunt-hint{display:block;font-size:0.75rem;color:#5c7690;margin-top:2px}.hunt-count{display:flex;flex-direction:column;align-items:end;min-width:67px;padding-left:9px}.hunt-count b{font-size:1rem;font-weight:600;color:#a77726}.hunt-count>span{font-size:0.8125rem;font-variant-numeric:tabular-nums;color:#54708c}.hunt-hud>button{background:none;color:#3d6a98;font-size:0.75rem;min-height:36px;padding:5px}.hunt-hud>button:hover{text-decoration:underline;text-underline-offset:4px}.games-intro{font-size:0.875rem;line-height:1.9;color:#4b6d89;margin:0 0 22px}.games-dialog{width:min(615px,calc(100% - 36px))}.game-options{display:grid;gap:15px}.game-option{background:#eaf4fc;border:1px solid #d6e6f2;border-radius:11px;padding:19px;display:grid;grid-template-columns:55px 1fr;gap:14px}.game-option-icon{width:52px;height:58px;display:grid;place-items:center;border-radius:12px;font-size:2.625rem;line-height:1}.star-option{color:#bb8427;background:#fff7da}.memory-option{background:#d9eafa;color:#447fc0}.game-option h3{font-size:1.25rem;line-height:1.5;font-weight:500;margin:0 0 7px}.game-option p{font-size:0.875rem;line-height:1.85;color:#476b87;margin:0}.game-record{display:block;font-size:0.8125rem;line-height:1.7;color:#4c7393;margin-top:10px}.game-option .blue-button{grid-column:2;justify-self:start;margin-top:1px}.game-option .blue-button:disabled{background:#aabfd0;color:#fff;cursor:default}.games-footnote{font-size:0.8125rem;line-height:1.9;color:#56728a;border-top:1px solid #d9e6ef;padding-top:19px;margin:22px 0 0}.memory-dialog{width:min(540px,calc(100% - 36px))}.memory-status{display:flex;justify-content:space-between;gap:15px;margin:0 0 17px;font-size:0.875rem;color:#4d7090}.memory-status b{font-size:1.125rem;font-weight:500;color:#235eaa;padding-inline:2px}.memory-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px}.memory-card{height:105px;border-radius:10px;border:1px solid #c8ddec;background:#d9ebf9;color:#5786b5;position:relative;display:grid;place-items:center;box-shadow:inset 0 0 0 5px #f5fbff60;transition:background .16s,transform .16s;user-select:none;font-size:1.8125rem;line-height:1}.memory-card:hover{transform:translateY(-2px);background:#cbe3f7}.memory-card.revealed,.memory-card.matched{background:#fff;border-color:#a9c9e4;font-size:2.5rem;box-shadow:0 3px 10px #5485b30c}.memory-card.matched{background:#e8f5ec;border-color:#bedac4}.memory-card.matched:after{content:'✓';position:absolute;right:6px;top:6px;font-size:0.6875rem;line-height:1;color:#427b58}.memory-card:disabled{cursor:default;opacity:1}.memory-message{font-size:0.875rem;line-height:1.8;color:#4a6d8d;min-height:48px;margin:18px 0 8px}.memory-footer{border-top:1px solid #dae7f1;padding-top:18px;display:flex;justify-content:space-between;gap:15px;align-items:center}.hunt-result{text-align:center;width:min(475px,calc(100% - 36px))}.result-star{font-size:4.5rem;line-height:1.3;color:#c88a21;display:block;margin-bottom:8px}.hunt-result .eyebrow{color:#906d36}.hunt-result h2{margin-bottom:14px}.result-time{font-size:2.6875rem;line-height:1.5;font-weight:500;color:#2861a5;font-variant-numeric:tabular-nums;margin:0}.result-record{font-size:0.875rem;color:#946d26;line-height:1.8;margin:8px 0 20px}.result-actions{display:flex;justify-content:center;align-items:center;gap:27px;margin-top:20px}.hunt-active .nearby{bottom:132px}
+@media(max-width:1000px){.topbar{gap:12px}.games-launch{padding:10px 14px;font-size:0.75rem}.intro-play{font-size:0.75rem;gap:18px;padding:11px 13px}.hunt-hud{top:102px}}
+@media(max-width:700px){.games-launch{font-size:0.75rem;padding:8px 12px;margin-left:auto}.topbar .icon-button{margin-left:0}.intro-play{font-size:0.75rem;margin-top:14px;padding:9px 13px;gap:22px}.intro-rule,.intro-signature{display:none}.intro{top:145px}.intro-description{font-size:0.75rem;margin-top:10px}.hunt-hud{top:auto;bottom:188px;max-width:calc(100% - 36px);gap:10px;padding:10px 12px;border-radius:10px}.hunt-symbol{font-size:1.625rem}.hunt-hud strong{font-size:0.75rem}.hunt-hint{font-size:0.6875rem}.hunt-count{min-width:54px;padding-left:0}.hunt-count b{font-size:0.9375rem}.hunt-count>span{font-size:0.75rem}.hunt-hud>button{font-size:0.75rem;padding:3px}.hunt-active .nearby{bottom:270px}.game-option{padding:16px;gap:12px;grid-template-columns:43px 1fr}.game-option-icon{width:42px;height:49px;font-size:2.125rem;border-radius:9px}.game-option h3{font-size:1.125rem}.game-option p{font-size:0.875rem}.game-record{font-size:0.8125rem}.game-option .blue-button{grid-column:1/-1;width:100%;margin-top:3px}.games-dialog h2{font-size:1.5rem}.memory-card{height:85px;border-radius:8px;font-size:1.625rem}.memory-card.revealed,.memory-card.matched{font-size:1.9375rem}.memory-grid{gap:8px}.memory-message{font-size:0.875rem}.result-time{font-size:2.3125rem}.games-footnote{font-size:0.8125rem}.hunt-result .games-intro{font-size:0.875rem}}
+.hunt-hud strong{font-size:0.875rem}.hunt-hint,.hunt-hud>button{font-size:0.8125rem}.hunt-count>span{font-size:0.875rem}
+@media(max-width:700px){.hunt-hud{gap:8px;padding:10px}.hunt-hud strong{font-size:0.8125rem}.hunt-hint{font-size:0.8125rem}.hunt-count>span{font-size:0.8125rem}.hunt-hud>button{font-size:0.8125rem}.hunt-symbol{font-size:1.4375rem}.hunt-count{min-width:51px}}
+@media(prefers-reduced-motion:reduce){.memory-card{transition:none}}
+.game-option-actions{grid-column:2;display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}
+.game-walk-link{min-height:44px;padding:6px 10px;border-radius:8px;background:transparent;color:#245d91;font-size:.875rem;text-underline-offset:4px}
+.game-walk-link:hover:not(:disabled){background:#dbeefa;text-decoration:underline}
+.game-walk-link:disabled{opacity:.55;cursor:default}
+@media(max-width:700px){.game-option-actions{grid-column:1/-1}.game-option-actions .blue-button{width:auto}}
+.hunt-hud #hunt-guide{border:1px solid #b8cfe5;border-radius:8px;padding:5px 9px;color:#255787}
+.hunt-hud #hunt-guide[aria-pressed="true"]{background:#dceefc;border-color:#a9c9e5}
+.hunt-hud{padding-bottom:20px}
+.hunt-hud #hunt-guide:disabled{opacity:.55;cursor:default;text-decoration:none}
+.hunt-progress{
+  appearance:none;position:absolute;left:14px;bottom:8px;width:calc(100% - 28px);height:4px;
+  border:0;background:#dce7ed;color:#3779b7;
+  mask-image:repeating-linear-gradient(to right,#000 0, #000 calc(12.5% - 3px), transparent calc(12.5% - 3px), transparent 12.5%);
+}
+.hunt-progress::-webkit-progress-bar{background:#dce7ed}
+.hunt-progress::-webkit-progress-value{background:#3779b7}
+.hunt-progress::-moz-progress-bar{background:#3779b7}
+@media(max-width:700px){.hunt-hud{padding-bottom:19px}}
+@media(max-width:390px){
+ .hunt-hud .hunt-symbol{display:none}
+ .hunt-hud #hunt-guide{padding-inline:5px}
+ .hunt-hud .hunt-hint{font-size:.75rem}
+}
+.place-game{
+ display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;
+ margin:0 0 22px;padding:16px;background:#e9f3fa;border:1px solid #d0e1ee;border-radius:10px;
+}
+.place-game h3{margin:0 0 4px;color:#20466b;font-size:1.0625rem;line-height:1.4}
+.place-game p{margin:0;color:#405f7b;font-size:.875rem;line-height:1.65}
+.place-game .blue-button{min-height:40px}
+.games-footnote,.game-navigation,.memory-footer{display:flex;align-items:center;flex-wrap:wrap;gap:12px}
+.games-footnote,.memory-footer{justify-content:space-between}
+.games-footnote button,.memory-footer button,.route-actions #route-finish{font-size:.875rem}
+
+dialog:has([data-next-challenge]:not([hidden])) [data-challenge-replay] {
+  background: #e6eff8;
+  color: #254e75;
+}
+dialog:has([data-next-challenge]:not([hidden])) [data-challenge-replay]:hover {
+  background: #d9e8f6;
+}

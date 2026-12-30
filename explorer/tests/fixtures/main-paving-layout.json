@@ -1,0 +1,61 @@
+{
+  "baseline": "0.43.3 / 89990eeae7aa48e5dd1f59aa2a888e414cf49786",
+  "layouts": [
+    {
+      "id": "inner",
+      "vertices": 322,
+      "triangles": 322,
+      "xzSha256": "4394e9476d261c70667a4e747a67aeb491a270cc15d6b1900c1e9bc104955db3",
+      "oldTop": 0.32
+    },
+    {
+      "id": "outer",
+      "vertices": 386,
+      "triangles": 386,
+      "xzSha256": "dd73f18a03dc0bd6bb181fd8b5cacd3140aba7db6cf4a284444d0940f51ec21c",
+      "oldTop": 0.32
+    },
+    {
+      "id": "east",
+      "vertices": 24,
+      "triangles": 12,
+      "xzSha256": "87d8405e5ecf2c7732e99a10432d63c252dbaac0a7e181c756525cf4d7b4b505",
+      "oldTop": 0.3475
+    },
+    {
+      "id": "west",
+      "vertices": 24,
+      "triangles": 12,
+      "xzSha256": "fa41ca336bbcb200ec77a6b8204f59444d5a5d676cbb97d5ae47d01062f5f09b",
+      "oldTop": 0.3475
+    },
+    {
+      "id": "north",
+      "vertices": 24,
+      "triangles": 12,
+      "xzSha256": "9f3337030ea1196f3b4eaa669da78d2c313a8332e5dd5aed00d97d5c3f8d5654",
+      "oldTop": 0.3475
+    },
+    {
+      "id": "south",
+      "vertices": 24,
+      "triangles": 12,
+      "xzSha256": "fd113c5d180bd11ef6b79ae85fba176803d7307fc5133af10c81d62655100f75",
+      "oldTop": 0.3475
+    }
+  ],
+  "probes": [
+    {
+      "x": 11.2,
+      "z": 0,
+      "rendered": 0.32,
+      "walk": 0.34
+    },
+    {
+      "x": 22,
+      "z": 0,
+      "rendered": 0.3475,
+      "walk": 0.34
+    }
+  ]
+}

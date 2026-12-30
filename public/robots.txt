@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /content.html
+Disallow: /project-preview.html
+Sitemap: https://blue-isle-playtest-h7v9m2.xiaoluno.chatgpt.site/sitemap.xml

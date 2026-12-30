@@ -1,0 +1,162 @@
+{
+  "release": "0.29.0",
+  "date": "2026-11-08",
+  "scope": "Scene small-text surfaces, help control, route puzzle outlines and authoring input focus. Cold palettes retained; overall commercial acceptance remains partial.",
+  "checks": {
+    "automatedTests": {
+      "passed": 176,
+      "failed": 0,
+      "log": "outputs/unit-0.29.0.log"
+    },
+    "build": {
+      "generatedArtifacts": 20
+    },
+    "staticFiles": 129,
+    "conservativeSceneMiB": 4.46,
+    "budgetMiB": 5,
+    "assetPackSha256": "19c14b672e7b697c096144aec2bcaff4ba70ada2dc3689bf180f49c7111b91f4",
+    "sceneDeadlinesMs": {
+      "asset": 7000,
+      "entry": 12000,
+      "scene": 20000
+    },
+    "qaHooksShipped": false
+  },
+  "contrast": [
+    {
+      "engine": "chromium",
+      "states": 120,
+      "measuredTextInstances": 5423,
+      "graphicInstances": 342,
+      "minimumGraphicContrast": 3.734766028910238,
+      "textFailures": 0,
+      "graphicFailures": 0,
+      "uncertain": 0,
+      "pageErrors": 0,
+      "focusSamples": 42,
+      "minimumFocusContrast": 3.87723328791527,
+      "evidence": "outputs/contrast-chromium-0.29.0.json"
+    },
+    {
+      "engine": "firefox",
+      "states": 120,
+      "measuredTextInstances": 5423,
+      "graphicInstances": 342,
+      "minimumGraphicContrast": 3.734766028910238,
+      "textFailures": 0,
+      "graphicFailures": 0,
+      "uncertain": 0,
+      "pageErrors": 0,
+      "focusSamples": 42,
+      "minimumFocusContrast": 3.87723328791527,
+      "evidence": "outputs/contrast-firefox-0.29.0.json"
+    },
+    {
+      "engine": "webkit",
+      "states": 120,
+      "measuredTextInstances": 5412,
+      "graphicInstances": 342,
+      "minimumGraphicContrast": 3.734766028910238,
+      "textFailures": 0,
+      "graphicFailures": 0,
+      "uncertain": 0,
+      "pageErrors": 0,
+      "focusSamples": 42,
+      "minimumFocusContrast": 3.87723328791527,
+      "evidence": "outputs/contrast-webkit-0.29.0.json"
+    }
+  ],
+  "layout": [
+    {
+      "engine": "chromium",
+      "states": 12,
+      "focusAndHitSamples": 135,
+      "overflows": 0,
+      "regionOverlaps": 0,
+      "pageErrors": 0,
+      "evidence": "outputs/layout-chromium-0.29.0.json"
+    },
+    {
+      "engine": "firefox",
+      "states": 12,
+      "focusAndHitSamples": 135,
+      "overflows": 0,
+      "regionOverlaps": 0,
+      "pageErrors": 0,
+      "evidence": "outputs/layout-firefox-0.29.0.json"
+    },
+    {
+      "engine": "webkit",
+      "states": 12,
+      "focusAndHitSamples": 135,
+      "overflows": 0,
+      "regionOverlaps": 0,
+      "pageErrors": 0,
+      "evidence": "outputs/layout-webkit-0.29.0.json"
+    }
+  ],
+  "coverage": {
+    "themes": [
+      "ocean",
+      "slate",
+      "glacier"
+    ],
+    "contrastViewports": [
+      "390x844",
+      "1280x844"
+    ],
+    "layoutViewports": [
+      "320x568",
+      "390x844",
+      "844x390",
+      "1280x844"
+    ],
+    "pages": [
+      "read.html",
+      "projects/blue-isle.html",
+      "content.html",
+      "architecture.html",
+      "privacy.html",
+      "credits.html",
+      "/"
+    ],
+    "islandStates": [
+      "scene",
+      "help-hover",
+      "help",
+      "settings",
+      "passport",
+      "games",
+      "memory-hidden",
+      "memory-revealed",
+      "memory-matched",
+      "memory-won",
+      "route",
+      "route-hover",
+      "route-keyboard"
+    ],
+    "editorStates": [
+      "default-expanded",
+      "invalid"
+    ]
+  },
+  "method": "Native browser computed RGBA styles, ancestor opacity/background compositing, sRGB relative luminance; normal text 4.5, icon glyphs and meaningful road/beacon outlines 3, unrounded. Hidden clipped instructions excluded; visible SVG roads retained. No fake FPS or world hooks. Themes switched on the document for CSS coverage; this is not a full world-palette or content-configuration acceptance.",
+  "observations": [
+    "Initial 390 baseline: help glyph lacked an opaque surface, discovery digit 4.405, road outer stroke 2.036. Desktop scan found unsupported scene-overlay text, nav numbers and zoom caption; opaque cool surfaces now protect them.",
+    "Editor focus outline against white was 2.553; theme blue rings now measured in all engines.",
+    "Intermediate mobile discovery text was 4.4899965; it was not rounded to pass. More specific opaque surface rule resolved it.",
+    "An exploratory Tab then Shift+Tab probe did not always return to the original last control. Retained separately as layout-tab-observation-0.29.0.json; no claim of complete tab-order acceptance. Final layout check explicitly tests native element focus, center hit and geometry; 42 selected per-engine keyboard-focus samples separately use Tab/Shift+Tab.",
+    "Visual review found footer-note too close to the camera toolbar; final 13px note sits below it and four-size region-overlap checks pass.",
+    "Prepublication source comparison caught a stale controller namespace in src/site-entry.js. Corrected before any deployment; runtime-build test now asserts both lazy controller URLs share the generated HTML asset namespace."
+  ],
+  "limits": [
+    "Windows desktop Chromium, Firefox and WebKit, not physical phones or Safari.",
+    "Does not certify all WCAG criteria, all SVG/pseudo-element graphics, all game or loading/recovery states, OS input methods or assistive technology.",
+    "No new performance run: prior 0.28 route evidence and remaining sustained FPS/physical-device limitations remain.",
+    "Reference character commercial rights, complete art/motion review and real customer content remain pending."
+  ],
+  "sources": [
+    "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+    "https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html"
+  ]
+}

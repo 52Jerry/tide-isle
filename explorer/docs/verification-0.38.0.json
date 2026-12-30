@@ -1,0 +1,355 @@
+{
+  "release": "0.38.0",
+  "date": "2026-11-09",
+  "overallCommercialAcceptance": "partial",
+  "scope": "Preserve one detached, bounded history record when an accepted scene becomes unavailable, expose a recovery download, and explicitly separate historical from live diagnostics. No frame-loop, art, quality-policy, storage-format or loading-deadline change.",
+  "baselineCommit": "f31c9cb498c6baad026af34fd08c51a2a811e2d2",
+  "baselineEvidence": {
+    "path": "outputs/failure-report-baseline-ch42.json",
+    "release": "0.37.0",
+    "beforeActiveFrames": 126,
+    "afterState": {
+      "scene": "unavailable"
+    },
+    "historyWasMissing": true
+  },
+  "checks": {
+    "build": {
+      "exit": 0,
+      "summary": "Content validated; 20 generated artifacts written.\n"
+    },
+    "unit": {
+      "exit": 0,
+      "summary": "tions survive unrelated updates and are retried before export\n  ---\n  duration_ms: 1.8009\n  type: 'test'\n  ...\n# Subtest: restore discards unsaved old actions in the optimistic view instead of resurrecting them\nok 220 - restore discards unsaved old actions in the optimistic view instead of resurrecting them\n  ---\n  duration_ms: 0.5895\n  type: 'test'\n  ...\n# Subtest: chapter selection, stop, and replay actions preserve per-page intent order\nok 221 - chapter selection, stop, and replay actions preserve per-page intent order\n  ---\n  duration_ms: 0.8517\n  type: 'test'\n  ...\n# Subtest: a file backup can include pending score and replay/notes while the database remains unchanged\nok 222 - a file backup can include pending score and replay/notes while the database remains unchanged\n  ---\n  duration_ms: 1.1985\n  type: 'test'\n  ...\n# Subtest: a backup ignores old pending actions if another page restores between preparation and download\nok 223 - a backup ignores old pending actions if another page restores between preparation and download\n  ---\n  duration_ms: 0.813\n  type: 'test'\n  ...\n1..223\n# tests 223\n# suites 0\n# pass 223\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 4410.005\n"
+    },
+    "static": {
+      "exit": 0,
+      "summary": "Generated content matches source configuration.\nStatic files: 135; conservative scene payload: 4.50 MiB / 5 MiB budget\nSyntax, local links and delivery budget passed.\n"
+    }
+  },
+  "unitTestsPassed": 223,
+  "browserChecks": [
+    {
+      "engine": "chromium",
+      "version": "156.0.8078.80",
+      "historyFrames": 140,
+      "historyLifecycle": "after-release",
+      "postReleaseMemory": {
+        "geometries": 0,
+        "textures": 0
+      },
+      "layouts": [
+        {
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "focused": true,
+          "hit": true,
+          "height": 44,
+          "width": 118,
+          "x": 136,
+          "y": 612.328125,
+          "noteFont": "16px",
+          "pageOverflow": 0,
+          "containerOverflow": 21
+        },
+        {
+          "viewport": {
+            "width": 240,
+            "height": 400
+          },
+          "focused": true,
+          "hit": true,
+          "height": 44,
+          "width": 118,
+          "x": 61,
+          "y": 233.71875,
+          "noteFont": "16px",
+          "pageOverflow": 0,
+          "containerOverflow": 609
+        },
+        {
+          "viewport": {
+            "width": 844,
+            "height": 390
+          },
+          "focused": true,
+          "hit": true,
+          "height": 44,
+          "width": 118,
+          "x": 428,
+          "y": 127.6875,
+          "noteFont": "16px",
+          "pageOverflow": 0,
+          "containerOverflow": 278
+        }
+      ],
+      "currentAndHistorySeparated": true,
+      "secondFailureReplacedFirst": true,
+      "reloadCleared": true,
+      "neverReadyHasNoHistory": true
+    },
+    {
+      "engine": "firefox",
+      "version": "158.0",
+      "historyFrames": 86,
+      "historyLifecycle": "after-release",
+      "postReleaseMemory": {
+        "geometries": 0,
+        "textures": 0
+      },
+      "layouts": [
+        {
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "focused": true,
+          "hit": true,
+          "height": 68,
+          "width": 208,
+          "x": 91,
+          "y": 468,
+          "noteFont": "32px",
+          "pageOverflow": 0,
+          "containerOverflow": 818
+        },
+        {
+          "viewport": {
+            "width": 240,
+            "height": 400
+          },
+          "focused": true,
+          "hit": true,
+          "height": 116,
+          "width": 158,
+          "x": 41,
+          "y": 270,
+          "noteFont": "32px",
+          "pageOverflow": 0,
+          "containerOverflow": 2218
+        },
+        {
+          "viewport": {
+            "width": 844,
+            "height": 390
+          },
+          "focused": true,
+          "hit": true,
+          "height": 68,
+          "width": 208,
+          "x": 318,
+          "y": 170.8000030517578,
+          "noteFont": "32px",
+          "pageOverflow": 0,
+          "containerOverflow": 1117
+        }
+      ],
+      "currentAndHistorySeparated": true,
+      "secondFailureReplacedFirst": true,
+      "reloadCleared": true,
+      "neverReadyHasNoHistory": true
+    },
+    {
+      "engine": "webkit",
+      "version": "27.2",
+      "historyFrames": 55,
+      "historyLifecycle": "after-release",
+      "postReleaseMemory": {
+        "geometries": 0,
+        "textures": 0
+      },
+      "layouts": [
+        {
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "focused": true,
+          "hit": true,
+          "height": 44,
+          "width": 118,
+          "x": 136,
+          "y": 612.328125,
+          "noteFont": "16px",
+          "pageOverflow": 0,
+          "containerOverflow": 21
+        },
+        {
+          "viewport": {
+            "width": 240,
+            "height": 400
+          },
+          "focused": true,
+          "hit": true,
+          "height": 44,
+          "width": 118,
+          "x": 61,
+          "y": 177.71875,
+          "noteFont": "16px",
+          "pageOverflow": 0,
+          "containerOverflow": 609
+        },
+        {
+          "viewport": {
+            "width": 844,
+            "height": 390
+          },
+          "focused": true,
+          "hit": true,
+          "height": 44,
+          "width": 118,
+          "x": 428,
+          "y": 127.6875,
+          "noteFont": "16px",
+          "pageOverflow": 0,
+          "containerOverflow": 278
+        }
+      ],
+      "currentAndHistorySeparated": true,
+      "secondFailureReplacedFirst": true,
+      "reloadCleared": true,
+      "neverReadyHasNoHistory": true
+    }
+  ],
+  "historyRoute": {
+    "browser": "156.0.8078.80",
+    "durationSeconds": 125.078,
+    "uniqueGoals": [
+      "about",
+      "coast-approach",
+      "garden",
+      "grove",
+      "lighthouse",
+      "observatory",
+      "work"
+    ],
+    "fullIntervals": 2,
+    "activeFrames": 9065,
+    "entireMeasurementObjectSurvivedFailure": true,
+    "preservedMeasurements": {
+      "schemaVersion": 1,
+      "source": "active render-loop intervals",
+      "p95Method": "1 ms histogram bounds, with full observed maximum above 1000 ms",
+      "nominalIntervalSeconds": 60,
+      "retainedIntervalLimit": 20,
+      "closedIntervals": 2,
+      "omittedIntervals": 0,
+      "session": {
+        "frames": 9065,
+        "activeSeconds": 126.346,
+        "meanFrameMs": 13.938,
+        "p95LowerExclusiveMs": 20,
+        "p95UpperInclusiveMs": 21,
+        "maxFrameMs": 97.2,
+        "over45BudgetFrames": 45,
+        "over30BudgetFrames": 12,
+        "over45BudgetFraction": 0.004964,
+        "over30BudgetFraction": 0.001324,
+        "longFrames50ms": 2,
+        "longFrames100ms": 0,
+        "profiles": [
+          "standard",
+          "lite"
+        ]
+      },
+      "intervals": [
+        {
+          "number": 1,
+          "frames": 4265,
+          "activeSeconds": 60.014,
+          "meanFrameMs": 14.071,
+          "p95LowerExclusiveMs": 20,
+          "p95UpperInclusiveMs": 21,
+          "maxFrameMs": 97.2,
+          "over45BudgetFrames": 34,
+          "over30BudgetFrames": 8,
+          "over45BudgetFraction": 0.007972,
+          "over30BudgetFraction": 0.001876,
+          "longFrames50ms": 2,
+          "longFrames100ms": 0,
+          "profiles": [
+            "standard",
+            "lite"
+          ]
+        },
+        {
+          "number": 2,
+          "frames": 4356,
+          "activeSeconds": 60.007,
+          "meanFrameMs": 13.776,
+          "p95LowerExclusiveMs": 20,
+          "p95UpperInclusiveMs": 21,
+          "maxFrameMs": 34.7,
+          "over45BudgetFrames": 6,
+          "over30BudgetFrames": 3,
+          "over45BudgetFraction": 0.001377,
+          "over30BudgetFraction": 0.000689,
+          "longFrames50ms": 0,
+          "longFrames100ms": 0,
+          "profiles": [
+            "lite"
+          ]
+        }
+      ],
+      "current": {
+        "frames": 444,
+        "activeSeconds": 6.326,
+        "meanFrameMs": 14.247,
+        "p95LowerExclusiveMs": 20,
+        "p95UpperInclusiveMs": 21,
+        "maxFrameMs": 48.7,
+        "over45BudgetFrames": 5,
+        "over30BudgetFrames": 1,
+        "over45BudgetFraction": 0.011261,
+        "over30BudgetFraction": 0.002252,
+        "longFrames50ms": 0,
+        "longFrames100ms": 0,
+        "profiles": [
+          "lite"
+        ]
+      }
+    },
+    "scope": "125-second single Windows desktop auto-quality native-keyboard route; local-only temporary module/API instrumentation; no physical phone, thermal, full VRAM or leak-free conclusion."
+  },
+  "boundedState": {
+    "retainedRecords": 1,
+    "maxEncodedBytes": 65536,
+    "onlyInPageMemory": true,
+    "automaticUpload": false,
+    "visitorSaveFormatChanged": false,
+    "unrecognizedTopLevelFieldsExcluded": true,
+    "readFailuresCannotErasePreviousRecord": true,
+    "resourceObjectsAndReaderClosureNotRetained": true,
+    "generationMeaning": "session transition after invalidation"
+  },
+  "unchangedScenePackSha256": "19c14b672e7b697c096144aec2bcaff4ba70ada2dc3689bf180f49c7111b91f4",
+  "sceneBudgetMiB": 5,
+  "conservativeScenePayloadMiB": 4.5,
+  "clientPackage": {
+    "path": "outputs/client-starter-0.38.0-release.zip",
+    "sha256": "14fa291b23458db4b0743adabd927ad79cd1deb8f46702d74191b7b165f55af6",
+    "testsPassed": 223,
+    "originalSiteIdentityIncluded": false
+  },
+  "focusObservation": {
+    "firstWebkitImmediateQuery": "Focused button was below viewport at240x400.",
+    "evidence": "outputs/failure-report-initial-wk42.json",
+    "settledRecheck": "Same product source passed native Tab, hit testing and Enter download after450ms. No focus-scrolling product workaround added.",
+    "physicalSafariConclusion": false
+  },
+  "limitations": [
+    "Snapshots exist only for previously accepted scenes; failed first load uses startup diagnostics.",
+    "State was read after resource teardown. Zero geometry/texture counters do not prove pre-failure GPU memory.",
+    "Last historical scene can precede a later failed load; use startup plus capturedAt/generation/reason.",
+    "Refresh or OS page eviction clears the in-memory record.",
+    "Known historical and new unexplained WebKit context/loading observations remain open; this improves evidence retention, not their root cause.",
+    "Real phones, Safari, assistive technology, storage pressure/eviction/power and final art/character-rights acceptance remain incomplete."
+  ],
+  "rollbackCandidate": {
+    "release": "0.37.0",
+    "savedVersion": "appgprj_6aec4339cda88191909d701e46aa8039~appgver_0b911337617c81918c6cf3b55f82feaa",
+    "performedThisTurn": false
+  }
+}

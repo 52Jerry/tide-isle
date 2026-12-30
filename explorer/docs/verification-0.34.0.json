@@ -1,0 +1,1934 @@
+{
+  "release": "0.34.0",
+  "date": "2026-11-09",
+  "overallCommercialAcceptance": "partial",
+  "previousGoalTurn": "Progress:0.33 published as saved version58, source509e3c4f7ee126cf5ac88b2ae711b33bf4c1cb1b.",
+  "scope": "Batch eligible rigid opaque siblings inside each landmark transform parent; preserve all moving groups, glass, named entrances, material references, interaction metadata and vertex/index/UV topology.",
+  "checks": {
+    "release": "0.34.0",
+    "checks": {
+      "unit": {
+        "exit": 0,
+        "summary": "8649\n  type: 'test'\n  ...\n# Subtest: a file backup can include pending score and replay/notes while the database remains unchanged\nok 207 - a file backup can include pending score and replay/notes while the database remains unchanged\n  ---\n  duration_ms: 1.2979\n  type: 'test'\n  ...\n# Subtest: a backup ignores old pending actions if another page restores between preparation and download\nok 208 - a backup ignores old pending actions if another page restores between preparation and download\n  ---\n  duration_ms: 1.0887\n  type: 'test'\n  ...\n1..208\n# tests 208\n# suites 0\n# pass 208\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 4424.364\n",
+        "passed": 208,
+        "failed": 0
+      },
+      "static": {
+        "exit": 0,
+        "summary": "Generated content matches source configuration.\nStatic files: 132; conservative scene payload: 4.49 MiB / 5 MiB budget\nSyntax, local links and delivery budget passed.\n"
+      }
+    },
+    "assetPackSha256": "19c14b672e7b697c096144aec2bcaff4ba70ada2dc3689bf180f49c7111b91f4",
+    "vendorUnchanged": true,
+    "qaHooksShipped": [],
+    "browserEvidence": [
+      "context-and-studio-ch35-0.34.0.json",
+      "context-and-studio-ff35-0.34.0.json",
+      "context-and-studio-wk35-0.34.0.json",
+      "draw-ch35-0.34.0.json",
+      "pixels-ch35-0.34.0.json",
+      "pixels-ff35-0.34.0.json",
+      "pixels-unsettled-ch35-0.34.0.json",
+      "pixels-wk35-0.34.0.json",
+      "resources-ch35-0.34.0.json",
+      "route-baseline-ch35-0.34.0.json",
+      "route-candidate-ch35-0.34.0.json"
+    ]
+  },
+  "geometryResources": {
+    "engine": "chromium",
+    "version": "156.0.8078.80",
+    "scope": "Scene-reachable geometry attribute bytes, not total process or GPU memory",
+    "variants": [
+      {
+        "variant": "baseline",
+        "resources": {
+          "attributeBytes": 13806140,
+          "attributes": 1727,
+          "geometries": 366,
+          "materials": 142,
+          "meshes": 596,
+          "uniqueGeometryIndexCount": 1086774,
+          "fullCapacityTriangles": 1429292,
+          "diagnostics": {
+            "release": "0.33.0",
+            "assets": {
+              "transport": "scene-pack-v1",
+              "packRequests": 1,
+              "complete": 23,
+              "total": 23,
+              "failed": 0,
+              "prefetch": {
+                "phase": "ready",
+                "startedMs": 23,
+                "finishedMs": 88,
+                "durationMs": 65,
+                "bytes": 1329397,
+                "claimed": true
+              }
+            },
+            "preparation": {
+              "durationMs": 274.6,
+              "programs": 47,
+              "parallelCompilation": true,
+              "reflectedPrograms": 47,
+              "reflectionMs": 9.4,
+              "workMs": 274,
+              "coordination": {
+                "mode": "parallel",
+                "contended": false,
+                "waitMs": 0
+              }
+            },
+            "qualityPreparation": {
+              "preparedProfiles": [
+                "lite"
+              ],
+              "lastPreparation": null
+            },
+            "cooperation": {
+              "supported": true,
+              "foreignPreparations": 0,
+              "yielding": false,
+              "skippedRenderCallbacks": 0
+            },
+            "player": {
+              "x": -4.2,
+              "z": 7.05,
+              "heading": 1.5707963267948966,
+              "posture": "idle"
+            },
+            "reducedMotion": true,
+            "quality": {
+              "requested": "lite",
+              "effective": "lite",
+              "transition": {
+                "phase": "ready",
+                "target": "lite",
+                "error": null
+              },
+              "framesSampled": 0,
+              "activeFrames": 0,
+              "activeSeconds": 0,
+              "longFrames50ms": 0,
+              "longFrames100ms": 0,
+              "maxFrameMs": 0,
+              "frameMedianMs": null,
+              "frameP95Ms": null,
+              "adaptation": {
+                "reason": "manual",
+                "sampleFrames": 0,
+                "sampleSeconds": 0,
+                "missedBudgetFraction": 0,
+                "changedAtSeconds": null
+              },
+              "resolution": {
+                "enabled": false,
+                "scale": 1,
+                "minimumScale": 0.8,
+                "targetFps": 45,
+                "reason": "fixed",
+                "trial": false,
+                "blocked": false,
+                "history": []
+              }
+            },
+            "render": {
+              "calls": 259,
+              "triangles": 610207
+            },
+            "memory": {
+              "geometries": 180,
+              "textures": 63
+            },
+            "viewport": {
+              "width": 1280,
+              "height": 800,
+              "pixelRatio": 1
+            },
+            "camera": "portrait",
+            "cameraState": {
+              "mode": "portrait",
+              "zoom": 1,
+              "center": {
+                "x": -4.2,
+                "z": 7.05
+              },
+              "rotation": {
+                "yaw": 0,
+                "pitch": -0.035,
+                "azimuth": 0.73,
+                "elevation": 0.32
+              }
+            }
+          }
+        },
+        "disposed": {
+          "memory": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "contextLost": true
+        }
+      },
+      {
+        "variant": "candidate",
+        "resources": {
+          "attributeBytes": 14162516,
+          "attributes": 1585,
+          "geometries": 330,
+          "materials": 142,
+          "meshes": 537,
+          "uniqueGeometryIndexCount": 1125678,
+          "fullCapacityTriangles": 1429292,
+          "diagnostics": {
+            "release": "0.34.0",
+            "assets": {
+              "transport": "scene-pack-v1",
+              "packRequests": 1,
+              "complete": 23,
+              "total": 23,
+              "failed": 0,
+              "prefetch": {
+                "phase": "ready",
+                "startedMs": 25,
+                "finishedMs": 97,
+                "durationMs": 71,
+                "bytes": 1329397,
+                "claimed": true
+              }
+            },
+            "preparation": {
+              "durationMs": 278.1,
+              "programs": 47,
+              "parallelCompilation": true,
+              "reflectedPrograms": 47,
+              "reflectionMs": 10.6,
+              "workMs": 277.5,
+              "coordination": {
+                "mode": "parallel",
+                "contended": false,
+                "waitMs": 0
+              }
+            },
+            "qualityPreparation": {
+              "preparedProfiles": [
+                "lite"
+              ],
+              "lastPreparation": null
+            },
+            "cooperation": {
+              "supported": true,
+              "foreignPreparations": 0,
+              "yielding": false,
+              "skippedRenderCallbacks": 0
+            },
+            "player": {
+              "x": -4.2,
+              "z": 7.05,
+              "heading": 1.5707963267948966,
+              "posture": "idle"
+            },
+            "reducedMotion": true,
+            "quality": {
+              "requested": "lite",
+              "effective": "lite",
+              "transition": {
+                "phase": "ready",
+                "target": "lite",
+                "error": null
+              },
+              "framesSampled": 0,
+              "activeFrames": 0,
+              "activeSeconds": 0,
+              "longFrames50ms": 0,
+              "longFrames100ms": 0,
+              "maxFrameMs": 0,
+              "frameMedianMs": null,
+              "frameP95Ms": null,
+              "adaptation": {
+                "reason": "manual",
+                "sampleFrames": 0,
+                "sampleSeconds": 0,
+                "missedBudgetFraction": 0,
+                "changedAtSeconds": null
+              },
+              "resolution": {
+                "enabled": false,
+                "scale": 1,
+                "minimumScale": 0.8,
+                "targetFps": 45,
+                "reason": "fixed",
+                "trial": false,
+                "blocked": false,
+                "history": []
+              }
+            },
+            "render": {
+              "calls": 236,
+              "triangles": 617463
+            },
+            "memory": {
+              "geometries": 178,
+              "textures": 63
+            },
+            "viewport": {
+              "width": 1280,
+              "height": 800,
+              "pixelRatio": 1
+            },
+            "camera": "portrait",
+            "cameraState": {
+              "mode": "portrait",
+              "zoom": 1,
+              "center": {
+                "x": -4.2,
+                "z": 7.05
+              },
+              "rotation": {
+                "yaw": 0,
+                "pitch": -0.035,
+                "azimuth": 0.73,
+                "elevation": 0.32
+              }
+            }
+          }
+        },
+        "disposed": {
+          "memory": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "contextLost": true
+        }
+      }
+    ],
+    "errors": []
+  },
+  "pixelComparisons": [
+    {
+      "engine": "chromium",
+      "version": "156.0.8078.80",
+      "controlledRenderTime": true,
+      "pairs": [
+        {
+          "quality": "lite",
+          "view": "portrait",
+          "pixels": 1024000,
+          "changed": 324,
+          "over12": 3,
+          "maxChannelDifference": 47,
+          "beforeRender": {
+            "calls": 259,
+            "triangles": 610207
+          },
+          "afterRender": {
+            "calls": 236,
+            "triangles": 617463
+          }
+        },
+        {
+          "quality": "lite",
+          "view": "third",
+          "pixels": 1024000,
+          "changed": 0,
+          "over12": 0,
+          "maxChannelDifference": 0,
+          "beforeRender": {
+            "calls": 345,
+            "triangles": 723607
+          },
+          "afterRender": {
+            "calls": 344,
+            "triangles": 723479
+          }
+        },
+        {
+          "quality": "lite",
+          "view": "overview",
+          "pixels": 1024000,
+          "changed": 2,
+          "over12": 1,
+          "maxChannelDifference": 23,
+          "beforeRender": {
+            "calls": 586,
+            "triangles": 950456
+          },
+          "afterRender": {
+            "calls": 527,
+            "triangles": 950456
+          }
+        },
+        {
+          "quality": "lite",
+          "view": "grove",
+          "pixels": 1024000,
+          "changed": 7,
+          "over12": 0,
+          "maxChannelDifference": 1,
+          "beforeRender": {
+            "calls": 228,
+            "triangles": 470733
+          },
+          "afterRender": {
+            "calls": 172,
+            "triangles": 471949
+          }
+        },
+        {
+          "quality": "lite",
+          "view": "about",
+          "pixels": 1024000,
+          "changed": 0,
+          "over12": 0,
+          "maxChannelDifference": 0,
+          "beforeRender": {
+            "calls": 195,
+            "triangles": 441095
+          },
+          "afterRender": {
+            "calls": 161,
+            "triangles": 441095
+          }
+        },
+        {
+          "quality": "lite",
+          "view": "observatory",
+          "pixels": 1024000,
+          "changed": 2,
+          "over12": 0,
+          "maxChannelDifference": 1,
+          "beforeRender": {
+            "calls": 91,
+            "triangles": 344823
+          },
+          "afterRender": {
+            "calls": 74,
+            "triangles": 344823
+          }
+        },
+        {
+          "quality": "lite",
+          "view": "garden",
+          "pixels": 1024000,
+          "changed": 26,
+          "over12": 0,
+          "maxChannelDifference": 2,
+          "beforeRender": {
+            "calls": 292,
+            "triangles": 542193
+          },
+          "afterRender": {
+            "calls": 258,
+            "triangles": 542193
+          }
+        },
+        {
+          "quality": "standard",
+          "view": "portrait",
+          "pixels": 1024000,
+          "changed": 323,
+          "over12": 4,
+          "maxChannelDifference": 47,
+          "beforeRender": {
+            "calls": 256,
+            "triangles": 792655
+          },
+          "afterRender": {
+            "calls": 233,
+            "triangles": 799911
+          }
+        },
+        {
+          "quality": "standard",
+          "view": "third",
+          "pixels": 1024000,
+          "changed": 0,
+          "over12": 0,
+          "maxChannelDifference": 0,
+          "beforeRender": {
+            "calls": 342,
+            "triangles": 999375
+          },
+          "afterRender": {
+            "calls": 341,
+            "triangles": 999247
+          }
+        },
+        {
+          "quality": "standard",
+          "view": "overview",
+          "pixels": 1024000,
+          "changed": 3,
+          "over12": 1,
+          "maxChannelDifference": 22,
+          "beforeRender": {
+            "calls": 583,
+            "triangles": 1423264
+          },
+          "afterRender": {
+            "calls": 524,
+            "triangles": 1423264
+          }
+        },
+        {
+          "quality": "standard",
+          "view": "grove",
+          "pixels": 1024000,
+          "changed": 8,
+          "over12": 0,
+          "maxChannelDifference": 1,
+          "beforeRender": {
+            "calls": 228,
+            "triangles": 696587
+          },
+          "afterRender": {
+            "calls": 172,
+            "triangles": 697803
+          }
+        },
+        {
+          "quality": "standard",
+          "view": "about",
+          "pixels": 1024000,
+          "changed": 2,
+          "over12": 0,
+          "maxChannelDifference": 1,
+          "beforeRender": {
+            "calls": 195,
+            "triangles": 618909
+          },
+          "afterRender": {
+            "calls": 161,
+            "triangles": 618909
+          }
+        },
+        {
+          "quality": "standard",
+          "view": "observatory",
+          "pixels": 1024000,
+          "changed": 2,
+          "over12": 0,
+          "maxChannelDifference": 1,
+          "beforeRender": {
+            "calls": 91,
+            "triangles": 446077
+          },
+          "afterRender": {
+            "calls": 74,
+            "triangles": 446077
+          }
+        },
+        {
+          "quality": "standard",
+          "view": "garden",
+          "pixels": 1024000,
+          "changed": 26,
+          "over12": 0,
+          "maxChannelDifference": 2,
+          "beforeRender": {
+            "calls": 292,
+            "triangles": 799847
+          },
+          "afterRender": {
+            "calls": 258,
+            "triangles": 799847
+          }
+        }
+      ]
+    },
+    {
+      "engine": "firefox",
+      "version": "158.0",
+      "controlledRenderTime": true,
+      "pairs": [
+        {
+          "quality": "lite",
+          "view": "portrait",
+          "pixels": 1024000,
+          "changed": 324,
+          "over12": 3,
+          "maxChannelDifference": 47,
+          "beforeRender": {
+            "calls": 259,
+            "triangles": 610207
+          },
+          "afterRender": {
+            "calls": 236,
+            "triangles": 617463
+          }
+        },
+        {
+          "quality": "lite",
+          "view": "third",
+          "pixels": 1024000,
+          "changed": 0,
+          "over12": 0,
+          "maxChannelDifference": 0,
+          "beforeRender": {
+            "calls": 345,
+            "triangles": 723607
+          },
+          "afterRender": {
+            "calls": 344,
+            "triangles": 723479
+          }
+        },
+        {
+          "quality": "lite",
+          "view": "overview",
+          "pixels": 1024000,
+          "changed": 2,
+          "over12": 1,
+          "maxChannelDifference": 23,
+          "beforeRender": {
+            "calls": 586,
+            "triangles": 950456
+          },
+          "afterRender": {
+            "calls": 527,
+            "triangles": 950456
+          }
+        },
+        {
+          "quality": "lite",
+          "view": "grove",
+          "pixels": 1024000,
+          "changed": 7,
+          "over12": 0,
+          "maxChannelDifference": 1,
+          "beforeRender": {
+            "calls": 228,
+            "triangles": 470733
+          },
+          "afterRender": {
+            "calls": 172,
+            "triangles": 471949
+          }
+        },
+        {
+          "quality": "lite",
+          "view": "about",
+          "pixels": 1024000,
+          "changed": 0,
+          "over12": 0,
+          "maxChannelDifference": 0,
+          "beforeRender": {
+            "calls": 195,
+            "triangles": 441095
+          },
+          "afterRender": {
+            "calls": 161,
+            "triangles": 441095
+          }
+        },
+        {
+          "quality": "lite",
+          "view": "observatory",
+          "pixels": 1024000,
+          "changed": 2,
+          "over12": 0,
+          "maxChannelDifference": 1,
+          "beforeRender": {
+            "calls": 91,
+            "triangles": 344823
+          },
+          "afterRender": {
+            "calls": 74,
+            "triangles": 344823
+          }
+        },
+        {
+          "quality": "lite",
+          "view": "garden",
+          "pixels": 1024000,
+          "changed": 26,
+          "over12": 0,
+          "maxChannelDifference": 2,
+          "beforeRender": {
+            "calls": 292,
+            "triangles": 542193
+          },
+          "afterRender": {
+            "calls": 258,
+            "triangles": 542193
+          }
+        },
+        {
+          "quality": "standard",
+          "view": "portrait",
+          "pixels": 1024000,
+          "changed": 323,
+          "over12": 4,
+          "maxChannelDifference": 47,
+          "beforeRender": {
+            "calls": 256,
+            "triangles": 792655
+          },
+          "afterRender": {
+            "calls": 233,
+            "triangles": 799911
+          }
+        },
+        {
+          "quality": "standard",
+          "view": "third",
+          "pixels": 1024000,
+          "changed": 0,
+          "over12": 0,
+          "maxChannelDifference": 0,
+          "beforeRender": {
+            "calls": 342,
+            "triangles": 999375
+          },
+          "afterRender": {
+            "calls": 341,
+            "triangles": 999247
+          }
+        },
+        {
+          "quality": "standard",
+          "view": "overview",
+          "pixels": 1024000,
+          "changed": 3,
+          "over12": 1,
+          "maxChannelDifference": 22,
+          "beforeRender": {
+            "calls": 583,
+            "triangles": 1423264
+          },
+          "afterRender": {
+            "calls": 524,
+            "triangles": 1423264
+          }
+        },
+        {
+          "quality": "standard",
+          "view": "grove",
+          "pixels": 1024000,
+          "changed": 8,
+          "over12": 0,
+          "maxChannelDifference": 1,
+          "beforeRender": {
+            "calls": 228,
+            "triangles": 696587
+          },
+          "afterRender": {
+            "calls": 172,
+            "triangles": 697803
+          }
+        },
+        {
+          "quality": "standard",
+          "view": "about",
+          "pixels": 1024000,
+          "changed": 2,
+          "over12": 0,
+          "maxChannelDifference": 1,
+          "beforeRender": {
+            "calls": 195,
+            "triangles": 618909
+          },
+          "afterRender": {
+            "calls": 161,
+            "triangles": 618909
+          }
+        },
+        {
+          "quality": "standard",
+          "view": "observatory",
+          "pixels": 1024000,
+          "changed": 2,
+          "over12": 0,
+          "maxChannelDifference": 1,
+          "beforeRender": {
+            "calls": 91,
+            "triangles": 446077
+          },
+          "afterRender": {
+            "calls": 74,
+            "triangles": 446077
+          }
+        },
+        {
+          "quality": "standard",
+          "view": "garden",
+          "pixels": 1024000,
+          "changed": 26,
+          "over12": 0,
+          "maxChannelDifference": 2,
+          "beforeRender": {
+            "calls": 292,
+            "triangles": 799847
+          },
+          "afterRender": {
+            "calls": 258,
+            "triangles": 799847
+          }
+        }
+      ]
+    },
+    {
+      "engine": "webkit",
+      "version": "27.2",
+      "controlledRenderTime": true,
+      "pairs": [
+        {
+          "quality": "lite",
+          "view": "portrait",
+          "pixels": 1024000,
+          "changed": 324,
+          "over12": 3,
+          "maxChannelDifference": 47,
+          "beforeRender": {
+            "calls": 259,
+            "triangles": 610207
+          },
+          "afterRender": {
+            "calls": 236,
+            "triangles": 617463
+          }
+        },
+        {
+          "quality": "lite",
+          "view": "third",
+          "pixels": 1024000,
+          "changed": 0,
+          "over12": 0,
+          "maxChannelDifference": 0,
+          "beforeRender": {
+            "calls": 345,
+            "triangles": 723607
+          },
+          "afterRender": {
+            "calls": 344,
+            "triangles": 723479
+          }
+        },
+        {
+          "quality": "lite",
+          "view": "overview",
+          "pixels": 1024000,
+          "changed": 2,
+          "over12": 1,
+          "maxChannelDifference": 23,
+          "beforeRender": {
+            "calls": 586,
+            "triangles": 950456
+          },
+          "afterRender": {
+            "calls": 527,
+            "triangles": 950456
+          }
+        },
+        {
+          "quality": "lite",
+          "view": "grove",
+          "pixels": 1024000,
+          "changed": 7,
+          "over12": 0,
+          "maxChannelDifference": 1,
+          "beforeRender": {
+            "calls": 228,
+            "triangles": 470733
+          },
+          "afterRender": {
+            "calls": 172,
+            "triangles": 471949
+          }
+        },
+        {
+          "quality": "lite",
+          "view": "about",
+          "pixels": 1024000,
+          "changed": 0,
+          "over12": 0,
+          "maxChannelDifference": 0,
+          "beforeRender": {
+            "calls": 195,
+            "triangles": 441095
+          },
+          "afterRender": {
+            "calls": 161,
+            "triangles": 441095
+          }
+        },
+        {
+          "quality": "lite",
+          "view": "observatory",
+          "pixels": 1024000,
+          "changed": 2,
+          "over12": 0,
+          "maxChannelDifference": 1,
+          "beforeRender": {
+            "calls": 91,
+            "triangles": 344823
+          },
+          "afterRender": {
+            "calls": 74,
+            "triangles": 344823
+          }
+        },
+        {
+          "quality": "lite",
+          "view": "garden",
+          "pixels": 1024000,
+          "changed": 26,
+          "over12": 0,
+          "maxChannelDifference": 2,
+          "beforeRender": {
+            "calls": 292,
+            "triangles": 542193
+          },
+          "afterRender": {
+            "calls": 258,
+            "triangles": 542193
+          }
+        },
+        {
+          "quality": "standard",
+          "view": "portrait",
+          "pixels": 1024000,
+          "changed": 323,
+          "over12": 4,
+          "maxChannelDifference": 47,
+          "beforeRender": {
+            "calls": 256,
+            "triangles": 792655
+          },
+          "afterRender": {
+            "calls": 233,
+            "triangles": 799911
+          }
+        },
+        {
+          "quality": "standard",
+          "view": "third",
+          "pixels": 1024000,
+          "changed": 0,
+          "over12": 0,
+          "maxChannelDifference": 0,
+          "beforeRender": {
+            "calls": 342,
+            "triangles": 999375
+          },
+          "afterRender": {
+            "calls": 341,
+            "triangles": 999247
+          }
+        },
+        {
+          "quality": "standard",
+          "view": "overview",
+          "pixels": 1024000,
+          "changed": 3,
+          "over12": 1,
+          "maxChannelDifference": 22,
+          "beforeRender": {
+            "calls": 583,
+            "triangles": 1423264
+          },
+          "afterRender": {
+            "calls": 524,
+            "triangles": 1423264
+          }
+        },
+        {
+          "quality": "standard",
+          "view": "grove",
+          "pixels": 1024000,
+          "changed": 8,
+          "over12": 0,
+          "maxChannelDifference": 1,
+          "beforeRender": {
+            "calls": 228,
+            "triangles": 696587
+          },
+          "afterRender": {
+            "calls": 172,
+            "triangles": 697803
+          }
+        },
+        {
+          "quality": "standard",
+          "view": "about",
+          "pixels": 1024000,
+          "changed": 2,
+          "over12": 0,
+          "maxChannelDifference": 1,
+          "beforeRender": {
+            "calls": 195,
+            "triangles": 618909
+          },
+          "afterRender": {
+            "calls": 161,
+            "triangles": 618909
+          }
+        },
+        {
+          "quality": "standard",
+          "view": "observatory",
+          "pixels": 1024000,
+          "changed": 2,
+          "over12": 0,
+          "maxChannelDifference": 1,
+          "beforeRender": {
+            "calls": 91,
+            "triangles": 446077
+          },
+          "afterRender": {
+            "calls": 74,
+            "triangles": 446077
+          }
+        },
+        {
+          "quality": "standard",
+          "view": "garden",
+          "pixels": 1024000,
+          "changed": 26,
+          "over12": 0,
+          "maxChannelDifference": 2,
+          "beforeRender": {
+            "calls": 292,
+            "triangles": 799847
+          },
+          "afterRender": {
+            "calls": 258,
+            "triangles": 799847
+          }
+        }
+      ]
+    }
+  ],
+  "recovery": {
+    "ch35": {
+      "engine": "chromium",
+      "errors": [],
+      "before": {
+        "memory": {
+          "geometries": 164,
+          "textures": 63
+        },
+        "preparation": {
+          "durationMs": 286.2,
+          "programs": 47,
+          "parallelCompilation": true,
+          "reflectedPrograms": 47,
+          "reflectionMs": 9.1,
+          "workMs": 285.3,
+          "coordination": {
+            "mode": "parallel",
+            "contended": false,
+            "waitMs": 0
+          }
+        }
+      },
+      "lost": {
+        "oldLost": true,
+        "memory": {
+          "geometries": 0,
+          "textures": 0
+        }
+      },
+      "retry": {
+        "quality": {
+          "requested": "lite",
+          "effective": "lite",
+          "transition": {
+            "phase": "ready",
+            "target": "lite",
+            "error": null
+          },
+          "framesSampled": 1,
+          "activeFrames": 1,
+          "activeSeconds": 0.07,
+          "longFrames50ms": 1,
+          "longFrames100ms": 0,
+          "maxFrameMs": 69.4,
+          "frameMedianMs": 69.4,
+          "frameP95Ms": 69.4,
+          "adaptation": {
+            "reason": "manual",
+            "sampleFrames": 0,
+            "sampleSeconds": 0,
+            "missedBudgetFraction": 0,
+            "changedAtSeconds": null
+          },
+          "resolution": {
+            "enabled": false,
+            "scale": 1,
+            "minimumScale": 0.821,
+            "targetFps": 30,
+            "reason": "fixed",
+            "trial": false,
+            "blocked": false,
+            "history": []
+          }
+        },
+        "assets": {
+          "transport": "scene-pack-v1",
+          "packRequests": 1,
+          "complete": 23,
+          "total": 23,
+          "failed": 0,
+          "prefetch": {
+            "phase": "ready",
+            "startedMs": 1127,
+            "finishedMs": 1141,
+            "durationMs": 13,
+            "bytes": 1329397,
+            "claimed": true
+          }
+        },
+        "allWorldEnabled": true,
+        "loadingInert": true,
+        "startup": {
+          "schemaVersion": 1,
+          "page": "island",
+          "transfer": {
+            "phase": "ready",
+            "startedMs": 1127,
+            "finishedMs": 1141,
+            "durationMs": 13,
+            "bytes": 1329397,
+            "claimed": true
+          },
+          "entry": {
+            "phase": "ready",
+            "reason": null,
+            "startedMs": 22,
+            "moduleMs": 48,
+            "controllerMs": 19,
+            "elapsedMs": 67
+          },
+          "navigation": {
+            "responseEndMs": 5,
+            "domInteractiveMs": 13,
+            "domContentLoadedMs": 23
+          },
+          "scene": {
+            "phase": "ready",
+            "attempts": 2,
+            "timeoutMs": 20000,
+            "lastFailure": {
+              "attempt": 1,
+              "step": "running",
+              "reason": "context-lost",
+              "elapsedMs": 1001
+            },
+            "history": [
+              {
+                "attempt": 1,
+                "phase": "unavailable",
+                "reason": "context-lost",
+                "elapsedMs": 870,
+                "assets": {
+                  "complete": 23,
+                  "total": 23,
+                  "failed": 0
+                },
+                "steps": [
+                  {
+                    "step": "module",
+                    "startMs": 0,
+                    "durationMs": 37
+                  },
+                  {
+                    "step": "transfer",
+                    "startMs": 37,
+                    "durationMs": 1
+                  },
+                  {
+                    "step": "context",
+                    "startMs": 38,
+                    "durationMs": 11
+                  },
+                  {
+                    "step": "assets",
+                    "startMs": 48,
+                    "durationMs": 134
+                  },
+                  {
+                    "step": "building",
+                    "startMs": 183,
+                    "durationMs": 320
+                  },
+                  {
+                    "step": "shaders",
+                    "startMs": 502,
+                    "durationMs": 286
+                  },
+                  {
+                    "step": "first-frame",
+                    "startMs": 789,
+                    "durationMs": 81
+                  }
+                ]
+              },
+              {
+                "attempt": 2,
+                "phase": "ready",
+                "reason": null,
+                "elapsedMs": 709,
+                "assets": {
+                  "complete": 23,
+                  "total": 23,
+                  "failed": 0
+                },
+                "steps": [
+                  {
+                    "step": "module",
+                    "startMs": 0,
+                    "durationMs": 1
+                  },
+                  {
+                    "step": "transfer",
+                    "startMs": 1,
+                    "durationMs": 13
+                  },
+                  {
+                    "step": "context",
+                    "startMs": 14,
+                    "durationMs": 6
+                  },
+                  {
+                    "step": "assets",
+                    "startMs": 20,
+                    "durationMs": 113
+                  },
+                  {
+                    "step": "building",
+                    "startMs": 133,
+                    "durationMs": 210
+                  },
+                  {
+                    "step": "shaders",
+                    "startMs": 343,
+                    "durationMs": 293
+                  },
+                  {
+                    "step": "first-frame",
+                    "startMs": 636,
+                    "durationMs": 73
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "studio2d": {
+        "canvasAbsent": true,
+        "drawing": "./design/island-plan.svg"
+      },
+      "studio3d": {
+        "ready": "true",
+        "programs": "22",
+        "preparationMs": "483.5",
+        "fit": "0.873",
+        "backToSketch": true
+      }
+    },
+    "ff35": {
+      "engine": "firefox",
+      "errors": [],
+      "before": {
+        "memory": {
+          "geometries": 164,
+          "textures": 63
+        },
+        "preparation": {
+          "durationMs": 3941,
+          "programs": 47,
+          "parallelCompilation": false,
+          "reflectedPrograms": 47,
+          "reflectionMs": 17,
+          "workMs": 3933,
+          "coordination": {
+            "mode": "exclusive",
+            "contended": false,
+            "waitMs": 8
+          }
+        }
+      },
+      "lost": {
+        "oldLost": true,
+        "memory": {
+          "geometries": 0,
+          "textures": 0
+        }
+      },
+      "retry": {
+        "quality": {
+          "requested": "lite",
+          "effective": "lite",
+          "transition": {
+            "phase": "ready",
+            "target": "lite",
+            "error": null
+          },
+          "framesSampled": 1,
+          "activeFrames": 1,
+          "activeSeconds": 0.2,
+          "longFrames50ms": 1,
+          "longFrames100ms": 1,
+          "maxFrameMs": 201.4,
+          "frameMedianMs": 201.4,
+          "frameP95Ms": 201.4,
+          "adaptation": {
+            "reason": "manual",
+            "sampleFrames": 0,
+            "sampleSeconds": 0,
+            "missedBudgetFraction": 0,
+            "changedAtSeconds": null
+          },
+          "resolution": {
+            "enabled": false,
+            "scale": 1,
+            "minimumScale": 0.821,
+            "targetFps": 30,
+            "reason": "fixed",
+            "trial": false,
+            "blocked": false,
+            "history": []
+          }
+        },
+        "assets": {
+          "transport": "scene-pack-v1",
+          "packRequests": 1,
+          "complete": 23,
+          "total": 23,
+          "failed": 0,
+          "prefetch": {
+            "phase": "ready",
+            "startedMs": 5097,
+            "finishedMs": 5108,
+            "durationMs": 11,
+            "bytes": 1329397,
+            "claimed": true
+          }
+        },
+        "allWorldEnabled": true,
+        "loadingInert": true,
+        "startup": {
+          "schemaVersion": 1,
+          "page": "island",
+          "transfer": {
+            "phase": "ready",
+            "startedMs": 5097,
+            "finishedMs": 5108,
+            "durationMs": 11,
+            "bytes": 1329397,
+            "claimed": true
+          },
+          "entry": {
+            "phase": "ready",
+            "reason": null,
+            "startedMs": 41,
+            "moduleMs": 22,
+            "controllerMs": 44,
+            "elapsedMs": 66
+          },
+          "navigation": {
+            "responseEndMs": 6,
+            "domInteractiveMs": 15,
+            "domContentLoadedMs": 43
+          },
+          "scene": {
+            "phase": "ready",
+            "attempts": 2,
+            "timeoutMs": 20000,
+            "lastFailure": {
+              "attempt": 1,
+              "step": "running",
+              "reason": "context-lost",
+              "elapsedMs": 4921
+            },
+            "history": [
+              {
+                "attempt": 1,
+                "phase": "unavailable",
+                "reason": "context-lost",
+                "elapsedMs": 4783,
+                "assets": {
+                  "complete": 23,
+                  "total": 23,
+                  "failed": 0
+                },
+                "steps": [
+                  {
+                    "step": "module",
+                    "startMs": 0,
+                    "durationMs": 71
+                  },
+                  {
+                    "step": "transfer",
+                    "startMs": 71,
+                    "durationMs": 0
+                  },
+                  {
+                    "step": "context",
+                    "startMs": 71,
+                    "durationMs": 91
+                  },
+                  {
+                    "step": "assets",
+                    "startMs": 162,
+                    "durationMs": 229
+                  },
+                  {
+                    "step": "building",
+                    "startMs": 391,
+                    "durationMs": 331
+                  },
+                  {
+                    "step": "shaders",
+                    "startMs": 722,
+                    "durationMs": 3941
+                  },
+                  {
+                    "step": "first-frame",
+                    "startMs": 4663,
+                    "durationMs": 120
+                  }
+                ]
+              },
+              {
+                "attempt": 2,
+                "phase": "ready",
+                "reason": null,
+                "elapsedMs": 4635,
+                "assets": {
+                  "complete": 23,
+                  "total": 23,
+                  "failed": 0
+                },
+                "steps": [
+                  {
+                    "step": "module",
+                    "startMs": 0,
+                    "durationMs": 1
+                  },
+                  {
+                    "step": "transfer",
+                    "startMs": 1,
+                    "durationMs": 10
+                  },
+                  {
+                    "step": "context",
+                    "startMs": 11,
+                    "durationMs": 90
+                  },
+                  {
+                    "step": "assets",
+                    "startMs": 101,
+                    "durationMs": 242
+                  },
+                  {
+                    "step": "building",
+                    "startMs": 343,
+                    "durationMs": 251
+                  },
+                  {
+                    "step": "shaders",
+                    "startMs": 594,
+                    "durationMs": 3928
+                  },
+                  {
+                    "step": "first-frame",
+                    "startMs": 4522,
+                    "durationMs": 113
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "studio2d": {
+        "canvasAbsent": true,
+        "drawing": "./design/island-plan.svg"
+      },
+      "studio3d": {
+        "ready": "true",
+        "programs": "22",
+        "preparationMs": "2640",
+        "fit": "0.873",
+        "backToSketch": true
+      }
+    },
+    "wk35": {
+      "engine": "webkit",
+      "errors": [],
+      "before": {
+        "memory": {
+          "geometries": 164,
+          "textures": 63
+        },
+        "preparation": {
+          "durationMs": 609,
+          "programs": 47,
+          "parallelCompilation": true,
+          "reflectedPrograms": 47,
+          "reflectionMs": 5,
+          "workMs": 608,
+          "coordination": {
+            "mode": "parallel",
+            "contended": false,
+            "waitMs": 0
+          }
+        }
+      },
+      "lost": {
+        "oldLost": true,
+        "memory": {
+          "geometries": 0,
+          "textures": 0
+        }
+      },
+      "retry": {
+        "quality": {
+          "requested": "lite",
+          "effective": "lite",
+          "transition": {
+            "phase": "ready",
+            "target": "lite",
+            "error": null
+          },
+          "framesSampled": 1,
+          "activeFrames": 1,
+          "activeSeconds": 0.25,
+          "longFrames50ms": 1,
+          "longFrames100ms": 1,
+          "maxFrameMs": 246,
+          "frameMedianMs": 246,
+          "frameP95Ms": 246,
+          "adaptation": {
+            "reason": "manual",
+            "sampleFrames": 0,
+            "sampleSeconds": 0,
+            "missedBudgetFraction": 0,
+            "changedAtSeconds": null
+          },
+          "resolution": {
+            "enabled": false,
+            "scale": 1,
+            "minimumScale": 0.821,
+            "targetFps": 30,
+            "reason": "fixed",
+            "trial": false,
+            "blocked": false,
+            "history": []
+          }
+        },
+        "assets": {
+          "transport": "scene-pack-v1",
+          "packRequests": 1,
+          "complete": 23,
+          "total": 23,
+          "failed": 0,
+          "prefetch": {
+            "phase": "ready",
+            "startedMs": 4259,
+            "finishedMs": 4273,
+            "durationMs": 14,
+            "bytes": 1329397,
+            "claimed": true
+          }
+        },
+        "allWorldEnabled": true,
+        "loadingInert": true,
+        "startup": {
+          "schemaVersion": 1,
+          "page": "island",
+          "transfer": {
+            "phase": "ready",
+            "startedMs": 4259,
+            "finishedMs": 4273,
+            "durationMs": 14,
+            "bytes": 1329397,
+            "claimed": true
+          },
+          "entry": {
+            "phase": "ready",
+            "reason": null,
+            "startedMs": 19,
+            "moduleMs": 35,
+            "controllerMs": 32,
+            "elapsedMs": 67
+          },
+          "navigation": {
+            "responseEndMs": 5,
+            "domInteractiveMs": 10,
+            "domContentLoadedMs": 20
+          },
+          "scene": {
+            "phase": "ready",
+            "attempts": 2,
+            "timeoutMs": 20000,
+            "lastFailure": {
+              "attempt": 1,
+              "step": "running",
+              "reason": "context-lost",
+              "elapsedMs": 4140
+            },
+            "history": [
+              {
+                "attempt": 1,
+                "phase": "unavailable",
+                "reason": "context-lost",
+                "elapsedMs": 3972,
+                "assets": {
+                  "complete": 23,
+                  "total": 23,
+                  "failed": 0
+                },
+                "steps": [
+                  {
+                    "step": "module",
+                    "startMs": 0,
+                    "durationMs": 64
+                  },
+                  {
+                    "step": "transfer",
+                    "startMs": 64,
+                    "durationMs": 1
+                  },
+                  {
+                    "step": "context",
+                    "startMs": 65,
+                    "durationMs": 10
+                  },
+                  {
+                    "step": "assets",
+                    "startMs": 75,
+                    "durationMs": 621
+                  },
+                  {
+                    "step": "building",
+                    "startMs": 696,
+                    "durationMs": 305
+                  },
+                  {
+                    "step": "shaders",
+                    "startMs": 1001,
+                    "durationMs": 609
+                  },
+                  {
+                    "step": "first-frame",
+                    "startMs": 1610,
+                    "durationMs": 2362
+                  }
+                ]
+              },
+              {
+                "attempt": 2,
+                "phase": "ready",
+                "reason": null,
+                "elapsedMs": 1414,
+                "assets": {
+                  "complete": 23,
+                  "total": 23,
+                  "failed": 0
+                },
+                "steps": [
+                  {
+                    "step": "module",
+                    "startMs": 0,
+                    "durationMs": 1
+                  },
+                  {
+                    "step": "transfer",
+                    "startMs": 1,
+                    "durationMs": 14
+                  },
+                  {
+                    "step": "context",
+                    "startMs": 15,
+                    "durationMs": 5
+                  },
+                  {
+                    "step": "assets",
+                    "startMs": 20,
+                    "durationMs": 553
+                  },
+                  {
+                    "step": "building",
+                    "startMs": 573,
+                    "durationMs": 182
+                  },
+                  {
+                    "step": "shaders",
+                    "startMs": 755,
+                    "durationMs": 550
+                  },
+                  {
+                    "step": "first-frame",
+                    "startMs": 1305,
+                    "durationMs": 109
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "studio2d": {
+        "canvasAbsent": true,
+        "drawing": "./design/island-plan.svg"
+      },
+      "studio3d": {
+        "ready": "true",
+        "programs": "22",
+        "preparationMs": "395",
+        "fit": "0.873",
+        "backToSketch": true
+      }
+    }
+  },
+  "nativeRoutes": {
+    "baseline": {
+      "source": "immutable published0.33dist copy",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "unmodifiedClock": true,
+      "diagnosticRefsAndGLCountersInjected": true,
+      "durationSeconds": 180.101,
+      "reached": [
+        "grove",
+        "about",
+        "observatory",
+        "work",
+        "lighthouse",
+        "garden",
+        "coast-approach",
+        "grove",
+        "about",
+        "observatory",
+        "work",
+        "lighthouse",
+        "garden",
+        "coast-approach"
+      ],
+      "blocks": [
+        {
+          "seconds": 30.029,
+          "frames": 2135,
+          "p95Ms": 20.90000000000009,
+          "maxMs": 76.39999999999986,
+          "long50": 1,
+          "missed45": 39,
+          "quality": "lite",
+          "resolutionScale": 1
+        },
+        {
+          "seconds": 60.036,
+          "frames": 2292,
+          "p95Ms": 20.80000000000291,
+          "maxMs": 27.900000000001455,
+          "long50": 0,
+          "missed45": 5,
+          "quality": "lite",
+          "resolutionScale": 1
+        },
+        {
+          "seconds": 90.065,
+          "frames": 2299,
+          "p95Ms": 20.89999999999418,
+          "maxMs": 34.70000000001164,
+          "long50": 0,
+          "missed45": 9,
+          "quality": "lite",
+          "resolutionScale": 1
+        },
+        {
+          "seconds": 120.173,
+          "frames": 1993,
+          "p95Ms": 20.89999999999418,
+          "maxMs": 34.70000000001164,
+          "long50": 0,
+          "missed45": 5,
+          "quality": "lite",
+          "resolutionScale": 1
+        },
+        {
+          "seconds": 150.232,
+          "frames": 2248,
+          "p95Ms": 20.800000000017462,
+          "maxMs": 34.79999999998836,
+          "long50": 0,
+          "missed45": 10,
+          "quality": "lite",
+          "resolutionScale": 1
+        },
+        {
+          "seconds": 180.098,
+          "frames": 2156,
+          "p95Ms": 20.89999999999418,
+          "maxMs": 34.79999999998836,
+          "long50": 0,
+          "missed45": 6,
+          "quality": "lite",
+          "resolutionScale": 1
+        }
+      ],
+      "shaderLinks": {
+        "all": 105,
+        "afterReady": 0
+      },
+      "programQueries": {
+        "all": 105,
+        "afterReady": 0,
+        "msAfterReady": 0
+      },
+      "errors": []
+    },
+    "candidate": {
+      "source": "candidate model batching before0.34release/cache stamp",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "unmodifiedClock": true,
+      "diagnosticRefsAndGLCountersInjected": true,
+      "durationSeconds": 180.02,
+      "reached": [
+        "grove",
+        "about",
+        "observatory",
+        "work",
+        "lighthouse",
+        "garden",
+        "coast-approach",
+        "grove",
+        "about",
+        "observatory",
+        "work",
+        "lighthouse",
+        "garden",
+        "coast-approach"
+      ],
+      "blocks": [
+        {
+          "seconds": 30.074,
+          "frames": 2154,
+          "p95Ms": 20.899999999999636,
+          "maxMs": 76.20000000000005,
+          "long50": 1,
+          "missed45": 29,
+          "quality": "lite",
+          "resolutionScale": 1
+        },
+        {
+          "seconds": 60.085,
+          "frames": 2319,
+          "p95Ms": 20.80000000000291,
+          "maxMs": 34.799999999995634,
+          "long50": 0,
+          "missed45": 11,
+          "quality": "lite",
+          "resolutionScale": 1
+        },
+        {
+          "seconds": 90.175,
+          "frames": 2196,
+          "p95Ms": 20.89999999999418,
+          "maxMs": 41.69999999999709,
+          "long50": 0,
+          "missed45": 8,
+          "quality": "lite",
+          "resolutionScale": 1
+        },
+        {
+          "seconds": 120.221,
+          "frames": 2013,
+          "p95Ms": 20.89999999999418,
+          "maxMs": 34.79999999998836,
+          "long50": 0,
+          "missed45": 5,
+          "quality": "lite",
+          "resolutionScale": 1
+        },
+        {
+          "seconds": 150.271,
+          "frames": 2255,
+          "p95Ms": 20.800000000017462,
+          "maxMs": 34.70000000001164,
+          "long50": 0,
+          "missed45": 5,
+          "quality": "lite",
+          "resolutionScale": 1
+        },
+        {
+          "seconds": 180.019,
+          "frames": 2125,
+          "p95Ms": 20.89999999999418,
+          "maxMs": 27.800000000017462,
+          "long50": 0,
+          "missed45": 2,
+          "quality": "lite",
+          "resolutionScale": 1
+        }
+      ],
+      "shaderLinks": {
+        "all": 105,
+        "afterReady": 0
+      },
+      "programQueries": {
+        "all": 105,
+        "afterReady": 0,
+        "msAfterReady": 0
+      },
+      "errors": []
+    }
+  },
+  "deadlinesMs": {
+    "asset": 7000,
+    "entry": 12000,
+    "scene": 20000,
+    "qualityPreparation": 20000,
+    "photo": 5000
+  },
+  "prepublicationFindings": [
+    {
+      "finding": "Coarse initial windmill bounds become more conservative after merging: maxY9.1809244629 versus precise visible maxY9.1601159043. The old broad-phase fixture incorrectly assumed equality. Its targetY9.1674712435 still produces actual collision eyeZ3.2910281118.",
+      "action": "Actual-model test now measures exact visible vertices. A new independent negative/positive control requires a sweep to catch a blade outside the actual initial coarse box, including stale matrices. Camera runtime was not weakened.",
+      "initialLog": "outputs/unit-initial-bound-fixture-0.34.0.log"
+    },
+    {
+      "finding": "Initial Chrome pixel fixture teleported before foliage detail refreshed; grove lite had13604 pixels with channel delta>12.",
+      "action": "Wait16 real render opportunities with the frozen renderer time after each teleport; final grove lite7 pixels differ by1. Initial measurements and the two original PNGs retained separately.",
+      "initialComparison": "outputs/pixel-comparison-unsettled-chromium-0.34.0.json",
+      "initialImages": [
+        "output/playwright/pixels-chromium-baseline-lite-grove-unsettled-35.png",
+        "output/playwright/pixels-chromium-candidate-lite-grove-unsettled-35.png"
+      ]
+    }
+  ],
+  "sourceSemantics": {
+    "artDirectionChanged": false,
+    "characterChanged": false,
+    "materialsOrLightingChanged": false,
+    "vendorChanged": false,
+    "visitorFormatChanged": false,
+    "qualityPolicyChanged": false
+  },
+  "rollback": {
+    "release": "0.33.0",
+    "savedVersion": 58,
+    "id": "appgprj_6aec4339cda88191909d701e46aa8039~appgver_f4d8772972248191a69a82d44b7b3ba3",
+    "commit": "509e3c4f7ee126cf5ac88b2ae711b33bf4c1cb1b",
+    "nativeVersionVerified": true,
+    "productionRollbackPerformed": false
+  },
+  "limits": [
+    "One Windows environment with fresh contexts/reused browser processes; no physical-phone, Safari or cross-hardware performance proof.",
+    "No measured FPS gain in these paired routes. P95 samples do not prove stable45FPS in all scenes or phone30FPS.",
+    "Geometry attributes grow356376bytes/2.6%; merged bounds change culling and can add visible triangles. Counts exclude inaccessible caches, texture and driver/process allocation.",
+    "42 chosen view/quality comparisons with frozen renderer time are separate from unmodified-clock route timing, not complete visual/motion acceptance.",
+    "Existing0.21/0.32 unexplained Windows WebKit loading failures remain unresolved. Passing these recovery flows does not clear them.",
+    "Original-character selection, reference commercial rights, real content, assistive technology and full device acceptance remain pending."
+  ]
+}

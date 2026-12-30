@@ -1,0 +1,34 @@
+{
+  "release": "0.43.3",
+  "baseline": "0.43.2 / 28332857f8aa2f682a14b6c7060a28769f187969",
+  "scope": "Original island entrance paving, slope contact and matching walking support",
+  "changes": [
+    "Face connection triangles upward, including folded inner edges of tight bends",
+    "Drape five connection strips over the actual terrain triangles instead of drawing them at one fixed height",
+    "Use the same Float32 strip geometry for rendering and indexed walking-height queries",
+    "Preserve world XZ paving UVs instead of overwriting them with the older flat-shape projection",
+    "Keep approved connector widths, endpoints and horizontal outline"
+  ],
+  "checks": {
+    "unitTestsPassed": 260,
+    "newRegressions": ["upward normals and sampled terrain clearance", "actual front-face ray hits agree with walking support", "approved plan outline preserved", "481 frames of real character support along the cottage approach"],
+    "officialBuild": "passed",
+    "syntaxLinksAndBudget": "passed",
+    "staticFiles": 149,
+    "scenePayloadMiB": 4.58,
+    "budgetMiB": 5,
+    "localIntegration": "Task outputs/release-0433-local-browser.json: 12 checks passed before the final UV correction; final actual walk separately verifies the rebuilt world",
+    "actualWalk": "Task outputs/road-approach433-local.json: real keyboard movement from spawn around the existing bench, no teleport or production QA hook",
+    "webglComparison": "Task outputs/roads-browser-0433.json: same actual terrain and camera; all six checks passed"
+  },
+  "geometryEvidence": {
+    "baseline": "Task outputs/connection-surface-baseline-0433.json: 13 buried vertices, 623 downward normals; no visible front-face road hit at the hill probe",
+    "candidate": "Task outputs/connection-surface-final-0433.json: zero buried vertices and zero downward normals; hill road height 0.40008947, walking height 0.40808947 scene units",
+    "tradeoff": "Connection geometry increases from 650 to 2275 vertices and 640 to 3840 triangles across the same five meshes. Height queries use cached spatial cells. No FPS improvement is claimed."
+  },
+  "readabilityReview": "Current mobile garden dialog measured 15px body, 16px lead and 13px supporting labels, without page or dialog horizontal overflow. No typography change in this release.",
+  "preserved": ["original character and movement fixes", "buildings and approved two-dimensional plan", "existing games and browser save schemas", "public audience and static hosting", "separate unpublished account experiment"],
+  "releaseEvidence": "Task outputs/release-0.43.3.json",
+  "limits": "Finite triangle samples, ray checks and desktop browser flows do not establish all terrain intersections, all devices, long-session FPS, complete visual or accessibility acceptance. Diagnostic comparison uses plain consistent materials.",
+  "overallGoalComplete": false
+}

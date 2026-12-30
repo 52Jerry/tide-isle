@@ -1,0 +1,95 @@
+{
+  "release": "0.6.0",
+  "goalStatus": "active",
+  "testedAt": "2026-11-07",
+  "environment": "Windows desktop Chrome; isolated contexts and emulated viewports. No physical phone, native browser zoom or real screen-reader claim.",
+  "automated": {
+    "tests": 42,
+    "passed": 42,
+    "addedAreas": [
+      "scene shortcut focus boundaries",
+      "browser shortcut and composition preservation",
+      "native direction-button activation",
+      "essential locomotion under reduced motion"
+    ]
+  },
+  "browserVerified": {
+    "viewports": [
+      [
+        320,
+        568
+      ],
+      [
+        390,
+        844
+      ],
+      [
+        640,
+        450
+      ],
+      [
+        720,
+        450
+      ],
+      [
+        844,
+        390
+      ],
+      [
+        1440,
+        960
+      ]
+    ],
+    "controlScope": "visible top navigation, camera toolbar, direction controls and reset button",
+    "smallControlsUnder44px": 0,
+    "controlRectangleOverlaps": 0,
+    "horizontalOverflow": false,
+    "chapterKeyboardFocus": "Enter preserves chosen chapter; Tab advances; Escape returns to passport opener",
+    "sceneShortcuts": "R on navigation does not reset; J rotates camera; plus and settings zoom verified in downloaded diagnostics",
+    "singleStepActivation": "Enter on forward direction button moves player for a bounded step",
+    "dialogTextContrast": {
+      "targetRatio": 4.5,
+      "tested": [
+        "passport",
+        "about",
+        "games menu",
+        "settings",
+        "help"
+      ],
+      "belowTarget": 0,
+      "excluded": [
+        "aria-hidden decorative glyphs",
+        "disabled controls"
+      ]
+    },
+    "reducedMotionWalk": {
+      "frames": 65,
+      "plantedContactSamples": 72,
+      "maximumHorizontalError": 4.440892098500626e-16,
+      "kneeRotationRangeRadians": 1.0392211285586537,
+      "scope": "straight keyboard-driven route from start; temporary read-only QA hook in isolated browser only"
+    },
+    "freshContextPageErrors": 0
+  },
+  "artChanges": [
+    "cool-neutral skin and leg material balance",
+    "soft portrait fill",
+    "procedural foot contact shadow in lite mode"
+  ],
+  "nativePublicationEvidence": "outside checkout: outputs/release-0.6.0.json",
+  "remaining": [
+    "full visual and motion acceptance",
+    "native browser zoom and assistive technology",
+    "target phones and Safari/Firefox",
+    "remaining editor/studio/game state accessibility",
+    "character reference commercial rights",
+    "controlled historical-version rollback exercise"
+  ],
+  "deliveryChecks": {
+    "staticFiles": 115,
+    "conservativeScenePayloadMiB": 3.51,
+    "budgetMiB": 5,
+    "generatedContent": "matches source",
+    "syntaxAndLocalLinks": "passed"
+  }
+}
