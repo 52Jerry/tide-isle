@@ -6,7 +6,9 @@
 
 ## Cloudflare 游客版
 
-在 Workers Builds 连接 GitHub 后，将 Node.js 版本设为 `22.20.0`，生产分支设为 `main`，构建命令填 `npm run build:cloudflare`，部署命令填 `npx wrangler deploy --config wrangler.guest.jsonc`。首次部署后，在 Worker 的 Domains & Routes 绑定 `play.alipaycat.cc.cd`。
+Cloudflare Pages 从 `52Jerry/tide-isle` 的 `main` 分支自动部署。构建使用 `NODE_VERSION=22.20.0` 和 `npm run build:cloudflare`，输出目录为 `dist/cloudflare-guest`。生产域名为 `play.alipaycat.cc.cd`。
+
+同一个静态产物也可用 `npx wrangler deploy --config wrangler.guest.jsonc` 部署到 Workers。
 
 游客版的发布目录为 `dist/cloudflare-guest/`。宠物和探索进度保存在访问者的浏览器中，可在游戏内用 JSON 备份迁移。账号、云存档和好友大厅需要完整的 Sites 后端。
 
