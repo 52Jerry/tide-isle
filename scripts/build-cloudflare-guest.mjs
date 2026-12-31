@@ -6,7 +6,7 @@ const root = resolve(import.meta.dirname, '..');
 const explorer = join(root, 'explorer');
 const source = join(explorer, 'dist');
 const target = join(root, 'dist', 'cloudflare-guest');
-const origin = 'https://play.alipaycat.cc.cd';
+const origin = 'https://play.rawu.xyz';
 const site = JSON.parse(readFileSync(join(explorer, 'content', 'site.json'), 'utf8'));
 const sitesOrigin = site.content.meta.origin;
 

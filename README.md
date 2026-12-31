@@ -6,7 +6,7 @@
 
 ## Cloudflare 游客版
 
-Cloudflare Pages 从 `52Jerry/tide-isle` 的 `main` 分支自动部署。构建使用 `NODE_VERSION=22.20.0` 和 `npm run build:cloudflare`，输出目录为 `dist/cloudflare-guest`。生产域名为 `play.alipaycat.cc.cd`。
+Cloudflare Pages 从 `52Jerry/tide-isle` 的 `main` 分支自动部署。构建使用 `NODE_VERSION=22.20.0` 和 `npm run build:cloudflare`，输出目录为 `dist/cloudflare-guest`。生产域名为 `play.rawu.xyz`。
 
 同一个静态产物也可用 `npx wrangler deploy --config wrangler.guest.jsonc` 部署到 Workers。
 
